@@ -1,0 +1,428 @@
+{
+  "chosen": "color_boosting",
+  "note": "Which ripeness errors are real? Splits every decision by what the labels say about the whole apple.\n\nThe labels are per photo ('mostly red'); the same apple gets 'ripe' in some photos and 'unripe' in others. So a\n'ripe' call on an unripe-labelled photo is one of:\n  * borderline : the same apple is labelled ripe in other photos (the visible side differs)\n  * clear      : the apple is never labelled ripe in any photo\nand an 'unripe' call on a ripe-labelled photo is clear when most photos of that apple are ripe.\n\nViews whose apple touches the photo edge are reported separately (the robot holds them). Thresholds are the ones\nselect_model.py set on validation (ripe precision 80 %, 95 % of ripe kept out of 'unripe'), plus a stricter ripe\nthreshold set on validation so that no validation 'ripe' call lands on a never-ripe apple.",
+  "splits": {
+    "validation": {
+      "red_share": {
+        "all_views": {
+          "views": 1151,
+          "ripe_views": 170,
+          "ripe_calls": 107,
+          "unripe_calls": 809,
+          "hold": 0.20417028670721116,
+          "ripe_call_label_ripe": 0.8037383177570093,
+          "ripe_call_borderline": 0.19626168224299065,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.5058823529411764,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.009888751545117428,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 65,
+            "with_ripe_label_called_ripe_at_least_once": 7,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        },
+        "uncut_views": {
+          "views": 762,
+          "ripe_views": 107,
+          "ripe_calls": 74,
+          "unripe_calls": 533,
+          "hold": 0.2034120734908137,
+          "ripe_call_label_ripe": 0.8108108108108109,
+          "ripe_call_borderline": 0.1891891891891892,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.5607476635514018,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.01125703564727955,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 62,
+            "with_ripe_label_called_ripe_at_least_once": 7,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        },
+        "uncut_views_strict": {
+          "views": 762,
+          "ripe_views": 107,
+          "ripe_calls": 74,
+          "unripe_calls": 533,
+          "hold": 0.2034120734908137,
+          "ripe_call_label_ripe": 0.8108108108108109,
+          "ripe_call_borderline": 0.1891891891891892,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.5607476635514018,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.01125703564727955,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 62,
+            "with_ripe_label_called_ripe_at_least_once": 7,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        }
+      },
+      "color_logistic": {
+        "all_views": {
+          "views": 1151,
+          "ripe_views": 170,
+          "ripe_calls": 168,
+          "unripe_calls": 835,
+          "hold": 0.1285838401390096,
+          "ripe_call_label_ripe": 0.8035714285714286,
+          "ripe_call_borderline": 0.19642857142857142,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.7941176470588235,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.009580838323353293,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 65,
+            "with_ripe_label_called_ripe_at_least_once": 12,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        },
+        "uncut_views": {
+          "views": 762,
+          "ripe_views": 107,
+          "ripe_calls": 112,
+          "unripe_calls": 554,
+          "hold": 0.12598425196850394,
+          "ripe_call_label_ripe": 0.7767857142857143,
+          "ripe_call_borderline": 0.22321428571428573,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.8130841121495327,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.01444043321299639,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 62,
+            "with_ripe_label_called_ripe_at_least_once": 11,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        },
+        "uncut_views_strict": {
+          "views": 762,
+          "ripe_views": 107,
+          "ripe_calls": 112,
+          "unripe_calls": 554,
+          "hold": 0.12598425196850394,
+          "ripe_call_label_ripe": 0.7767857142857143,
+          "ripe_call_borderline": 0.22321428571428573,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.8130841121495327,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.01444043321299639,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 62,
+            "with_ripe_label_called_ripe_at_least_once": 11,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        }
+      },
+      "color_boosting": {
+        "all_views": {
+          "views": 1151,
+          "ripe_views": 170,
+          "ripe_calls": 172,
+          "unripe_calls": 864,
+          "hold": 0.09991311902693312,
+          "ripe_call_label_ripe": 0.8023255813953488,
+          "ripe_call_borderline": 0.18023255813953487,
+          "ripe_call_clear_error": 0.01744186046511628,
+          "ripe_views_found": 0.8117647058823529,
+          "unripe_call_clear_error": 0.0011574074074074073,
+          "unripe_call_any_ripe_label": 0.009259259259259259,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 65,
+            "with_ripe_label_called_ripe_at_least_once": 16,
+            "never_ripe_called_ripe_at_least_once": 3
+          }
+        },
+        "uncut_views": {
+          "views": 762,
+          "ripe_views": 107,
+          "ripe_calls": 110,
+          "unripe_calls": 575,
+          "hold": 0.1010498687664042,
+          "ripe_call_label_ripe": 0.7909090909090909,
+          "ripe_call_borderline": 0.19090909090909092,
+          "ripe_call_clear_error": 0.01818181818181818,
+          "ripe_views_found": 0.8130841121495327,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.008695652173913044,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 62,
+            "with_ripe_label_called_ripe_at_least_once": 13,
+            "never_ripe_called_ripe_at_least_once": 2
+          }
+        },
+        "uncut_views_strict": {
+          "views": 762,
+          "ripe_views": 107,
+          "ripe_calls": 93,
+          "unripe_calls": 575,
+          "hold": 0.12335958005249348,
+          "ripe_call_label_ripe": 0.8602150537634409,
+          "ripe_call_borderline": 0.13978494623655913,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.7476635514018691,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.008695652173913044,
+          "apples": {
+            "with_ripe_label": 19,
+            "never_ripe": 62,
+            "with_ripe_label_called_ripe_at_least_once": 10,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        }
+      }
+    },
+    "test": {
+      "red_share": {
+        "all_views": {
+          "views": 3023,
+          "ripe_views": 460,
+          "ripe_calls": 216,
+          "unripe_calls": 1732,
+          "hold": 0.35560701290109165,
+          "ripe_call_label_ripe": 0.8009259259259259,
+          "ripe_call_borderline": 0.18055555555555555,
+          "ripe_call_clear_error": 0.018518518518518517,
+          "ripe_views_found": 0.3760869565217391,
+          "unripe_call_clear_error": 0.0005773672055427252,
+          "unripe_call_any_ripe_label": 0.007505773672055427,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 82,
+            "with_ripe_label_called_ripe_at_least_once": 18,
+            "never_ripe_called_ripe_at_least_once": 1
+          }
+        },
+        "uncut_views": {
+          "views": 1873,
+          "ripe_views": 272,
+          "ripe_calls": 139,
+          "unripe_calls": 1080,
+          "hold": 0.34917245061398827,
+          "ripe_call_label_ripe": 0.7913669064748201,
+          "ripe_call_borderline": 0.20863309352517986,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.40441176470588236,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.005555555555555556,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 81,
+            "with_ripe_label_called_ripe_at_least_once": 14,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        },
+        "uncut_views_strict": {
+          "views": 1873,
+          "ripe_views": 272,
+          "ripe_calls": 139,
+          "unripe_calls": 1080,
+          "hold": 0.34917245061398827,
+          "ripe_call_label_ripe": 0.7913669064748201,
+          "ripe_call_borderline": 0.20863309352517986,
+          "ripe_call_clear_error": 0.0,
+          "ripe_views_found": 0.40441176470588236,
+          "unripe_call_clear_error": 0.0,
+          "unripe_call_any_ripe_label": 0.005555555555555556,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 81,
+            "with_ripe_label_called_ripe_at_least_once": 14,
+            "never_ripe_called_ripe_at_least_once": 0
+          }
+        }
+      },
+      "color_logistic": {
+        "all_views": {
+          "views": 3023,
+          "ripe_views": 460,
+          "ripe_calls": 506,
+          "unripe_calls": 2032,
+          "hold": 0.16043665233212046,
+          "ripe_call_label_ripe": 0.6936758893280632,
+          "ripe_call_borderline": 0.24703557312252963,
+          "ripe_call_clear_error": 0.05928853754940711,
+          "ripe_views_found": 0.7630434782608696,
+          "unripe_call_clear_error": 0.001968503937007874,
+          "unripe_call_any_ripe_label": 0.013779527559055118,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 82,
+            "with_ripe_label_called_ripe_at_least_once": 26,
+            "never_ripe_called_ripe_at_least_once": 7
+          }
+        },
+        "uncut_views": {
+          "views": 1873,
+          "ripe_views": 272,
+          "ripe_calls": 291,
+          "unripe_calls": 1305,
+          "hold": 0.1478910838227443,
+          "ripe_call_label_ripe": 0.6941580756013745,
+          "ripe_call_borderline": 0.2611683848797251,
+          "ripe_call_clear_error": 0.044673539518900345,
+          "ripe_views_found": 0.7426470588235294,
+          "unripe_call_clear_error": 0.0030651340996168583,
+          "unripe_call_any_ripe_label": 0.016091954022988506,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 81,
+            "with_ripe_label_called_ripe_at_least_once": 20,
+            "never_ripe_called_ripe_at_least_once": 3
+          }
+        },
+        "uncut_views_strict": {
+          "views": 1873,
+          "ripe_views": 272,
+          "ripe_calls": 291,
+          "unripe_calls": 1305,
+          "hold": 0.1478910838227443,
+          "ripe_call_label_ripe": 0.6941580756013745,
+          "ripe_call_borderline": 0.2611683848797251,
+          "ripe_call_clear_error": 0.044673539518900345,
+          "ripe_views_found": 0.7426470588235294,
+          "unripe_call_clear_error": 0.0030651340996168583,
+          "unripe_call_any_ripe_label": 0.016091954022988506,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 81,
+            "with_ripe_label_called_ripe_at_least_once": 20,
+            "never_ripe_called_ripe_at_least_once": 3
+          }
+        }
+      },
+      "color_boosting": {
+        "all_views": {
+          "views": 3023,
+          "ripe_views": 460,
+          "ripe_calls": 553,
+          "unripe_calls": 1972,
+          "hold": 0.1647370162090639,
+          "ripe_call_label_ripe": 0.6564195298372514,
+          "ripe_call_borderline": 0.2857142857142857,
+          "ripe_call_clear_error": 0.05786618444846293,
+          "ripe_views_found": 0.7891304347826087,
+          "unripe_call_clear_error": 0.0030425963488843813,
+          "unripe_call_any_ripe_label": 0.010141987829614604,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 82,
+            "with_ripe_label_called_ripe_at_least_once": 28,
+            "never_ripe_called_ripe_at_least_once": 10
+          }
+        },
+        "uncut_views": {
+          "views": 1873,
+          "ripe_views": 272,
+          "ripe_calls": 301,
+          "unripe_calls": 1263,
+          "hold": 0.1649759743726642,
+          "ripe_call_label_ripe": 0.6877076411960132,
+          "ripe_call_borderline": 0.2724252491694352,
+          "ripe_call_clear_error": 0.03986710963455149,
+          "ripe_views_found": 0.7610294117647058,
+          "unripe_call_clear_error": 0.00395882818685669,
+          "unripe_call_any_ripe_label": 0.012668250197941409,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 81,
+            "with_ripe_label_called_ripe_at_least_once": 25,
+            "never_ripe_called_ripe_at_least_once": 3
+          }
+        },
+        "uncut_views_strict": {
+          "views": 1873,
+          "ripe_views": 272,
+          "ripe_calls": 237,
+          "unripe_calls": 1263,
+          "hold": 0.19914575547250402,
+          "ripe_call_label_ripe": 0.7721518987341772,
+          "ripe_call_borderline": 0.21518987341772153,
+          "ripe_call_clear_error": 0.012658227848101266,
+          "ripe_views_found": 0.6727941176470589,
+          "unripe_call_clear_error": 0.00395882818685669,
+          "unripe_call_any_ripe_label": 0.012668250197941409,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 81,
+            "with_ripe_label_called_ripe_at_least_once": 20,
+            "never_ripe_called_ripe_at_least_once": 2
+          }
+        }
+      },
+      "finetune_seed1": {
+        "all_views": {
+          "views": 3023,
+          "ripe_views": 460,
+          "ripe_calls": 416,
+          "unripe_calls": 1974,
+          "hold": 0.20939464108501493,
+          "ripe_call_label_ripe": 0.6682692307692307,
+          "ripe_call_borderline": 0.2668269230769231,
+          "ripe_call_clear_error": 0.06490384615384616,
+          "ripe_views_found": 0.6043478260869565,
+          "unripe_call_clear_error": 0.005572441742654508,
+          "unripe_call_any_ripe_label": 0.018743667679837893,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 82,
+            "with_ripe_label_called_ripe_at_least_once": 29,
+            "never_ripe_called_ripe_at_least_once": 10
+          }
+        },
+        "uncut_views": {
+          "views": 1873,
+          "ripe_views": 272,
+          "ripe_calls": 203,
+          "unripe_calls": 1310,
+          "hold": 0.192205018686599,
+          "ripe_call_label_ripe": 0.6945812807881774,
+          "ripe_call_borderline": 0.28078817733990147,
+          "ripe_call_clear_error": 0.024630541871921183,
+          "ripe_views_found": 0.5183823529411765,
+          "unripe_call_clear_error": 0.0061068702290076335,
+          "unripe_call_any_ripe_label": 0.021374045801526718,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 81,
+            "with_ripe_label_called_ripe_at_least_once": 21,
+            "never_ripe_called_ripe_at_least_once": 2
+          }
+        },
+        "uncut_views_strict": {
+          "views": 1873,
+          "ripe_views": 272,
+          "ripe_calls": 203,
+          "unripe_calls": 1310,
+          "hold": 0.192205018686599,
+          "ripe_call_label_ripe": 0.6945812807881774,
+          "ripe_call_borderline": 0.28078817733990147,
+          "ripe_call_clear_error": 0.024630541871921183,
+          "ripe_views_found": 0.5183823529411765,
+          "unripe_call_clear_error": 0.0061068702290076335,
+          "unripe_call_any_ripe_label": 0.021374045801526718,
+          "apples": {
+            "with_ripe_label": 33,
+            "never_ripe": 81,
+            "with_ripe_label_called_ripe_at_least_once": 21,
+            "never_ripe_called_ripe_at_least_once": 2
+          }
+        }
+      }
+    }
+  },
+  "strict_ripe_threshold": {
+    "red_share": 0.47006540332047625,
+    "color_logistic": 0.8458242158546899,
+    "color_boosting": 0.7735643401176059
+  }
+}

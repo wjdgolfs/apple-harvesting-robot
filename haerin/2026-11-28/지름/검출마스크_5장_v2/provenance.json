@@ -1,0 +1,23 @@
+{
+  "weights": "minneapple_epoch08_joint_ft_v2.pt",
+  "weights_sha256": "cf2c2f8cf5f00f802a75c3642ac1f5d947bbe11a92004d5a7d1a7c38eb04b42f",
+  "imgsz": 640,
+  "classes": null,
+  "conf": 0.25,
+  "retina_masks": true,
+  "refinement": "외곽선/audit_contours.py refine (GrabCut seeded by the predicted mask)",
+  "photos": [
+    "_MG_2669_18.png",
+    "_MG_2724_16.png",
+    "_MG_2756_08.png",
+    "_MG_2765_14.png",
+    "_MG_2800_19.png"
+  ],
+  "detections": {
+    "_MG_2669_18.png": 8,
+    "_MG_2724_16.png": 9,
+    "_MG_2756_08.png": 7,
+    "_MG_2765_14.png": 8,
+    "_MG_2800_19.png": 9
+  }
+}

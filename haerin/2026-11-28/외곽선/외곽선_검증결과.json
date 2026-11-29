@@ -1,0 +1,75 @@
+{
+  "images": [
+    "_MG_2669_18.png",
+    "_MG_2724_16.png",
+    "_MG_2756_08.png",
+    "_MG_2765_14.png",
+    "_MG_2800_19.png"
+  ],
+  "detection_provenance": {
+    "weights": "yolov8x-seg.pt",
+    "imgsz": 1280,
+    "classes": [
+      47
+    ],
+    "conf": 0.25
+  },
+  "boundary_tolerance_px": 2,
+  "matching_minimum_iou": 0.5,
+  "before": {
+    "gt": 36,
+    "predictions": 31,
+    "matches": 29,
+    "missed": 7,
+    "unmatched_predictions": 2,
+    "matched_mean_iou": 0.8024112964257127,
+    "matched_mean_boundary_precision": 0.33925190034117375,
+    "matched_mean_boundary_recall": 0.3491504162723135,
+    "matched_mean_boundary_f1": 0.3426214764458264,
+    "all_gt_mean_boundary_f1_missing_zero": 0.2760006338035824,
+    "matched_areas": {
+      "truth_px": 331997,
+      "pred_px": 396388,
+      "missing_px": 2785,
+      "excess_px": 67176,
+      "missing_fraction_of_truth": 0.008388630017741124,
+      "excess_fraction_of_predictions": 0.16947031696216838
+    },
+    "all_instance_areas": {
+      "truth_px": 369638,
+      "pred_px": 401723,
+      "missing_px": 40426,
+      "excess_px": 72511,
+      "missing_fraction_of_truth": 0.10936646124045687,
+      "excess_fraction_of_predictions": 0.18049999626608385
+    }
+  },
+  "after": {
+    "gt": 36,
+    "predictions": 31,
+    "matches": 29,
+    "missed": 7,
+    "unmatched_predictions": 2,
+    "matched_mean_iou": 0.8175449200702732,
+    "matched_mean_boundary_precision": 0.4538394180115133,
+    "matched_mean_boundary_recall": 0.4766907429860797,
+    "matched_mean_boundary_f1": 0.4628994683315822,
+    "all_gt_mean_boundary_f1_missing_zero": 0.37289123837821897,
+    "matched_areas": {
+      "truth_px": 331997,
+      "pred_px": 381633,
+      "missing_px": 7063,
+      "excess_px": 56699,
+      "missing_fraction_of_truth": 0.021274288623089967,
+      "excess_fraction_of_predictions": 0.1485694371293887
+    },
+    "all_instance_areas": {
+      "truth_px": 369638,
+      "pred_px": 386574,
+      "missing_px": 44704,
+      "excess_px": 61640,
+      "missing_fraction_of_truth": 0.12093994665050671,
+      "excess_fraction_of_predictions": 0.1594520066015821
+    }
+  }
+}

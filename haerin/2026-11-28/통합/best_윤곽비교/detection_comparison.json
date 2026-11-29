@@ -1,0 +1,75 @@
+{
+  "summary": {
+    "iou_threshold": 0.5,
+    "ripeness_model": "color",
+    "ripe_at": 0.7735643401176059,
+    "unripe_below": 0.54,
+    "images": [
+      {
+        "image": "_MG_2669_18.png",
+        "gt": 10,
+        "detections": 22,
+        "matched": 0,
+        "missed": 10,
+        "unmatched_detections": 22,
+        "mean_iou": null
+      },
+      {
+        "image": "_MG_2724_16.png",
+        "gt": 8,
+        "detections": 14,
+        "matched": 0,
+        "missed": 8,
+        "unmatched_detections": 14,
+        "mean_iou": null
+      },
+      {
+        "image": "_MG_2756_08.png",
+        "gt": 7,
+        "detections": 15,
+        "matched": 0,
+        "missed": 7,
+        "unmatched_detections": 15,
+        "mean_iou": null
+      },
+      {
+        "image": "_MG_2765_14.png",
+        "gt": 5,
+        "detections": 2,
+        "matched": 0,
+        "missed": 5,
+        "unmatched_detections": 2,
+        "mean_iou": null
+      },
+      {
+        "image": "_MG_2800_19.png",
+        "gt": 6,
+        "detections": 4,
+        "matched": 0,
+        "missed": 6,
+        "unmatched_detections": 4,
+        "mean_iou": null
+      }
+    ],
+    "total": {
+      "gt": 36,
+      "detections": 57,
+      "matched": 0,
+      "missed": 36,
+      "unmatched_detections": 57
+    },
+    "recall": 0.0,
+    "precision": 0.0,
+    "precision_note": "기존 precision 필드는 검출 중 주석과 일치한 비율이다. 이 데이터는 실측 사과만 주석을 달아 미일치 검출의 정오를 확정할 수 없다.",
+    "matched_mean_iou": null,
+    "ripeness_decision_changed": 0,
+    "diameter_used_with_gt_mask": 0,
+    "diameter_used_with_detector_mask": 0,
+    "diameter_change_mm": {
+      "n": 0,
+      "mean_abs": null,
+      "mean": null
+    }
+  },
+  "apples": []
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110mm" height="98mm" viewBox="0 0 110 98">
+  <title>10 mm grid, 8 columns and 6 rows of squares</title>
+  <defs>
+    <pattern id="grid" x="15" y="10" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="white"/>
+      <rect width="10" height="10"/>
+      <rect x="10" y="10" width="10" height="10"/>
+    </pattern>
+  </defs>
+  <rect width="110" height="98" fill="white"/>
+  <rect x="15" y="10" width="80" height="60" fill="url(#grid)"/>
+  <g stroke="black" stroke-width="0.35">
+    <path d="M30 79 H80 M30 76 V82 M80 76 V82"/>
+  </g>
+  <g font-family="sans-serif" font-size="3.2" text-anchor="middle" fill="black">
+    <text x="55" y="87">50 mm</text>
+    <text x="55" y="93">Print at 100% and verify this bar with a ruler.</text>
+  </g>
+</svg>

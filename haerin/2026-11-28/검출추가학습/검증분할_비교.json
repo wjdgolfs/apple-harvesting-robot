@@ -1,0 +1,130 @@
+{
+  "minneapple_colab_epoch08_best.pt": {
+    "MinneApple val": {
+      "box_precision": 0.7574102595343701,
+      "box_recall": 0.6728405179478774,
+      "box_map50": 0.7304011272670552,
+      "box_map50_95": 0.33026298070307825,
+      "mask_precision": 0.6763366708915536,
+      "mask_recall": 0.5928536305523685,
+      "mask_map50": 0.6240089843476369,
+      "mask_map50_95": 0.2020205389017359
+    },
+    "AmodalAppleSize val": {
+      "box_precision": 0.001746629799835386,
+      "box_recall": 0.008610086100861008,
+      "box_map50": 0.00013839183630766277,
+      "box_map50_95": 2.9069625918970258e-05,
+      "mask_precision": 0.002448414595929726,
+      "mask_recall": 0.020910209102091022,
+      "mask_map50": 0.00019437146631417357,
+      "mask_map50_95": 4.411617932757431e-05
+    },
+    "Multi-Stage val": {
+      "box_precision": 0.0,
+      "box_recall": 0.0,
+      "box_map50": 0.0,
+      "box_map50_95": 0.0,
+      "mask_precision": 0.0,
+      "mask_recall": 0.0,
+      "mask_map50": 0.0,
+      "mask_map50_95": 0.0
+    }
+  },
+  "minneapple_epoch08_amodal_ft_v1.pt": {
+    "MinneApple val": {
+      "box_precision": 0.06696149147518803,
+      "box_recall": 0.14128831339124734,
+      "box_map50": 0.018355045176806632,
+      "box_map50_95": 0.006135640817311371,
+      "mask_precision": 0.11642096022795893,
+      "mask_recall": 0.17505326995574497,
+      "mask_map50": 0.04060456062990667,
+      "mask_map50_95": 0.011246752986609761
+    },
+    "AmodalAppleSize val": {
+      "box_precision": 0.8549806016098161,
+      "box_recall": 0.7831835435776149,
+      "box_map50": 0.8851340015824877,
+      "box_map50_95": 0.7105760345203153,
+      "mask_precision": 0.8522950571951832,
+      "mask_recall": 0.7807235189773689,
+      "mask_map50": 0.8715112575178537,
+      "mask_map50_95": 0.6373378001079346
+    },
+    "Multi-Stage val": {
+      "box_precision": 0.5603808281434973,
+      "box_recall": 0.1783783783783784,
+      "box_map50": 0.18078915636944842,
+      "box_map50_95": 0.11482515607197571,
+      "mask_precision": 0.5882564680327527,
+      "mask_recall": 0.1837837837837838,
+      "mask_map50": 0.19053069356142363,
+      "mask_map50_95": 0.10529992599449393
+    }
+  },
+  "minneapple_epoch08_joint_ft_v2.pt": {
+    "MinneApple val": {
+      "box_precision": 0.7318749576673951,
+      "box_recall": 0.5856499788687276,
+      "box_map50": 0.689002760356568,
+      "box_map50_95": 0.33699945143669197,
+      "mask_precision": 0.7106406797574037,
+      "mask_recall": 0.5487624979511555,
+      "mask_map50": 0.6320738109772187,
+      "mask_map50_95": 0.23919626922542156
+    },
+    "AmodalAppleSize val": {
+      "box_precision": 0.8618076450873373,
+      "box_recall": 0.7675276752767528,
+      "box_map50": 0.872535814549856,
+      "box_map50_95": 0.6901043626123178,
+      "mask_precision": 0.8624517620187567,
+      "mask_recall": 0.771239480430493,
+      "mask_map50": 0.8662231097114496,
+      "mask_map50_95": 0.6185155719800971
+    },
+    "Multi-Stage val": {
+      "box_precision": 0.28466451189977443,
+      "box_recall": 0.08648648648648649,
+      "box_map50": 0.06731176530664426,
+      "box_map50_95": 0.035283891265112506,
+      "mask_precision": 0.25852916556134525,
+      "mask_recall": 0.0918918918918919,
+      "mask_map50": 0.06370188499577159,
+      "mask_map50_95": 0.03382312335667527
+    }
+  },
+  "minneapple_epoch08_joint_ft_v3.pt": {
+    "MinneApple val": {
+      "box_precision": 0.7473209216356025,
+      "box_recall": 0.6020858666405438,
+      "box_map50": 0.6938577696169893,
+      "box_map50_95": 0.33287455173620756,
+      "mask_precision": 0.7238279345603934,
+      "mask_recall": 0.5404032125881003,
+      "mask_map50": 0.6289628874000202,
+      "mask_map50_95": 0.2314609196706417
+    },
+    "AmodalAppleSize val": {
+      "box_precision": 0.8494800870775334,
+      "box_recall": 0.7844175842386514,
+      "box_map50": 0.8645311580220055,
+      "box_map50_95": 0.682374622785897,
+      "mask_precision": 0.8393156042503198,
+      "mask_recall": 0.7774034145585683,
+      "mask_map50": 0.8523935509059483,
+      "mask_map50_95": 0.6118473997953346
+    },
+    "Multi-Stage val": {
+      "box_precision": 0.9805374732106665,
+      "box_recall": 0.9621621621621622,
+      "box_map50": 0.9887959736635057,
+      "box_map50_95": 0.907017048504134,
+      "mask_precision": 0.9805374732106665,
+      "mask_recall": 0.9621621621621622,
+      "mask_map50": 0.9887959736635057,
+      "mask_map50_95": 0.9134483699396947
+    }
+  }
+}

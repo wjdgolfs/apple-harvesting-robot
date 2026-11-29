@@ -1,0 +1,47 @@
+{
+  "source": "AmodalAppleSize_RGB-D Fuji, modal polygons",
+  "evaluation_photos": [
+    "_MG_2654_10.png",
+    "_MG_2660_23.png",
+    "_MG_2663_17.png",
+    "_MG_2669_18.png",
+    "_MG_2677_11.png",
+    "_MG_2695_24.png",
+    "_MG_2700_16.png",
+    "_MG_2713_08.png",
+    "_MG_2719_03.png",
+    "_MG_2724_16.png",
+    "_MG_2743_14.png",
+    "_MG_2747_16.png",
+    "_MG_2749_07.png",
+    "_MG_2756_08.png",
+    "_MG_2765_14.png",
+    "_MG_2772_14.png",
+    "_MG_2793_13.png",
+    "_MG_2798_02.png",
+    "_MG_2800_19.png",
+    "_MG_6365_22.png",
+    "_MG_6366_11.png",
+    "_MG_6377_23.png",
+    "_MG_6404_11.png",
+    "_MG_6414_10.png",
+    "_MG_6418_23.png",
+    "_MG_6451_11.png",
+    "_MG_6463_03.png",
+    "_MG_6465_16.png",
+    "_MG_6495_09.png"
+  ],
+  "held_out_apples": 115,
+  "splits": {
+    "train": {
+      "photos": 1467,
+      "dropped_for_evaluation_apples": 837,
+      "apples": 4928
+    },
+    "val": {
+      "photos": 239,
+      "dropped_for_evaluation_apples": 575,
+      "apples": 813
+    }
+  }
+}

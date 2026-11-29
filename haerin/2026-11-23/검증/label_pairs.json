@@ -1,0 +1,40 @@
+{
+ "tiles": 15271,
+ "ripe_tiles": 1738,
+ "groups_ge2": 2816,
+ "groups_with_ripe": 510,
+ "conflicting_groups": 207,
+ "ripe_tiles_in_conflicting_groups": 235,
+ "pairs": {
+  "both whole": {
+   "pairs": 56,
+   "differ": 7,
+   "rate": 0.125
+  },
+  "one cut": {
+   "pairs": 482,
+   "differ": 180,
+   "rate": 0.373
+  },
+  "both cut": {
+   "pairs": 198,
+   "differ": 82,
+   "rate": 0.414
+  }
+ },
+ "all_pairs": {
+  "pairs": 3976,
+  "differ": 269,
+  "rate": 0.068
+ },
+ "one_cut_disagreements": {
+  "whole tile is ripe": 102,
+  "cut tile is ripe": 78
+ },
+ "tiles_in_conflicting_groups": {
+  "whole_ripe": 100,
+  "whole_unripe": 81,
+  "cut_ripe": 135,
+  "cut_unripe": 155
+ }
+}

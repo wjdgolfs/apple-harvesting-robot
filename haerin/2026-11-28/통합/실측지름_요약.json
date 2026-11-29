@@ -1,0 +1,438 @@
+{
+  "source": "Visible annotations, five selected RGB-D frames, repeated fruit IDs",
+  "observations": 36,
+  "distinct_ids": 21,
+  "ripeness": {
+    "hold": 8,
+    "unripe": 20,
+    "ripe": 8
+  },
+  "scope": {
+    "five_frames": {
+      "all": {
+        "n": 36,
+        "fruit_ids": 21,
+        "mae_mm": 4.217359865629661,
+        "median_absolute_mm": 3.258441924364682,
+        "max_absolute_mm": 22.660562807406315,
+        "equally_weighted_fruit_mae_mm": 4.6761187052058
+      },
+      "regular": {
+        "n": 22,
+        "fruit_ids": 15,
+        "mae_mm": 4.101750047443286,
+        "median_absolute_mm": 2.7777714366622916,
+        "max_absolute_mm": 22.660562807406315,
+        "equally_weighted_fruit_mae_mm": 4.43511172839778
+      },
+      "supplement": {
+        "n": 14,
+        "fruit_ids": 10,
+        "mae_mm": 4.399032437065395,
+        "median_absolute_mm": 3.5034116862403835,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 4.319710410915406
+      }
+    },
+    "example": {
+      "all": {
+        "n": 10,
+        "fruit_ids": 10,
+        "mae_mm": 3.1473900239551496,
+        "median_absolute_mm": 2.745953647298741,
+        "max_absolute_mm": 6.327494908419894,
+        "equally_weighted_fruit_mae_mm": 3.1473900239551496
+      },
+      "regular": {
+        "n": 4,
+        "fruit_ids": 4,
+        "mae_mm": 2.2573104906619754,
+        "median_absolute_mm": 1.9919397314702252,
+        "max_absolute_mm": 3.5197132418800976,
+        "equally_weighted_fruit_mae_mm": 2.2573104906619754
+      },
+      "supplement": {
+        "n": 6,
+        "fruit_ids": 6,
+        "mae_mm": 3.7407763794839326,
+        "median_absolute_mm": 3.3362997835476875,
+        "max_absolute_mm": 6.327494908419894,
+        "equally_weighted_fruit_mae_mm": 3.7407763794839326
+      }
+    }
+  },
+  "matched_instances": {
+    "COCO_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 31,
+        "matched": 29,
+        "missed": 7,
+        "unmatched_detections": 2
+      },
+      "annotated_mask": {
+        "n": 29,
+        "fruit_ids": 16,
+        "mae_mm": 3.6401627512718364,
+        "median_absolute_mm": 2.832959119249807,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 3.7430523359820516
+      },
+      "predicted_mask": {
+        "n": 29,
+        "fruit_ids": 16,
+        "mae_mm": 4.236254061905019,
+        "median_absolute_mm": 3.2223546757541754,
+        "max_absolute_mm": 20.114630656510812,
+        "equally_weighted_fruit_mae_mm": 4.156838980685199
+      },
+      "mask_to_mask": {
+        "n": 29,
+        "mean_abs": 2.929038990230896,
+        "mean": 1.5871263187086015
+      },
+      "different_ripeness_calls": 10
+    },
+    "외곽보정_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 31,
+        "matched": 29,
+        "missed": 7,
+        "unmatched_detections": 2
+      },
+      "annotated_mask": {
+        "n": 29,
+        "fruit_ids": 16,
+        "mae_mm": 3.6401627512718364,
+        "median_absolute_mm": 2.832959119249807,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 3.7430523359820516
+      },
+      "predicted_mask": {
+        "n": 29,
+        "fruit_ids": 16,
+        "mae_mm": 4.838331575563204,
+        "median_absolute_mm": 5.123102038178061,
+        "max_absolute_mm": 23.477969089432136,
+        "equally_weighted_fruit_mae_mm": 4.7406424499257875
+      },
+      "mask_to_mask": {
+        "n": 29,
+        "mean_abs": 3.42644641723604,
+        "mean": 1.9420885186588013
+      },
+      "different_ripeness_calls": 9
+    },
+    "best_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 57,
+        "matched": 0,
+        "missed": 36,
+        "unmatched_detections": 57
+      },
+      "annotated_mask": {
+        "n": 0,
+        "fruit_ids": 0,
+        "mae_mm": null,
+        "median_absolute_mm": null,
+        "max_absolute_mm": null,
+        "equally_weighted_fruit_mae_mm": null
+      },
+      "predicted_mask": {
+        "n": 0,
+        "fruit_ids": 0,
+        "mae_mm": null,
+        "median_absolute_mm": null,
+        "max_absolute_mm": null,
+        "equally_weighted_fruit_mae_mm": null
+      },
+      "mask_to_mask": {
+        "n": 0,
+        "mean_abs": null,
+        "mean": null
+      },
+      "different_ripeness_calls": 0
+    },
+    "best_보정_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 57,
+        "matched": 0,
+        "missed": 36,
+        "unmatched_detections": 57
+      },
+      "annotated_mask": {
+        "n": 0,
+        "fruit_ids": 0,
+        "mae_mm": null,
+        "median_absolute_mm": null,
+        "max_absolute_mm": null,
+        "equally_weighted_fruit_mae_mm": null
+      },
+      "predicted_mask": {
+        "n": 0,
+        "fruit_ids": 0,
+        "mae_mm": null,
+        "median_absolute_mm": null,
+        "max_absolute_mm": null,
+        "equally_weighted_fruit_mae_mm": null
+      },
+      "mask_to_mask": {
+        "n": 0,
+        "mean_abs": null,
+        "mean": null
+      },
+      "different_ripeness_calls": 0
+    },
+    "best_224_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 28,
+        "matched": 19,
+        "missed": 17,
+        "unmatched_detections": 9
+      },
+      "annotated_mask": {
+        "n": 19,
+        "fruit_ids": 10,
+        "mae_mm": 2.924469437559363,
+        "median_absolute_mm": 2.3048844211729573,
+        "max_absolute_mm": 9.087566535413899,
+        "equally_weighted_fruit_mae_mm": 2.8133745299549666
+      },
+      "predicted_mask": {
+        "n": 19,
+        "fruit_ids": 10,
+        "mae_mm": 9.522823236039997,
+        "median_absolute_mm": 8.445358798312625,
+        "max_absolute_mm": 24.966006451035653,
+        "equally_weighted_fruit_mae_mm": 10.143349937565588
+      },
+      "mask_to_mask": {
+        "n": 19,
+        "mean_abs": 9.109656263326364,
+        "mean": -7.5387043375678
+      },
+      "different_ripeness_calls": 7
+    },
+    "best_224_보정_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 28,
+        "matched": 19,
+        "missed": 17,
+        "unmatched_detections": 9
+      },
+      "annotated_mask": {
+        "n": 19,
+        "fruit_ids": 10,
+        "mae_mm": 2.924469437559363,
+        "median_absolute_mm": 2.3048844211729573,
+        "max_absolute_mm": 9.087566535413899,
+        "equally_weighted_fruit_mae_mm": 2.8133745299549666
+      },
+      "predicted_mask": {
+        "n": 19,
+        "fruit_ids": 10,
+        "mae_mm": 8.108091705821247,
+        "median_absolute_mm": 5.124751716103816,
+        "max_absolute_mm": 21.21623108415556,
+        "equally_weighted_fruit_mae_mm": 8.542583374220312
+      },
+      "mask_to_mask": {
+        "n": 19,
+        "mean_abs": 6.918442979051651,
+        "mean": -5.191066250613469
+      },
+      "different_ripeness_calls": 6
+    },
+    "ft_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 36,
+        "matched": 31,
+        "missed": 5,
+        "unmatched_detections": 5
+      },
+      "annotated_mask": {
+        "n": 31,
+        "fruit_ids": 17,
+        "mae_mm": 3.608804450283915,
+        "median_absolute_mm": 2.832959119249807,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 3.739193010277017
+      },
+      "predicted_mask": {
+        "n": 31,
+        "fruit_ids": 17,
+        "mae_mm": 3.4838259551940944,
+        "median_absolute_mm": 3.0926914118176114,
+        "max_absolute_mm": 16.178977615694336,
+        "equally_weighted_fruit_mae_mm": 3.6352139414038835
+      },
+      "mask_to_mask": {
+        "n": 31,
+        "mean_abs": 1.400052265360581,
+        "mean": 0.5848717843068386
+      },
+      "different_ripeness_calls": 3
+    },
+    "ft_보정_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 36,
+        "matched": 31,
+        "missed": 5,
+        "unmatched_detections": 5
+      },
+      "annotated_mask": {
+        "n": 31,
+        "fruit_ids": 17,
+        "mae_mm": 3.608804450283915,
+        "median_absolute_mm": 2.832959119249807,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 3.739193010277017
+      },
+      "predicted_mask": {
+        "n": 31,
+        "fruit_ids": 17,
+        "mae_mm": 4.1017875568606454,
+        "median_absolute_mm": 3.9886162198779544,
+        "max_absolute_mm": 17.782414521072155,
+        "equally_weighted_fruit_mae_mm": 4.417892317926523
+      },
+      "mask_to_mask": {
+        "n": 31,
+        "mean_abs": 2.3438910076860995,
+        "mean": 1.663262437706277
+      },
+      "different_ripeness_calls": 5
+    },
+    "v2_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 41,
+        "matched": 32,
+        "missed": 4,
+        "unmatched_detections": 9
+      },
+      "annotated_mask": {
+        "n": 32,
+        "fruit_ids": 18,
+        "mae_mm": 3.5719592864756233,
+        "median_absolute_mm": 2.7777714366622916,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 3.6664466879515474
+      },
+      "predicted_mask": {
+        "n": 32,
+        "fruit_ids": 18,
+        "mae_mm": 3.7824180500543862,
+        "median_absolute_mm": 2.541325639866514,
+        "max_absolute_mm": 20.560706798391863,
+        "equally_weighted_fruit_mae_mm": 4.052438311347958
+      },
+      "mask_to_mask": {
+        "n": 32,
+        "mean_abs": 1.8753306907536693,
+        "mean": 0.7629665826142693
+      },
+      "different_ripeness_calls": 6
+    },
+    "v2_보정_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 41,
+        "matched": 32,
+        "missed": 4,
+        "unmatched_detections": 9
+      },
+      "annotated_mask": {
+        "n": 32,
+        "fruit_ids": 18,
+        "mae_mm": 3.5719592864756233,
+        "median_absolute_mm": 2.7777714366622916,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 3.6664466879515474
+      },
+      "predicted_mask": {
+        "n": 32,
+        "fruit_ids": 18,
+        "mae_mm": 4.190040887842251,
+        "median_absolute_mm": 3.3408083108478976,
+        "max_absolute_mm": 20.585582241012702,
+        "equally_weighted_fruit_mae_mm": 4.378000822831629
+      },
+      "mask_to_mask": {
+        "n": 32,
+        "mean_abs": 2.580801429071097,
+        "mean": 1.8368144158456952
+      },
+      "different_ripeness_calls": 6
+    },
+    "v3_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 38,
+        "matched": 32,
+        "missed": 4,
+        "unmatched_detections": 6
+      },
+      "annotated_mask": {
+        "n": 32,
+        "fruit_ids": 18,
+        "mae_mm": 3.5767499538199328,
+        "median_absolute_mm": 2.7777714366622916,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 3.6749634298969864
+      },
+      "predicted_mask": {
+        "n": 32,
+        "fruit_ids": 18,
+        "mae_mm": 3.9882371682137125,
+        "median_absolute_mm": 3.079444105191051,
+        "max_absolute_mm": 20.951930957202578,
+        "equally_weighted_fruit_mae_mm": 4.256604214581009
+      },
+      "mask_to_mask": {
+        "n": 32,
+        "mean_abs": 1.4316101566549162,
+        "mean": -0.19422513504905892
+      },
+      "different_ripeness_calls": 7
+    },
+    "v3_보정_윤곽비교": {
+      "total": {
+        "gt": 36,
+        "detections": 38,
+        "matched": 32,
+        "missed": 4,
+        "unmatched_detections": 6
+      },
+      "annotated_mask": {
+        "n": 32,
+        "fruit_ids": 18,
+        "mae_mm": 3.5767499538199328,
+        "median_absolute_mm": 2.7777714366622916,
+        "max_absolute_mm": 14.14927137230599,
+        "equally_weighted_fruit_mae_mm": 3.6749634298969864
+      },
+      "predicted_mask": {
+        "n": 32,
+        "fruit_ids": 18,
+        "mae_mm": 4.4739766674953065,
+        "median_absolute_mm": 4.351980563070541,
+        "max_absolute_mm": 20.00982335772742,
+        "equally_weighted_fruit_mae_mm": 4.596872059811734
+      },
+      "mask_to_mask": {
+        "n": 32,
+        "mean_abs": 2.0637462865978105,
+        "mean": 1.1139835865676246
+      },
+      "different_ripeness_calls": 6
+    }
+  }
+}

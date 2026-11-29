@@ -1,0 +1,15 @@
+{
+  "archive": "dataset-20260508.zip",
+  "splits": {
+    "train": {
+      "photos": 1041,
+      "apples": 1981,
+      "regions_without_polygon": 0
+    },
+    "val": {
+      "photos": 126,
+      "apples": 185,
+      "regions_without_polygon": 0
+    }
+  }
+}

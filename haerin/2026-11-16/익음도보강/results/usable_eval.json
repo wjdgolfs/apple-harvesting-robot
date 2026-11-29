@@ -1,0 +1,506 @@
+{
+  "target_precision": 0.9,
+  "units": {
+    "val": {
+      "tiles": 1151,
+      "cut_tiles_dropped": 389,
+      "units": 727,
+      "ripe_units": 101,
+      "apples": 81
+    },
+    "test": {
+      "tiles": 3023,
+      "cut_tiles_dropped": 1150,
+      "units": 1778,
+      "ripe_units": 259,
+      "apples": 114
+    }
+  },
+  "validation": {
+    "red_share": {
+      "unit_ap": 0.7987715025384873,
+      "k1": {
+        "apples": 81,
+        "ripe_apples": 7,
+        "ap": 0.7391925431447838,
+        "hold_rate": 0.9628395061728395,
+        "ripe_call_precision": 0.9388888888888888,
+        "ripe_found": 0.39761904761904754,
+        "unripe_call_precision": null,
+        "decided_accuracy": 0.9388888888888888
+      },
+      "k3": {
+        "apples": 58,
+        "ripe_apples": 7,
+        "ap": 0.8020121625164016,
+        "hold_rate": 0.24258620689655175,
+        "ripe_call_precision": 0.9175,
+        "ripe_found": 0.4142857142857142,
+        "unripe_call_precision": 0.9917223139877706,
+        "decided_accuracy": 0.985151773920937
+      },
+      "k5": {
+        "apples": 52,
+        "ripe_apples": 7,
+        "ap": 0.8195972599197943,
+        "hold_rate": 0.2416025641025641,
+        "ripe_call_precision": 0.9172222222222223,
+        "ripe_found": 0.4247619047619047,
+        "unripe_call_precision": 0.9905620093777986,
+        "decided_accuracy": 0.9831306165664316
+      }
+    },
+    "color_logistic": {
+      "unit_ap": 0.8820982007437624,
+      "k1": {
+        "apples": 81,
+        "ripe_apples": 7,
+        "ap": 0.7930903299929798,
+        "hold_rate": 0.24526748971193418,
+        "ripe_call_precision": 0.9144444444444446,
+        "ripe_found": 0.4923809523809524,
+        "unripe_call_precision": 0.9943623761534458,
+        "decided_accuracy": 0.9886233979186835
+      },
+      "k3": {
+        "apples": 58,
+        "ripe_apples": 7,
+        "ap": 0.8430050932162831,
+        "hold_rate": 0.19758620689655174,
+        "ripe_call_precision": 0.910079365079365,
+        "ripe_found": 0.5642857142857143,
+        "unripe_call_precision": 0.9919892821879492,
+        "decided_accuracy": 0.9834633119568762
+      },
+      "k5": {
+        "apples": 52,
+        "ripe_apples": 7,
+        "ap": 0.8500456051884623,
+        "hold_rate": 0.1795512820512821,
+        "ripe_call_precision": 0.9117698412698413,
+        "ripe_found": 0.5828571428571427,
+        "unripe_call_precision": 0.9910050333734546,
+        "decided_accuracy": 0.981487993718394
+      }
+    },
+    "color_boosting": {
+      "unit_ap": 0.8902871898215382,
+      "k1": {
+        "apples": 81,
+        "ripe_apples": 7,
+        "ap": 0.7864334969949958,
+        "hold_rate": 0.24469135802469139,
+        "ripe_call_precision": 0.9826666666666667,
+        "ripe_found": 0.5604761904761905,
+        "unripe_call_precision": 0.9954521653362679,
+        "decided_accuracy": 0.994349529944568
+      },
+      "k3": {
+        "apples": 58,
+        "ripe_apples": 7,
+        "ap": 0.8488479693312732,
+        "hold_rate": 0.1863793103448276,
+        "ripe_call_precision": 0.9105,
+        "ripe_found": 0.5919047619047618,
+        "unripe_call_precision": 0.9918984627041237,
+        "decided_accuracy": 0.9830289757295354
+      },
+      "k5": {
+        "apples": 52,
+        "ripe_apples": 7,
+        "ap": 0.853143785253029,
+        "hold_rate": 0.16814102564102565,
+        "ripe_call_precision": 0.9147698412698412,
+        "ripe_found": 0.5866666666666666,
+        "unripe_call_precision": 0.9911024709907895,
+        "decided_accuracy": 0.981704945281654
+      }
+    },
+    "color_logistic_uncut": {
+      "unit_ap": 0.783291498872194,
+      "k1": {
+        "apples": 81,
+        "ripe_apples": 7,
+        "ap": 0.7075344855825879,
+        "hold_rate": 0.324485596707819,
+        "ripe_call_precision": 0.924611111111111,
+        "ripe_found": 0.44333333333333325,
+        "unripe_call_precision": 0.9940087559395541,
+        "decided_accuracy": 0.9890267609448201
+      },
+      "k3": {
+        "apples": 58,
+        "ripe_apples": 7,
+        "ap": 0.7527341730337085,
+        "hold_rate": 0.22396551724137925,
+        "ripe_call_precision": 0.919611111111111,
+        "ripe_found": 0.327142857142857,
+        "unripe_call_precision": 0.9919088113258562,
+        "decided_accuracy": 0.9867985960032994
+      },
+      "k5": {
+        "apples": 52,
+        "ripe_apples": 7,
+        "ap": 0.7823186661611032,
+        "hold_rate": 0.20916666666666667,
+        "ripe_call_precision": 0.9217222222222222,
+        "ripe_found": 0.32190476190476186,
+        "unripe_call_precision": 0.9911116103266295,
+        "decided_accuracy": 0.9856687888800764
+      }
+    },
+    "finetune_seed1": {
+      "unit_ap": 0.8807917958251937,
+      "k1": {
+        "apples": 81,
+        "ripe_apples": 7,
+        "ap": 0.7580054419749714,
+        "hold_rate": 0.5422633744855966,
+        "ripe_call_precision": 1.0,
+        "ripe_found": 0.35095238095238085,
+        "unripe_call_precision": 0.9909445025488833,
+        "decided_accuracy": 0.9915582898897001
+      },
+      "k3": {
+        "apples": 58,
+        "ripe_apples": 7,
+        "ap": 0.8071379518044134,
+        "hold_rate": 0.24206896551724139,
+        "ripe_call_precision": 0.9103968253968253,
+        "ripe_found": 0.5999999999999999,
+        "unripe_call_precision": 0.99125862303676,
+        "decided_accuracy": 0.981707880819492
+      },
+      "k5": {
+        "apples": 52,
+        "ripe_apples": 7,
+        "ap": 0.8058994291741968,
+        "hold_rate": 0.20461538461538462,
+        "ripe_call_precision": 0.9112222222222223,
+        "ripe_found": 0.58,
+        "unripe_call_precision": 0.9906976206976208,
+        "decided_accuracy": 0.9809217255874942
+      }
+    },
+    "stack": {
+      "unit_ap": 0.7419469227225525,
+      "k1": {
+        "apples": 81,
+        "ripe_apples": 7,
+        "ap": 0.64688681892974,
+        "hold_rate": 0.2973662551440329,
+        "ripe_call_precision": 0.9333333333333333,
+        "ripe_found": 0.28571428571428564,
+        "unripe_call_precision": 0.9948108807421379,
+        "decided_accuracy": 0.9915186072536174
+      },
+      "k3": {
+        "apples": 58,
+        "ripe_apples": 7,
+        "ap": 0.718217762897086,
+        "hold_rate": 0.257816091954023,
+        "ripe_call_precision": 0.9198333333333333,
+        "ripe_found": 0.37333333333333324,
+        "unripe_call_precision": 0.9915859091749619,
+        "decided_accuracy": 0.9855938126676494
+      },
+      "k5": {
+        "apples": 52,
+        "ripe_apples": 7,
+        "ap": 0.7109263854726039,
+        "hold_rate": 0.25730769230769224,
+        "ripe_call_precision": 0.9202777777777778,
+        "ripe_found": 0.3790476190476189,
+        "unripe_call_precision": 0.9904097518571203,
+        "decided_accuracy": 0.9836206730083495
+      }
+    }
+  },
+  "test": {
+    "red_share": {
+      "unit_ap": 0.7144185657328564,
+      "k1": {
+        "apples": 114,
+        "ripe_apples": 9,
+        "ap": 0.5979962145507236,
+        "hold_rate": 0.991081871345029,
+        "ripe_call_precision": 0.830607476635514,
+        "ripe_found": 0.09222222222222222,
+        "unripe_call_precision": null,
+        "decided_accuracy": 0.5925
+      },
+      "k3": {
+        "apples": 107,
+        "ripe_apples": 9,
+        "ap": 0.630295913057768,
+        "hold_rate": 0.3402492211838007,
+        "ripe_call_precision": 0.796969696969697,
+        "ripe_found": 0.12296296296296298,
+        "unripe_call_precision": 1.0,
+        "decided_accuracy": 0.9952257550413467
+      },
+      "k5": {
+        "apples": 104,
+        "ripe_apples": 9,
+        "ap": 0.650136226236286,
+        "hold_rate": 0.34185897435897433,
+        "ripe_call_precision": 0.8686690223792697,
+        "ripe_found": 0.1337037037037037,
+        "unripe_call_precision": 1.0,
+        "decided_accuracy": 0.9964316859515342
+      }
+    },
+    "color_logistic": {
+      "unit_ap": 0.713121942762333,
+      "k1": {
+        "apples": 114,
+        "ripe_apples": 9,
+        "ap": 0.5434809496184076,
+        "hold_rate": 0.3088011695906433,
+        "ripe_call_precision": 0.5615384615384615,
+        "ripe_found": 0.18000000000000002,
+        "unripe_call_precision": 0.9932187175477762,
+        "decided_accuracy": 0.9782750155224774
+      },
+      "k3": {
+        "apples": 107,
+        "ripe_apples": 9,
+        "ap": 0.6173981698684637,
+        "hold_rate": 0.18317757009345798,
+        "ripe_call_precision": 0.6704801587301588,
+        "ripe_found": 0.36444444444444446,
+        "unripe_call_precision": 0.995251176089261,
+        "decided_accuracy": 0.9775026925108362
+      },
+      "k5": {
+        "apples": 104,
+        "ripe_apples": 9,
+        "ap": 0.6443158762420664,
+        "hold_rate": 0.13291666666666666,
+        "ripe_call_precision": 0.6518783068783068,
+        "ripe_found": 0.4718518518518518,
+        "unripe_call_precision": 0.9915658653718398,
+        "decided_accuracy": 0.9672032584469828
+      }
+    },
+    "color_boosting": {
+      "unit_ap": 0.7018225674355881,
+      "k1": {
+        "apples": 114,
+        "ripe_apples": 9,
+        "ap": 0.5002467344628208,
+        "hold_rate": 0.3032748538011696,
+        "ripe_call_precision": 0.45896639592291766,
+        "ripe_found": 0.1874074074074074,
+        "unripe_call_precision": 0.994702635833381,
+        "decided_accuracy": 0.973176230768506
+      },
+      "k3": {
+        "apples": 107,
+        "ripe_apples": 9,
+        "ap": 0.5802584170369007,
+        "hold_rate": 0.2045794392523365,
+        "ripe_call_precision": 0.627383597883598,
+        "ripe_found": 0.30296296296296293,
+        "unripe_call_precision": 0.9946860918333357,
+        "decided_accuracy": 0.9758591791403315
+      },
+      "k5": {
+        "apples": 104,
+        "ripe_apples": 9,
+        "ap": 0.5988242675207168,
+        "hold_rate": 0.17464743589743587,
+        "ripe_call_precision": 0.6205992063492064,
+        "ripe_found": 0.3814814814814815,
+        "unripe_call_precision": 0.9952326316471379,
+        "decided_accuracy": 0.9718188164493927
+      }
+    },
+    "color_logistic_uncut": {
+      "unit_ap": 0.5814366516711126,
+      "k1": {
+        "apples": 114,
+        "ripe_apples": 9,
+        "ap": 0.5716658598576949,
+        "hold_rate": 0.3225730994152047,
+        "ripe_call_precision": 0.648968253968254,
+        "ripe_found": 0.2596296296296296,
+        "unripe_call_precision": 0.992924182018308,
+        "decided_accuracy": 0.9761014028417797
+      },
+      "k3": {
+        "apples": 107,
+        "ripe_apples": 9,
+        "ap": 0.6044924454114554,
+        "hold_rate": 0.24214953271028036,
+        "ripe_call_precision": 0.759,
+        "ripe_found": 0.17962962962962964,
+        "unripe_call_precision": 0.9945457270518474,
+        "decided_accuracy": 0.9866791265958685
+      },
+      "k5": {
+        "apples": 104,
+        "ripe_apples": 9,
+        "ap": 0.6391269728472605,
+        "hold_rate": 0.2159935897435898,
+        "ripe_call_precision": 0.7122222222222223,
+        "ripe_found": 0.1814814814814815,
+        "unripe_call_precision": 0.996284418495743,
+        "decided_accuracy": 0.9863336170482648
+      }
+    },
+    "finetune_seed1": {
+      "unit_ap": 0.6373537997460226,
+      "k1": {
+        "apples": 114,
+        "ripe_apples": 9,
+        "ap": 0.5649280594530641,
+        "hold_rate": 0.5055555555555555,
+        "ripe_call_precision": 0.8333333333333334,
+        "ripe_found": 0.06814814814814815,
+        "unripe_call_precision": 0.9960810791070549,
+        "decided_accuracy": 0.9938082718283823
+      },
+      "k3": {
+        "apples": 107,
+        "ripe_apples": 9,
+        "ap": 0.6412953304178143,
+        "hold_rate": 0.21757009345794392,
+        "ripe_call_precision": 0.8087222222222222,
+        "ripe_found": 0.25074074074074076,
+        "unripe_call_precision": 0.9888574607293471,
+        "decided_accuracy": 0.9821827774996241
+      },
+      "k5": {
+        "apples": 104,
+        "ripe_apples": 9,
+        "ap": 0.6650439304608637,
+        "hold_rate": 0.18246794871794872,
+        "ripe_call_precision": 0.829111111111111,
+        "ripe_found": 0.2611111111111111,
+        "unripe_call_precision": 0.9839846794294378,
+        "decided_accuracy": 0.9782410314765686
+      }
+    },
+    "stack": {
+      "unit_ap": 0.5604643181277181,
+      "k1": {
+        "apples": 114,
+        "ripe_apples": 9,
+        "ap": 0.4242556599676468,
+        "hold_rate": 0.30710526315789477,
+        "ripe_call_precision": 1.0,
+        "ripe_found": 0.04962962962962963,
+        "unripe_call_precision": 0.9821660748037857,
+        "decided_accuracy": 0.982260223610369
+      },
+      "k3": {
+        "apples": 107,
+        "ripe_apples": 9,
+        "ap": 0.4228034470694519,
+        "hold_rate": 0.18429906542056076,
+        "ripe_call_precision": 0.39811111111111114,
+        "ripe_found": 0.15666666666666668,
+        "unripe_call_precision": 0.9775848614248429,
+        "decided_accuracy": 0.9565434641679073
+      },
+      "k5": {
+        "apples": 104,
+        "ripe_apples": 9,
+        "ap": 0.4259053831483414,
+        "hold_rate": 0.1638782051282051,
+        "ripe_call_precision": 0.4590000000000001,
+        "ripe_found": 0.17925925925925928,
+        "unripe_call_precision": 0.9736831746210756,
+        "decided_accuracy": 0.9540529362642686
+      }
+    }
+  },
+  "thresholds": {
+    "red_share": {
+      "1": [
+        0.618233211512106,
+        0.0
+      ],
+      "3": [
+        0.5783866268612862,
+        0.01144541156873088
+      ],
+      "5": [
+        0.571784764927205,
+        0.016654455185800738
+      ]
+    },
+    "color_logistic": {
+      "1": [
+        0.9561887559645544,
+        0.14590137181024876
+      ],
+      "3": [
+        0.907647985586347,
+        0.3940742447554057
+      ],
+      "5": [
+        0.8782573796162122,
+        0.4668951946514923
+      ]
+    },
+    "color_boosting": {
+      "1": [
+        0.95814792983183,
+        0.01832701121676831
+      ],
+      "3": [
+        0.8196602265860048,
+        0.2655945086380103
+      ],
+      "5": [
+        0.7714165604837093,
+        0.3142307909525973
+      ]
+    },
+    "color_logistic_uncut": {
+      "1": [
+        0.9291172665829045,
+        0.0872727576764519
+      ],
+      "3": [
+        0.9184753177246187,
+        0.36645209251258065
+      ],
+      "5": [
+        0.9093434104058415,
+        0.43181451811702515
+      ]
+    },
+    "finetune_seed1": {
+      "1": [
+        4.6875,
+        -6.65625
+      ],
+      "3": [
+        2.4114583333333335,
+        -3.9661458333333335
+      ],
+      "5": [
+        2.2015625,
+        -3.363037109375
+      ]
+    },
+    "stack": {
+      "1": [
+        0.9994060198067737,
+        0.08228005366574252
+      ],
+      "3": [
+        0.8759032237472016,
+        0.2657426568073633
+      ],
+      "5": [
+        0.8605945989656958,
+        0.31692725549136797
+      ]
+    }
+  },
+  "chosen": "color_boosting"
+}

@@ -1,0 +1,325 @@
+{
+  "source": "https://doi.org/10.17632/gfcmdbvw65.4",
+  "archive": "dataset-20260508.zip",
+  "split": "test_resize (640 x 480)",
+  "input": 640,
+  "confidence": 0.25,
+  "mask_iou": 0.5,
+  "size_proxy": "annotated box width / frame width; distance not recorded",
+  "clean_rule": "no train/val file with the same base name and difference hash > 30/256 bits from all train/val photos",
+  "results": {
+    "minneapple_colab_epoch08_best.pt": {
+      "all": {
+        "summary": {
+          "recall": 0.0,
+          "matched": "0/409",
+          "photos": 239,
+          "matched_mean_iou": null,
+          "unmatched_predictions": 1822,
+          "by_group": {
+            "immature apple": "0/141",
+            "mature apple": "0/131",
+            "semi-mature apple": "0/136",
+            "unknown": "0/1",
+            "width 10-25%": "0/168",
+            "width < 10%": "0/7",
+            "width >= 25%": "0/234"
+          }
+        },
+        "totals": {
+          "images": 239,
+          "ground_truth": 409,
+          "matched": 0,
+          "predictions": 1822,
+          "mature apple_total": 131,
+          "mature apple_matched": 0,
+          "width 10-25%_total": 168,
+          "width 10-25%_matched": 0,
+          "width >= 25%_total": 234,
+          "width >= 25%_matched": 0,
+          "semi-mature apple_total": 136,
+          "semi-mature apple_matched": 0,
+          "immature apple_total": 141,
+          "immature apple_matched": 0,
+          "unknown_total": 1,
+          "unknown_matched": 0,
+          "width < 10%_total": 7,
+          "width < 10%_matched": 0
+        }
+      },
+      "clean": {
+        "summary": {
+          "recall": 0.0,
+          "matched": "0/326",
+          "photos": 183,
+          "matched_mean_iou": null,
+          "unmatched_predictions": 1313,
+          "by_group": {
+            "immature apple": "0/140",
+            "mature apple": "0/111",
+            "semi-mature apple": "0/74",
+            "unknown": "0/1",
+            "width 10-25%": "0/153",
+            "width < 10%": "0/7",
+            "width >= 25%": "0/166"
+          }
+        },
+        "totals": {
+          "images": 183,
+          "ground_truth": 326,
+          "matched": 0,
+          "predictions": 1313,
+          "mature apple_total": 111,
+          "mature apple_matched": 0,
+          "width 10-25%_total": 153,
+          "width 10-25%_matched": 0,
+          "width >= 25%_total": 166,
+          "width >= 25%_matched": 0,
+          "immature apple_total": 140,
+          "immature apple_matched": 0,
+          "semi-mature apple_total": 74,
+          "semi-mature apple_matched": 0,
+          "unknown_total": 1,
+          "unknown_matched": 0,
+          "width < 10%_total": 7,
+          "width < 10%_matched": 0
+        }
+      }
+    },
+    "minneapple_epoch08_amodal_ft_v1.pt": {
+      "all": {
+        "summary": {
+          "recall": 0.2885085574572127,
+          "matched": "118/409",
+          "photos": 239,
+          "matched_mean_iou": 0.7971534158311613,
+          "unmatched_predictions": 336,
+          "by_group": {
+            "immature apple": "21/141",
+            "mature apple": "59/131",
+            "semi-mature apple": "38/136",
+            "unknown": "0/1",
+            "width 10-25%": "66/168",
+            "width < 10%": "6/7",
+            "width >= 25%": "46/234"
+          }
+        },
+        "totals": {
+          "images": 239,
+          "ground_truth": 409,
+          "matched": 118,
+          "predictions": 454,
+          "mature apple_total": 131,
+          "mature apple_matched": 59,
+          "width 10-25%_total": 168,
+          "width 10-25%_matched": 66,
+          "width >= 25%_total": 234,
+          "width >= 25%_matched": 46,
+          "semi-mature apple_total": 136,
+          "semi-mature apple_matched": 38,
+          "immature apple_total": 141,
+          "immature apple_matched": 21,
+          "unknown_total": 1,
+          "unknown_matched": 0,
+          "width < 10%_total": 7,
+          "width < 10%_matched": 6
+        }
+      },
+      "clean": {
+        "summary": {
+          "recall": 0.29141104294478526,
+          "matched": "95/326",
+          "photos": 183,
+          "matched_mean_iou": 0.8026248315604885,
+          "unmatched_predictions": 253,
+          "by_group": {
+            "immature apple": "21/140",
+            "mature apple": "53/111",
+            "semi-mature apple": "21/74",
+            "unknown": "0/1",
+            "width 10-25%": "55/153",
+            "width < 10%": "6/7",
+            "width >= 25%": "34/166"
+          }
+        },
+        "totals": {
+          "images": 183,
+          "ground_truth": 326,
+          "matched": 95,
+          "predictions": 348,
+          "mature apple_total": 111,
+          "mature apple_matched": 53,
+          "width 10-25%_total": 153,
+          "width 10-25%_matched": 55,
+          "width >= 25%_total": 166,
+          "width >= 25%_matched": 34,
+          "immature apple_total": 140,
+          "immature apple_matched": 21,
+          "semi-mature apple_total": 74,
+          "semi-mature apple_matched": 21,
+          "unknown_total": 1,
+          "unknown_matched": 0,
+          "width < 10%_total": 7,
+          "width < 10%_matched": 6
+        }
+      }
+    },
+    "minneapple_epoch08_joint_ft_v2.pt": {
+      "all": {
+        "summary": {
+          "recall": 0.1198044009779951,
+          "matched": "49/409",
+          "photos": 239,
+          "matched_mean_iou": 0.8233538098422318,
+          "unmatched_predictions": 318,
+          "by_group": {
+            "immature apple": "5/141",
+            "mature apple": "18/131",
+            "semi-mature apple": "26/136",
+            "unknown": "0/1",
+            "width 10-25%": "39/168",
+            "width < 10%": "2/7",
+            "width >= 25%": "8/234"
+          }
+        },
+        "totals": {
+          "images": 239,
+          "ground_truth": 409,
+          "matched": 49,
+          "predictions": 367,
+          "mature apple_total": 131,
+          "mature apple_matched": 18,
+          "width 10-25%_total": 168,
+          "width 10-25%_matched": 39,
+          "width >= 25%_total": 234,
+          "width >= 25%_matched": 8,
+          "semi-mature apple_total": 136,
+          "semi-mature apple_matched": 26,
+          "immature apple_total": 141,
+          "immature apple_matched": 5,
+          "unknown_total": 1,
+          "unknown_matched": 0,
+          "width < 10%_total": 7,
+          "width < 10%_matched": 2
+        }
+      },
+      "clean": {
+        "summary": {
+          "recall": 0.11349693251533742,
+          "matched": "37/326",
+          "photos": 183,
+          "matched_mean_iou": 0.8399070534926969,
+          "unmatched_predictions": 276,
+          "by_group": {
+            "immature apple": "5/140",
+            "mature apple": "18/111",
+            "semi-mature apple": "14/74",
+            "unknown": "0/1",
+            "width 10-25%": "29/153",
+            "width < 10%": "2/7",
+            "width >= 25%": "6/166"
+          }
+        },
+        "totals": {
+          "images": 183,
+          "ground_truth": 326,
+          "matched": 37,
+          "predictions": 313,
+          "mature apple_total": 111,
+          "mature apple_matched": 18,
+          "width 10-25%_total": 153,
+          "width 10-25%_matched": 29,
+          "width >= 25%_total": 166,
+          "width >= 25%_matched": 6,
+          "immature apple_total": 140,
+          "immature apple_matched": 5,
+          "semi-mature apple_total": 74,
+          "semi-mature apple_matched": 14,
+          "unknown_total": 1,
+          "unknown_matched": 0,
+          "width < 10%_total": 7,
+          "width < 10%_matched": 2
+        }
+      }
+    },
+    "minneapple_epoch08_joint_ft_v3.pt": {
+      "all": {
+        "summary": {
+          "recall": 0.9926650366748166,
+          "matched": "406/409",
+          "photos": 239,
+          "matched_mean_iou": 0.9461283510032796,
+          "unmatched_predictions": 69,
+          "by_group": {
+            "immature apple": "139/141",
+            "mature apple": "131/131",
+            "semi-mature apple": "136/136",
+            "unknown": "0/1",
+            "width 10-25%": "166/168",
+            "width < 10%": "7/7",
+            "width >= 25%": "233/234"
+          }
+        },
+        "totals": {
+          "images": 239,
+          "ground_truth": 409,
+          "matched": 406,
+          "predictions": 475,
+          "mature apple_total": 131,
+          "mature apple_matched": 131,
+          "width 10-25%_total": 168,
+          "width 10-25%_matched": 166,
+          "width >= 25%_total": 234,
+          "width >= 25%_matched": 233,
+          "semi-mature apple_total": 136,
+          "semi-mature apple_matched": 136,
+          "immature apple_total": 141,
+          "immature apple_matched": 139,
+          "unknown_total": 1,
+          "unknown_matched": 0,
+          "width < 10%_total": 7,
+          "width < 10%_matched": 7
+        }
+      },
+      "clean": {
+        "summary": {
+          "recall": 0.99079754601227,
+          "matched": "323/326",
+          "photos": 183,
+          "matched_mean_iou": 0.9444319639596966,
+          "unmatched_predictions": 60,
+          "by_group": {
+            "immature apple": "138/140",
+            "mature apple": "111/111",
+            "semi-mature apple": "74/74",
+            "unknown": "0/1",
+            "width 10-25%": "151/153",
+            "width < 10%": "7/7",
+            "width >= 25%": "165/166"
+          }
+        },
+        "totals": {
+          "images": 183,
+          "ground_truth": 326,
+          "matched": 323,
+          "predictions": 383,
+          "mature apple_total": 111,
+          "mature apple_matched": 111,
+          "width 10-25%_total": 153,
+          "width 10-25%_matched": 151,
+          "width >= 25%_total": 166,
+          "width >= 25%_matched": 165,
+          "immature apple_total": 140,
+          "immature apple_matched": 138,
+          "semi-mature apple_total": 74,
+          "semi-mature apple_matched": 74,
+          "unknown_total": 1,
+          "unknown_matched": 0,
+          "width < 10%_total": 7,
+          "width < 10%_matched": 7
+        }
+      }
+    }
+  },
+  "clean_photos": 183
+}

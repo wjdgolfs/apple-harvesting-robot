@@ -1,0 +1,523 @@
+{
+  "target": "fraction of clean images labelled ripe for that fruit in its own split",
+  "train_rows_with_augmentation": 4982,
+  "unique_apples": {
+    "test": 115,
+    "val": 84,
+    "train": 274
+  },
+  "clean_regions": {
+    "test": 3023,
+    "val": 1151,
+    "train": 2491
+  },
+  "thresholds": {
+    "baseline_original": {
+      "ripe_ge": 0.7735643401176059,
+      "unripe_lt": 0.28467687631113414
+    },
+    "baseline_slide054": {
+      "ripe_ge": 0.7735643401176059,
+      "unripe_lt": 0.54
+    },
+    "fruit_share": {
+      "ripe_ge": 0.19291208974057975,
+      "unripe_lt": 0.15375584952787869
+    }
+  },
+  "scores": "fruit_share is a colour-based estimate of how often the fruit was labelled ripe, not physiological maturity",
+  "policy": "Fit only on training, with equal total row weight per apple. Keep published baseline unless soft model reduces validation holds, preserves ripe-photo recall and both error budgets.",
+  "val": {
+    "baseline_original": {
+      "uncut": {
+        "n": 762,
+        "ripe_labels": 107,
+        "ripe_calls": 93,
+        "unripe_calls": 575,
+        "holds": 94,
+        "hold_rate": 0.12335958005249344,
+        "never_ripe_among_ripe_n": 0,
+        "never_ripe_among_ripe_rate": 0.0,
+        "photo_ripe_among_unripe_n": 5,
+        "photo_ripe_among_unripe_rate": 0.008695652173913044,
+        "ripe_photo_precision": 0.8602150537634409,
+        "ripe_photo_recall": 0.7476635514018691,
+        "photo_ap": 0.8927338930625706,
+        "label_share_mae": 0.08738553983345816
+      },
+      "all": {
+        "n": 1151,
+        "ripe_labels": 170,
+        "ripe_calls": 145,
+        "unripe_calls": 864,
+        "holds": 142,
+        "hold_rate": 0.12337098175499565,
+        "never_ripe_among_ripe_n": 0,
+        "never_ripe_among_ripe_rate": 0.0,
+        "photo_ripe_among_unripe_n": 8,
+        "photo_ripe_among_unripe_rate": 0.009259259259259259,
+        "ripe_photo_precision": 0.8620689655172413,
+        "ripe_photo_recall": 0.7352941176470589,
+        "photo_ap": 0.8969391788078847,
+        "label_share_mae": 0.09124657574217475
+      },
+      "five_distinct_raw_frames": {
+        "first": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 7,
+          "ripe_calls": 7,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 1
+        },
+        "largest_visible": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 8,
+          "ripe_calls": 7,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 1
+        },
+        "mean_five": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 12,
+          "ripe_calls": 4,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 0
+        }
+      }
+    },
+    "baseline_slide054": {
+      "uncut": {
+        "n": 762,
+        "ripe_labels": 107,
+        "ripe_calls": 93,
+        "unripe_calls": 632,
+        "holds": 37,
+        "hold_rate": 0.048556430446194225,
+        "never_ripe_among_ripe_n": 0,
+        "never_ripe_among_ripe_rate": 0.0,
+        "photo_ripe_among_unripe_n": 17,
+        "photo_ripe_among_unripe_rate": 0.02689873417721519,
+        "ripe_photo_precision": 0.8602150537634409,
+        "ripe_photo_recall": 0.7476635514018691,
+        "photo_ap": 0.8927338930625706,
+        "label_share_mae": 0.08738553983345816
+      },
+      "all": {
+        "n": 1151,
+        "ripe_labels": 170,
+        "ripe_calls": 145,
+        "unripe_calls": 939,
+        "holds": 67,
+        "hold_rate": 0.05821025195482189,
+        "never_ripe_among_ripe_n": 0,
+        "never_ripe_among_ripe_rate": 0.0,
+        "photo_ripe_among_unripe_n": 21,
+        "photo_ripe_among_unripe_rate": 0.022364217252396165,
+        "ripe_photo_precision": 0.8620689655172413,
+        "ripe_photo_recall": 0.7352941176470589,
+        "photo_ap": 0.8969391788078847,
+        "label_share_mae": 0.09124657574217475
+      },
+      "five_distinct_raw_frames": {
+        "first": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 4,
+          "ripe_calls": 7,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 1
+        },
+        "largest_visible": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 4,
+          "ripe_calls": 7,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 1
+        },
+        "mean_five": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 7,
+          "ripe_calls": 4,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 0
+        }
+      }
+    },
+    "fruit_share": {
+      "uncut": {
+        "n": 762,
+        "ripe_labels": 107,
+        "ripe_calls": 106,
+        "unripe_calls": 629,
+        "holds": 27,
+        "hold_rate": 0.03543307086614173,
+        "never_ripe_among_ripe_n": 0,
+        "never_ripe_among_ripe_rate": 0.0,
+        "photo_ripe_among_unripe_n": 17,
+        "photo_ripe_among_unripe_rate": 0.02702702702702703,
+        "ripe_photo_precision": 0.8018867924528302,
+        "ripe_photo_recall": 0.794392523364486,
+        "photo_ap": 0.8827982976211908,
+        "label_share_mae": 0.06310554653758867
+      },
+      "all": {
+        "n": 1151,
+        "ripe_labels": 170,
+        "ripe_calls": 166,
+        "unripe_calls": 941,
+        "holds": 44,
+        "hold_rate": 0.038227628149435276,
+        "never_ripe_among_ripe_n": 0,
+        "never_ripe_among_ripe_rate": 0.0,
+        "photo_ripe_among_unripe_n": 30,
+        "photo_ripe_among_unripe_rate": 0.031880977683315624,
+        "ripe_photo_precision": 0.8072289156626506,
+        "ripe_photo_recall": 0.788235294117647,
+        "photo_ap": 0.8662673542689918,
+        "label_share_mae": 0.07410474337899713
+      },
+      "five_distinct_raw_frames": {
+        "first": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 1,
+          "ripe_calls": 9,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 3
+        },
+        "largest_visible": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 1,
+          "ripe_calls": 9,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 3
+        },
+        "mean_five": {
+          "apples": 52,
+          "majority_ripe": 6,
+          "holds": 2,
+          "ripe_calls": 9,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 3
+        }
+      }
+    }
+  },
+  "selected_on_validation": "fruit_share",
+  "test": {
+    "baseline_original": {
+      "uncut": {
+        "n": 1873,
+        "ripe_labels": 272,
+        "ripe_calls": 237,
+        "unripe_calls": 1263,
+        "holds": 373,
+        "hold_rate": 0.19914575547250402,
+        "never_ripe_among_ripe_n": 3,
+        "never_ripe_among_ripe_rate": 0.012658227848101266,
+        "photo_ripe_among_unripe_n": 16,
+        "photo_ripe_among_unripe_rate": 0.012668250197941409,
+        "ripe_photo_precision": 0.7721518987341772,
+        "ripe_photo_recall": 0.6727941176470589,
+        "photo_ap": 0.707076933129051,
+        "label_share_mae": 0.1325016477504712
+      },
+      "all": {
+        "n": 3023,
+        "ripe_labels": 460,
+        "ripe_calls": 421,
+        "unripe_calls": 1972,
+        "holds": 630,
+        "hold_rate": 0.20840224942110486,
+        "never_ripe_among_ripe_n": 13,
+        "never_ripe_among_ripe_rate": 0.030878859857482184,
+        "photo_ripe_among_unripe_n": 20,
+        "photo_ripe_among_unripe_rate": 0.010141987829614604,
+        "ripe_photo_precision": 0.7482185273159145,
+        "ripe_photo_recall": 0.6847826086956522,
+        "photo_ap": 0.7371218157010522,
+        "label_share_mae": 0.14928530676026344
+      },
+      "unseen_frame_uncut": {
+        "n": 261,
+        "ripe_labels": 33,
+        "ripe_calls": 18,
+        "unripe_calls": 201,
+        "holds": 42,
+        "hold_rate": 0.16091954022988506,
+        "never_ripe_among_ripe_n": 0,
+        "never_ripe_among_ripe_rate": 0.0,
+        "photo_ripe_among_unripe_n": 2,
+        "photo_ripe_among_unripe_rate": 0.009950248756218905,
+        "ripe_photo_precision": 1.0,
+        "ripe_photo_recall": 0.5454545454545454,
+        "photo_ap": 0.8928661793029185,
+        "label_share_mae": 0.08925035173100165
+      },
+      "five_distinct_raw_frames": {
+        "first": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 15,
+          "ripe_calls": 6,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 1,
+          "majority_wrong_among_decided": 3
+        },
+        "largest_visible": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 19,
+          "ripe_calls": 4,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 1,
+          "majority_wrong_among_decided": 2
+        },
+        "mean_five": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 21,
+          "ripe_calls": 3,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 0,
+          "majority_wrong_among_decided": 1
+        }
+      }
+    },
+    "baseline_slide054": {
+      "uncut": {
+        "n": 1873,
+        "ripe_labels": 272,
+        "ripe_calls": 237,
+        "unripe_calls": 1465,
+        "holds": 171,
+        "hold_rate": 0.09129738387613455,
+        "never_ripe_among_ripe_n": 3,
+        "never_ripe_among_ripe_rate": 0.012658227848101266,
+        "photo_ripe_among_unripe_n": 40,
+        "photo_ripe_among_unripe_rate": 0.027303754266211604,
+        "ripe_photo_precision": 0.7721518987341772,
+        "ripe_photo_recall": 0.6727941176470589,
+        "photo_ap": 0.707076933129051,
+        "label_share_mae": 0.1325016477504712
+      },
+      "all": {
+        "n": 3023,
+        "ripe_labels": 460,
+        "ripe_calls": 421,
+        "unripe_calls": 2276,
+        "holds": 326,
+        "hold_rate": 0.10783989414488919,
+        "never_ripe_among_ripe_n": 13,
+        "never_ripe_among_ripe_rate": 0.030878859857482184,
+        "photo_ripe_among_unripe_n": 56,
+        "photo_ripe_among_unripe_rate": 0.02460456942003515,
+        "ripe_photo_precision": 0.7482185273159145,
+        "ripe_photo_recall": 0.6847826086956522,
+        "photo_ap": 0.7371218157010522,
+        "label_share_mae": 0.14928530676026344
+      },
+      "unseen_frame_uncut": {
+        "n": 261,
+        "ripe_labels": 33,
+        "ripe_calls": 18,
+        "unripe_calls": 217,
+        "holds": 26,
+        "hold_rate": 0.09961685823754789,
+        "never_ripe_among_ripe_n": 0,
+        "never_ripe_among_ripe_rate": 0.0,
+        "photo_ripe_among_unripe_n": 5,
+        "photo_ripe_among_unripe_rate": 0.02304147465437788,
+        "ripe_photo_precision": 1.0,
+        "ripe_photo_recall": 0.5454545454545454,
+        "photo_ap": 0.8928661793029185,
+        "label_share_mae": 0.08925035173100165
+      },
+      "five_distinct_raw_frames": {
+        "first": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 5,
+          "ripe_calls": 6,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 4,
+          "majority_wrong_among_decided": 6
+        },
+        "largest_visible": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 10,
+          "ripe_calls": 4,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 4,
+          "majority_wrong_among_decided": 5
+        },
+        "mean_five": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 7,
+          "ripe_calls": 3,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 4,
+          "majority_wrong_among_decided": 5
+        }
+      }
+    },
+    "fruit_share": {
+      "uncut": {
+        "n": 1873,
+        "ripe_labels": 272,
+        "ripe_calls": 365,
+        "unripe_calls": 1418,
+        "holds": 90,
+        "hold_rate": 0.04805125467164976,
+        "never_ripe_among_ripe_n": 17,
+        "never_ripe_among_ripe_rate": 0.04657534246575343,
+        "photo_ripe_among_unripe_n": 40,
+        "photo_ripe_among_unripe_rate": 0.028208744710860368,
+        "ripe_photo_precision": 0.5972602739726027,
+        "ripe_photo_recall": 0.8014705882352942,
+        "photo_ap": 0.6738014257565726,
+        "label_share_mae": 0.09859213275003442
+      },
+      "all": {
+        "n": 3023,
+        "ripe_labels": 460,
+        "ripe_calls": 632,
+        "unripe_calls": 2252,
+        "holds": 139,
+        "hold_rate": 0.045980813761164405,
+        "never_ripe_among_ripe_n": 43,
+        "never_ripe_among_ripe_rate": 0.0680379746835443,
+        "photo_ripe_among_unripe_n": 59,
+        "photo_ripe_among_unripe_rate": 0.026198934280639432,
+        "ripe_photo_precision": 0.5965189873417721,
+        "ripe_photo_recall": 0.8195652173913044,
+        "photo_ap": 0.6854524809190554,
+        "label_share_mae": 0.10173902737856708
+      },
+      "unseen_frame_uncut": {
+        "n": 261,
+        "ripe_labels": 33,
+        "ripe_calls": 38,
+        "unripe_calls": 212,
+        "holds": 11,
+        "hold_rate": 0.0421455938697318,
+        "never_ripe_among_ripe_n": 1,
+        "never_ripe_among_ripe_rate": 0.02631578947368421,
+        "photo_ripe_among_unripe_n": 6,
+        "photo_ripe_among_unripe_rate": 0.02830188679245283,
+        "ripe_photo_precision": 0.631578947368421,
+        "ripe_photo_recall": 0.7272727272727273,
+        "photo_ap": 0.840181374749924,
+        "label_share_mae": 0.07792724829787233
+      },
+      "five_distinct_raw_frames": {
+        "first": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 1,
+          "ripe_calls": 14,
+          "never_ripe_among_ripe_n": 0,
+          "majority_ripe_called_unripe": 3,
+          "majority_wrong_among_decided": 11
+        },
+        "largest_visible": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 2,
+          "ripe_calls": 13,
+          "never_ripe_among_ripe_n": 2,
+          "majority_ripe_called_unripe": 3,
+          "majority_wrong_among_decided": 10
+        },
+        "mean_five": {
+          "apples": 104,
+          "majority_ripe": 9,
+          "holds": 2,
+          "ripe_calls": 13,
+          "never_ripe_among_ripe_n": 1,
+          "majority_ripe_called_unripe": 3,
+          "majority_wrong_among_decided": 10
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "apple": "0049",
+      "ripe_views": 9,
+      "total_views": 42,
+      "same_raw_frame": false,
+      "examples": [
+        {
+          "filename": "_MG_2900_23.png",
+          "region_index": "1",
+          "label": "ripe",
+          "red_pixel_fraction": 0.4485444762140622
+        },
+        {
+          "filename": "_MG_2848_02.png",
+          "region_index": "2",
+          "label": "unripe",
+          "red_pixel_fraction": 0.4351452221596714
+        }
+      ]
+    },
+    {
+      "apple": "0153",
+      "ripe_views": 24,
+      "total_views": 46,
+      "same_raw_frame": false,
+      "examples": [
+        {
+          "filename": "_MG_2857_02.png",
+          "region_index": "2",
+          "label": "ripe",
+          "red_pixel_fraction": 0.4960964553295977
+        },
+        {
+          "filename": "_MG_2930_05.png",
+          "region_index": "2",
+          "label": "unripe",
+          "red_pixel_fraction": 0.5120631485135909
+        }
+      ]
+    },
+    {
+      "apple": "0186",
+      "ripe_views": 45,
+      "total_views": 53,
+      "same_raw_frame": false,
+      "examples": [
+        {
+          "filename": "_MG_2900_14.png",
+          "region_index": "0",
+          "label": "ripe",
+          "red_pixel_fraction": 0.14947899437644724
+        },
+        {
+          "filename": "_MG_2901_20.png",
+          "region_index": "0",
+          "label": "unripe",
+          "red_pixel_fraction": 0.27484407484407486
+        }
+      ]
+    }
+  ]
+}

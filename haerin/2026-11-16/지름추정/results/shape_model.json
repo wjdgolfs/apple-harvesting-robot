@@ -1,0 +1,140 @@
+{
+  "annotations": 15335,
+  "edge_cut_with_depth_held": 5366,
+  "inside_photo_with_depth_and_calliper": 9299,
+  "share_of_annotations": 0.6063906097163352,
+  "features": [
+    "longer",
+    "enclosing",
+    "ellipse_major",
+    "ellipse_minor",
+    "circle_fit",
+    "area_eq",
+    "fill",
+    "solidity",
+    "hull_eq"
+  ],
+  "folds": "5, grouped by apple ID",
+  "model": {
+    "all": {
+      "n": 9299,
+      "mae_mm": 4.985480077903781,
+      "bias_mm": 0.12984691793084524,
+      "within_5mm": 0.6638348209484891,
+      "abs_error_p90_mm": 11.422590613416222,
+      "weight_error_median_pct": 11.946732725688092
+    },
+    "높음": {
+      "n": 3837,
+      "mae_mm": 3.4032402138105597,
+      "bias_mm": 0.1771839535702072,
+      "within_5mm": 0.8232994526974199,
+      "abs_error_p90_mm": 7.103472896005794,
+      "weight_error_median_pct": 8.6402290605737
+    },
+    "중간": {
+      "n": 3177,
+      "mae_mm": 5.863620127617877,
+      "bias_mm": 0.12435481720316142,
+      "within_5mm": 0.5700346238589865,
+      "abs_error_p90_mm": 12.764142411583578,
+      "weight_error_median_pct": 15.900975963692975
+    },
+    "낮음": {
+      "n": 2285,
+      "mae_mm": 6.4214553166714,
+      "bias_mm": 0.05799405065015316,
+      "within_5mm": 0.5264770240700218,
+      "abs_error_p90_mm": 14.772773440273431,
+      "weight_error_median_pct": 15.73672166555804
+    }
+  },
+  "old_rule_scaled_longer_side": {
+    "all": {
+      "n": 9299,
+      "mae_mm": 7.562843171923198,
+      "bias_mm": -4.97112977426253,
+      "within_5mm": 0.5578019141843209,
+      "abs_error_p90_mm": 19.84390838924082,
+      "weight_error_median_pct": 15.505732735778432
+    },
+    "높음": {
+      "n": 3837,
+      "mae_mm": 4.618426106271517,
+      "bias_mm": -0.9509088917610625,
+      "within_5mm": 0.7227000260620277,
+      "abs_error_p90_mm": 10.125973166807574,
+      "weight_error_median_pct": 10.53042215059994
+    },
+    "중간": {
+      "n": 3177,
+      "mae_mm": 9.127082461525532,
+      "bias_mm": -7.450502435764335,
+      "within_5mm": 0.48190116462071136,
+      "abs_error_p90_mm": 23.04154621392224,
+      "weight_error_median_pct": 19.143864432719514
+    },
+    "낮음": {
+      "n": 2285,
+      "mae_mm": 10.332269893078074,
+      "bias_mm": -8.274683638843227,
+      "within_5mm": 0.3864332603938731,
+      "abs_error_p90_mm": 24.667756405767502,
+      "weight_error_median_pct": 23.802330838102904
+    }
+  },
+  "range_mm": {
+    "높음": 7.103472896005794,
+    "중간": 12.764142411583578,
+    "낮음": 14.772773440273431
+  },
+  "supplement": {
+    "note": "reference estimates, not part of the main score",
+    "edge_cut": {
+      "n": 5366,
+      "mae_mm": 7.090806476404622,
+      "bias_mm": -0.15979589462132573,
+      "within_5mm": 0.48210957882966826,
+      "abs_error_p90_mm": 15.853015917477165,
+      "weight_error_median_pct": 19.125903575578185
+    },
+    "low_depth": {
+      "n": 664,
+      "mae_mm": 7.815751952913533,
+      "bias_mm": -1.674306040457135,
+      "within_5mm": 0.46686746987951805,
+      "abs_error_p90_mm": 18.89545533265979,
+      "weight_error_median_pct": 20.622211517286782
+    }
+  },
+  "supplement_range_mm": {
+    "경계": 15.853015917477165,
+    "깊이": 18.89545533265979
+  },
+  "demo_model": {
+    "fitted_views": 8754,
+    "left_out_apples": [
+      "0200",
+      "0201",
+      "0202",
+      "0203",
+      "0204",
+      "0205",
+      "0206",
+      "0207",
+      "0208",
+      "0209",
+      "0210",
+      "0211",
+      "0214",
+      "0216",
+      "0262",
+      "0265",
+      "0276",
+      "0298",
+      "0299",
+      "0300",
+      "0301"
+    ]
+  }
+}

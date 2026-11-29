@@ -1,0 +1,23 @@
+{
+  "weights": "minneapple_epoch08_amodal_ft_v1.pt",
+  "weights_sha256": "9b9306b9f2e8e850bf4df0e57dd86bd57841074cf9778f8ffa261c17e0b26b6e",
+  "imgsz": 640,
+  "classes": null,
+  "conf": 0.25,
+  "retina_masks": true,
+  "refinement": "외곽선/audit_contours.py refine (GrabCut seeded by the predicted mask)",
+  "photos": [
+    "_MG_2669_18.png",
+    "_MG_2724_16.png",
+    "_MG_2756_08.png",
+    "_MG_2765_14.png",
+    "_MG_2800_19.png"
+  ],
+  "detections": {
+    "_MG_2669_18.png": 8,
+    "_MG_2724_16.png": 9,
+    "_MG_2756_08.png": 7,
+    "_MG_2765_14.png": 7,
+    "_MG_2800_19.png": 5
+  }
+}

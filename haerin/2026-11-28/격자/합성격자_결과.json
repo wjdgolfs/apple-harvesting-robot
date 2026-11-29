@@ -1,0 +1,59 @@
+[
+  {
+    "square_spacing_mm": 10.0,
+    "corners": 35,
+    "pixel_endpoints_xy": [
+      [
+        223.0,
+        151.0
+      ],
+      [
+        488.0,
+        336.0
+      ]
+    ],
+    "measured_length_mm": 49.93972162607804,
+    "corner_reprojection_rms_px": 0.07092913856346046,
+    "pose": 1,
+    "known_length_mm": 50.0,
+    "absolute_error_mm": 0.06027837392196034
+  },
+  {
+    "square_spacing_mm": 10.0,
+    "corners": 35,
+    "pixel_endpoints_xy": [
+      [
+        250.0,
+        144.0
+      ],
+      [
+        513.0,
+        291.0
+      ]
+    ],
+    "measured_length_mm": 50.080814207894846,
+    "corner_reprojection_rms_px": 0.05289192017293741,
+    "pose": 2,
+    "known_length_mm": 50.0,
+    "absolute_error_mm": 0.08081420789484639
+  },
+  {
+    "square_spacing_mm": 10.0,
+    "corners": 35,
+    "pixel_endpoints_xy": [
+      [
+        278.0,
+        152.0
+      ],
+      [
+        494.0,
+        331.0
+      ]
+    ],
+    "measured_length_mm": 50.09282397321719,
+    "corner_reprojection_rms_px": 0.045723439666238944,
+    "pose": 3,
+    "known_length_mm": 50.0,
+    "absolute_error_mm": 0.09282397321719316
+  }
+]
