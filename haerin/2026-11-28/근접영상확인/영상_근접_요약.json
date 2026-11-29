@@ -1,0 +1,1622 @@
+{
+  "ripeness": "ripeness_color_boosting.pkl (색 특징 부스팅, 데모와 같음)",
+  "ripe_at_or_above": 0.7735643401176059,
+  "unripe_below": 0.54,
+  "input": 640,
+  "retina_masks": true,
+  "conf": 0.25,
+  "weight": "not computed: needs depth and focal length (diameter in mm)",
+  "ground_truth": null,
+  "width_share": "apple box width / frame width (근접검증 counts >= 0.25 as close)",
+  "overlap": "pairs of boxes in one frame with IoU > 0.3 or > 80% of the smaller inside the larger",
+  "sources": {
+    "pexels_40773896": {
+      "site": "Pexels",
+      "id": "40773896",
+      "author": "Anastasiia Klochko",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/close-up-of-red-apples-on-a-tree-branch-40773896/"
+    },
+    "pexels_35355604": {
+      "site": "Pexels",
+      "id": "35355604",
+      "author": "Hardy RH",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/close-up-of-green-apples-on-a-tree-branch-35355604/"
+    },
+    "pexels_31182856": {
+      "site": "Pexels",
+      "id": "31182856",
+      "author": "Nicky Pe",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/fresh-red-apples-hanging-on-tree-branches-31182856/"
+    },
+    "pexels_39536036": {
+      "site": "Pexels",
+      "id": "39536036",
+      "author": "Damir K",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/close-up-of-ripe-apples-on-tree-branch-39536036/"
+    },
+    "pexels_35029165": {
+      "site": "Pexels",
+      "id": "35029165",
+      "author": "Zulfugar Karimov",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/close-up-of-apples-on-tree-branch-in-orchard-35029165/"
+    },
+    "pexels_35123994": {
+      "site": "Pexels",
+      "id": "35123994",
+      "author": "Jack And Matt Photography",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/close-up-of-ripe-apples-on-a-tree-branch-35123994/"
+    },
+    "pexels_14071435": {
+      "site": "Pexels",
+      "id": "14071435",
+      "author": "Justin Stretch",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/close-up-of-apples-on-branches-14071435/"
+    },
+    "pexels_5485677": {
+      "site": "Pexels",
+      "id": "5485677",
+      "author": "Zuzanna Musial",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/an-apple-on-a-tree-5485677/"
+    },
+    "pexels_4481634": {
+      "site": "Pexels",
+      "id": "4481634",
+      "author": "One Ten Films Pakistan",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/unripe-apple-fruit-in-its-tree-4481634/"
+    },
+    "pexels_5243443": {
+      "site": "Pexels",
+      "id": "5243443",
+      "author": "kaboompics",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/apple-bearing-tree-5243443/"
+    },
+    "pixabay_47166": {
+      "site": "Pixabay",
+      "id": "47166",
+      "author": "Joe_hackney",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/fruit-apple-tree-branch-47166/"
+    },
+    "pexels_5527139": {
+      "site": "Pexels",
+      "id": "5527139",
+      "author": "Zen Chung",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/fresh-green-apples-on-a-tree-5527139/"
+    },
+    "pexels_40760572": {
+      "site": "Pexels",
+      "id": "40760572",
+      "author": "Emine L.",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/close-up-of-sunlit-green-apples-on-tree-40760572/"
+    },
+    "pexels_26935715": {
+      "site": "Pexels",
+      "id": "26935715",
+      "author": "정규송 Nui MALAMA",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/two-apples-on-a-tree-with-rain-drops-on-them-26935715/"
+    },
+    "pixabay_292292": {
+      "site": "Pixabay",
+      "id": "292292",
+      "author": "izhar-ahamed",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/red-apples-apple-tree-orchard-ripe-292292/"
+    },
+    "pexels_5479436": {
+      "site": "Pexels",
+      "id": "5479436",
+      "author": "Yan Krukau",
+      "licence": "Pexels License",
+      "url": "https://www.pexels.com/video/close-up-shot-of-apple-on-the-tree-5479436/"
+    },
+    "pixabay_28122": {
+      "site": "Pixabay",
+      "id": "28122",
+      "author": "satynek",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/apple-autumn-blowing-wind-28122/"
+    },
+    "pixabay_91515": {
+      "site": "Pixabay",
+      "id": "91515",
+      "author": "NickyPe",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/apple-apple-tree-fruit-food-tree-91515/"
+    },
+    "pixabay_176489": {
+      "site": "Pixabay",
+      "id": "176489",
+      "author": "NickyPe",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/apple-fruit-apple-tree-branch-176489/"
+    },
+    "pixabay_364776": {
+      "site": "Pixabay",
+      "id": "364776",
+      "author": "deluxevision",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/green-apples-apple-apples-364776/"
+    },
+    "pixabay_90990": {
+      "site": "Pixabay",
+      "id": "90990",
+      "author": "NickyPe",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/apple-apple-tree-fruit-tree-branch-90990/"
+    },
+    "pixabay_128720": {
+      "site": "Pixabay",
+      "id": "128720",
+      "author": "olenailinska",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/tree-apple-fruit-plants-nature-128720/"
+    },
+    "pixabay_126036": {
+      "site": "Pixabay",
+      "id": "126036",
+      "author": "MahmudMoni",
+      "licence": "Pixabay Content License",
+      "url": "https://pixabay.com/videos/apples-apple-tree-green-apple-126036/"
+    }
+  },
+  "models": {
+    "v3": {
+      "weights": "minneapple_epoch08_joint_ft_v3.pt",
+      "clips": {
+        "pexels_40773896": {
+          "fps": 59.86754966887417,
+          "frames": 452,
+          "detections": 4311,
+          "median_per_frame": 9.0,
+          "decisions": {
+            "ripe": 2133,
+            "hold": 136,
+            "unripe": 2042
+          },
+          "share": {
+            "ripe": 0.495,
+            "hold": 0.032,
+            "unripe": 0.474
+          },
+          "edge_share": 0.404,
+          "tracks": 56,
+          "tracks_lasting_1s": 13,
+          "long_track_majority": {
+            "unripe": 8,
+            "ripe": 5
+          },
+          "long_track_mean_agreement_with_majority": 0.954,
+          "long_tracks_with_any_change": 0.385,
+          "long_track_changes_per_second": 2.058,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.222,
+          "width_share_p90": 0.309,
+          "detections_at_least_quarter_width": 1808,
+          "overlapping_pairs_per_frame": 0.033
+        },
+        "pexels_35355604": {
+          "fps": 30.0,
+          "frames": 169,
+          "detections": 690,
+          "median_per_frame": 4.0,
+          "decisions": {
+            "ripe": 6,
+            "hold": 0,
+            "unripe": 684
+          },
+          "share": {
+            "ripe": 0.009,
+            "hold": 0.0,
+            "unripe": 0.991
+          },
+          "edge_share": 0.048,
+          "tracks": 10,
+          "tracks_lasting_1s": 4,
+          "long_track_majority": {
+            "unripe": 4
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.199,
+          "width_share_p90": 0.271,
+          "detections_at_least_quarter_width": 169,
+          "overlapping_pairs_per_frame": 0.178
+        },
+        "pexels_31182856": {
+          "fps": 23.976023976023978,
+          "frames": 732,
+          "detections": 4177,
+          "median_per_frame": 6.0,
+          "decisions": {
+            "ripe": 2928,
+            "hold": 0,
+            "unripe": 1249
+          },
+          "share": {
+            "ripe": 0.701,
+            "hold": 0.0,
+            "unripe": 0.299
+          },
+          "edge_share": 0.178,
+          "tracks": 39,
+          "tracks_lasting_1s": 11,
+          "long_track_majority": {
+            "ripe": 4,
+            "unripe": 7
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.221,
+          "width_share_p90": 0.277,
+          "detections_at_least_quarter_width": 738,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_39536036": {
+          "fps": 25.0,
+          "frames": 408,
+          "detections": 2346,
+          "median_per_frame": 6.0,
+          "decisions": {
+            "ripe": 15,
+            "hold": 633,
+            "unripe": 1698
+          },
+          "share": {
+            "ripe": 0.006,
+            "hold": 0.27,
+            "unripe": 0.724
+          },
+          "edge_share": 0.224,
+          "tracks": 40,
+          "tracks_lasting_1s": 7,
+          "long_track_majority": {
+            "hold": 2,
+            "unripe": 5
+          },
+          "long_track_mean_agreement_with_majority": 0.928,
+          "long_tracks_with_any_change": 0.286,
+          "long_track_changes_per_second": 1.361,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.155,
+          "width_share_p90": 0.163,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.346
+        },
+        "pexels_35029165": {
+          "fps": 29.97002997002997,
+          "frames": 278,
+          "detections": 2980,
+          "median_per_frame": 11.0,
+          "decisions": {
+            "ripe": 20,
+            "hold": 56,
+            "unripe": 2904
+          },
+          "share": {
+            "ripe": 0.007,
+            "hold": 0.019,
+            "unripe": 0.974
+          },
+          "edge_share": 0.377,
+          "tracks": 31,
+          "tracks_lasting_1s": 17,
+          "long_track_majority": {
+            "unripe": 17
+          },
+          "long_track_mean_agreement_with_majority": 0.966,
+          "long_tracks_with_any_change": 0.235,
+          "long_track_changes_per_second": 0.384,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.112,
+          "width_share_p90": 0.202,
+          "detections_at_least_quarter_width": 51,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_35123994": {
+          "fps": 24.0,
+          "frames": 246,
+          "detections": 756,
+          "median_per_frame": 3.0,
+          "decisions": {
+            "ripe": 252,
+            "hold": 0,
+            "unripe": 504
+          },
+          "share": {
+            "ripe": 0.333,
+            "hold": 0.0,
+            "unripe": 0.667
+          },
+          "edge_share": 0.011,
+          "tracks": 9,
+          "tracks_lasting_1s": 3,
+          "long_track_majority": {
+            "ripe": 1,
+            "unripe": 2
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.142,
+          "width_share_p90": 0.15,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_14071435": {
+          "fps": 29.97002997002997,
+          "frames": 1500,
+          "detections": 20056,
+          "median_per_frame": 13.0,
+          "decisions": {
+            "ripe": 6878,
+            "hold": 2640,
+            "unripe": 10538
+          },
+          "share": {
+            "ripe": 0.343,
+            "hold": 0.132,
+            "unripe": 0.525
+          },
+          "edge_share": 0.287,
+          "tracks": 321,
+          "tracks_lasting_1s": 63,
+          "long_track_majority": {
+            "unripe": 42,
+            "ripe": 11,
+            "hold": 10
+          },
+          "long_track_mean_agreement_with_majority": 0.96,
+          "long_tracks_with_any_change": 0.238,
+          "long_track_changes_per_second": 1.992,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.098,
+          "width_share_p90": 0.203,
+          "detections_at_least_quarter_width": 1467,
+          "overlapping_pairs_per_frame": 0.814
+        },
+        "pexels_5485677": {
+          "fps": 29.97002997002997,
+          "frames": 165,
+          "detections": 352,
+          "median_per_frame": 2.0,
+          "decisions": {
+            "ripe": 330,
+            "hold": 0,
+            "unripe": 22
+          },
+          "share": {
+            "ripe": 0.938,
+            "hold": 0.0,
+            "unripe": 0.062
+          },
+          "edge_share": 0.031,
+          "tracks": 10,
+          "tracks_lasting_1s": 2,
+          "long_track_majority": {
+            "ripe": 2
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.148,
+          "width_share_p90": 0.152,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.012
+        },
+        "pexels_4481634": {
+          "fps": 23.976023976023978,
+          "frames": 144,
+          "detections": 147,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 147
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.007,
+          "tracks": 3,
+          "tracks_lasting_1s": 1,
+          "long_track_majority": {
+            "unripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.195,
+          "width_share_p90": 0.198,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_5243443": {
+          "fps": 25.0,
+          "frames": 399,
+          "detections": 1430,
+          "median_per_frame": 3.0,
+          "decisions": {
+            "ripe": 30,
+            "hold": 19,
+            "unripe": 1381
+          },
+          "share": {
+            "ripe": 0.021,
+            "hold": 0.013,
+            "unripe": 0.966
+          },
+          "edge_share": 0.37,
+          "tracks": 145,
+          "tracks_lasting_1s": 20,
+          "long_track_majority": {
+            "unripe": 19,
+            "ripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 0.974,
+          "long_tracks_with_any_change": 0.25,
+          "long_track_changes_per_second": 0.268,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.116,
+          "width_share_p90": 0.193,
+          "detections_at_least_quarter_width": 16,
+          "overlapping_pairs_per_frame": 0.038
+        },
+        "pixabay_47166": {
+          "fps": 30.0,
+          "frames": 720,
+          "detections": 2160,
+          "median_per_frame": 3.0,
+          "decisions": {
+            "ripe": 720,
+            "hold": 720,
+            "unripe": 720
+          },
+          "share": {
+            "ripe": 0.333,
+            "hold": 0.333,
+            "unripe": 0.333
+          },
+          "edge_share": 0.333,
+          "tracks": 3,
+          "tracks_lasting_1s": 3,
+          "long_track_majority": {
+            "ripe": 1,
+            "hold": 1,
+            "unripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.408,
+          "width_share_p90": 0.544,
+          "detections_at_least_quarter_width": 1440,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_5527139": {
+          "fps": 23.976023976023978,
+          "frames": 208,
+          "detections": 686,
+          "median_per_frame": 3.0,
+          "decisions": {
+            "ripe": 39,
+            "hold": 117,
+            "unripe": 530
+          },
+          "share": {
+            "ripe": 0.057,
+            "hold": 0.171,
+            "unripe": 0.773
+          },
+          "edge_share": 0.411,
+          "tracks": 26,
+          "tracks_lasting_1s": 7,
+          "long_track_majority": {
+            "unripe": 6,
+            "hold": 1
+          },
+          "long_track_mean_agreement_with_majority": 0.955,
+          "long_tracks_with_any_change": 0.286,
+          "long_track_changes_per_second": 1.17,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.228,
+          "width_share_p90": 0.433,
+          "detections_at_least_quarter_width": 297,
+          "overlapping_pairs_per_frame": 0.082
+        },
+        "pexels_40760572": {
+          "fps": 30.0,
+          "frames": 165,
+          "detections": 296,
+          "median_per_frame": 2.0,
+          "decisions": {
+            "ripe": 2,
+            "hold": 7,
+            "unripe": 287
+          },
+          "share": {
+            "ripe": 0.007,
+            "hold": 0.024,
+            "unripe": 0.97
+          },
+          "edge_share": 0.443,
+          "tracks": 15,
+          "tracks_lasting_1s": 4,
+          "long_track_majority": {
+            "unripe": 4
+          },
+          "long_track_mean_agreement_with_majority": 0.979,
+          "long_tracks_with_any_change": 0.5,
+          "long_track_changes_per_second": 0.524,
+          "frames_with_apple": 0.927,
+          "width_share_median": 0.2,
+          "width_share_p90": 0.3,
+          "detections_at_least_quarter_width": 68,
+          "overlapping_pairs_per_frame": 0.139
+        },
+        "pexels_26935715": {
+          "fps": 29.97002997002997,
+          "frames": 398,
+          "detections": 2884,
+          "median_per_frame": 7.0,
+          "decisions": {
+            "ripe": 398,
+            "hold": 0,
+            "unripe": 2486
+          },
+          "share": {
+            "ripe": 0.138,
+            "hold": 0.0,
+            "unripe": 0.862
+          },
+          "edge_share": 0.724,
+          "tracks": 19,
+          "tracks_lasting_1s": 8,
+          "long_track_majority": {
+            "unripe": 7,
+            "ripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.215,
+          "width_share_p90": 0.468,
+          "detections_at_least_quarter_width": 790,
+          "overlapping_pairs_per_frame": 0.992
+        },
+        "pixabay_292292": {
+          "fps": 30.0,
+          "frames": 299,
+          "detections": 2040,
+          "median_per_frame": 7.0,
+          "decisions": {
+            "ripe": 2023,
+            "hold": 1,
+            "unripe": 16
+          },
+          "share": {
+            "ripe": 0.992,
+            "hold": 0.0,
+            "unripe": 0.008
+          },
+          "edge_share": 0.156,
+          "tracks": 35,
+          "tracks_lasting_1s": 8,
+          "long_track_majority": {
+            "ripe": 8
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.125,
+          "long_track_changes_per_second": 0.032,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.097,
+          "width_share_p90": 0.23,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.201
+        },
+        "pexels_5479436": {
+          "fps": 25.0,
+          "frames": 326,
+          "detections": 976,
+          "median_per_frame": 3.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 13,
+            "unripe": 963
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.013,
+            "unripe": 0.987
+          },
+          "edge_share": 0.311,
+          "tracks": 56,
+          "tracks_lasting_1s": 10,
+          "long_track_majority": {
+            "unripe": 10
+          },
+          "long_track_mean_agreement_with_majority": 0.992,
+          "long_tracks_with_any_change": 0.2,
+          "long_track_changes_per_second": 0.148,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.143,
+          "width_share_p90": 0.231,
+          "detections_at_least_quarter_width": 4,
+          "overlapping_pairs_per_frame": 0.107
+        },
+        "pixabay_28122": {
+          "fps": 29.97002997002997,
+          "frames": 1140,
+          "detections": 3148,
+          "median_per_frame": 2.0,
+          "decisions": {
+            "ripe": 2769,
+            "hold": 155,
+            "unripe": 224
+          },
+          "share": {
+            "ripe": 0.88,
+            "hold": 0.049,
+            "unripe": 0.071
+          },
+          "edge_share": 0.626,
+          "tracks": 81,
+          "tracks_lasting_1s": 6,
+          "long_track_majority": {
+            "ripe": 5,
+            "hold": 1
+          },
+          "long_track_mean_agreement_with_majority": 0.997,
+          "long_tracks_with_any_change": 0.5,
+          "long_track_changes_per_second": 0.111,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.19,
+          "width_share_p90": 0.221,
+          "detections_at_least_quarter_width": 174,
+          "overlapping_pairs_per_frame": 0.148
+        },
+        "pixabay_91515": {
+          "fps": 23.976023976023978,
+          "frames": 736,
+          "detections": 7316,
+          "median_per_frame": 10.0,
+          "decisions": {
+            "ripe": 907,
+            "hold": 48,
+            "unripe": 6361
+          },
+          "share": {
+            "ripe": 0.124,
+            "hold": 0.007,
+            "unripe": 0.869
+          },
+          "edge_share": 0.404,
+          "tracks": 83,
+          "tracks_lasting_1s": 31,
+          "long_track_majority": {
+            "ripe": 2,
+            "unripe": 29
+          },
+          "long_track_mean_agreement_with_majority": 0.984,
+          "long_tracks_with_any_change": 0.097,
+          "long_track_changes_per_second": 0.164,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.116,
+          "width_share_p90": 0.189,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.439
+        },
+        "pixabay_176489": {
+          "fps": 29.97002997002997,
+          "frames": 362,
+          "detections": 1378,
+          "median_per_frame": 4.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 1378
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.067,
+          "tracks": 20,
+          "tracks_lasting_1s": 8,
+          "long_track_majority": {
+            "unripe": 8
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.175,
+          "width_share_p90": 0.28,
+          "detections_at_least_quarter_width": 362,
+          "overlapping_pairs_per_frame": 0.768
+        },
+        "pixabay_364776": {
+          "fps": 29.97002997002997,
+          "frames": 439,
+          "detections": 2231,
+          "median_per_frame": 5.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 2231
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.005,
+          "tracks": 11,
+          "tracks_lasting_1s": 5,
+          "long_track_majority": {
+            "unripe": 5
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.262,
+          "width_share_p90": 0.293,
+          "detections_at_least_quarter_width": 1313,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pixabay_90990": {
+          "fps": 23.976023976023978,
+          "frames": 493,
+          "detections": 5572,
+          "median_per_frame": 11.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 5572
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.166,
+          "tracks": 121,
+          "tracks_lasting_1s": 33,
+          "long_track_majority": {
+            "unripe": 33
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.121,
+          "width_share_p90": 0.179,
+          "detections_at_least_quarter_width": 10,
+          "overlapping_pairs_per_frame": 0.408
+        },
+        "pixabay_128720": {
+          "fps": 25.0,
+          "frames": 281,
+          "detections": 781,
+          "median_per_frame": 3.0,
+          "decisions": {
+            "ripe": 167,
+            "hold": 192,
+            "unripe": 422
+          },
+          "share": {
+            "ripe": 0.214,
+            "hold": 0.246,
+            "unripe": 0.54
+          },
+          "edge_share": 0.834,
+          "tracks": 64,
+          "tracks_lasting_1s": 6,
+          "long_track_majority": {
+            "unripe": 3,
+            "ripe": 2,
+            "hold": 1
+          },
+          "long_track_mean_agreement_with_majority": 0.709,
+          "long_tracks_with_any_change": 1.0,
+          "long_track_changes_per_second": 3.753,
+          "frames_with_apple": 0.893,
+          "width_share_median": 0.245,
+          "width_share_p90": 0.448,
+          "detections_at_least_quarter_width": 376,
+          "overlapping_pairs_per_frame": 0.256
+        },
+        "pixabay_126036": {
+          "fps": 29.97002997002997,
+          "frames": 1649,
+          "detections": 35919,
+          "median_per_frame": 19.0,
+          "decisions": {
+            "ripe": 405,
+            "hold": 103,
+            "unripe": 35411
+          },
+          "share": {
+            "ripe": 0.011,
+            "hold": 0.003,
+            "unripe": 0.986
+          },
+          "edge_share": 0.093,
+          "tracks": 1727,
+          "tracks_lasting_1s": 331,
+          "long_track_majority": {
+            "unripe": 326,
+            "ripe": 5
+          },
+          "long_track_mean_agreement_with_majority": 0.995,
+          "long_tracks_with_any_change": 0.048,
+          "long_track_changes_per_second": 0.09,
+          "frames_with_apple": 0.923,
+          "width_share_median": 0.034,
+          "width_share_p90": 0.059,
+          "detections_at_least_quarter_width": 2,
+          "overlapping_pairs_per_frame": 0.499
+        }
+      },
+      "all": {
+        "clips": 23,
+        "frames": 11709,
+        "detections": 102632,
+        "detections_per_frame": 8.77,
+        "frames_with_apple": 0.986,
+        "clips_with_no_apple": 0,
+        "share": {
+          "ripe": 0.195,
+          "hold": 0.047,
+          "unripe": 0.758
+        },
+        "detections_at_least_quarter_width": 9085,
+        "overlapping_pairs_per_frame": 0.326,
+        "long_tracks_with_any_change": 0.18
+      }
+    },
+    "multistage_only": {
+      "weights": "multistage_only_best.pt",
+      "clips": {
+        "pexels_40773896": {
+          "fps": 59.86754966887417,
+          "frames": 452,
+          "detections": 2174,
+          "median_per_frame": 5.0,
+          "decisions": {
+            "ripe": 1323,
+            "hold": 11,
+            "unripe": 840
+          },
+          "share": {
+            "ripe": 0.609,
+            "hold": 0.005,
+            "unripe": 0.386
+          },
+          "edge_share": 0.282,
+          "tracks": 14,
+          "tracks_lasting_1s": 7,
+          "long_track_majority": {
+            "unripe": 3,
+            "ripe": 4
+          },
+          "long_track_mean_agreement_with_majority": 0.983,
+          "long_tracks_with_any_change": 0.286,
+          "long_track_changes_per_second": 0.709,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.3,
+          "width_share_p90": 0.323,
+          "detections_at_least_quarter_width": 2013,
+          "overlapping_pairs_per_frame": 0.009
+        },
+        "pexels_35355604": {
+          "fps": 30.0,
+          "frames": 169,
+          "detections": 606,
+          "median_per_frame": 4.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 606
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.015,
+          "tracks": 16,
+          "tracks_lasting_1s": 4,
+          "long_track_majority": {
+            "unripe": 4
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.224,
+          "width_share_p90": 0.263,
+          "detections_at_least_quarter_width": 174,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_31182856": {
+          "fps": 23.976023976023978,
+          "frames": 732,
+          "detections": 2213,
+          "median_per_frame": 3.0,
+          "decisions": {
+            "ripe": 2176,
+            "hold": 20,
+            "unripe": 17
+          },
+          "share": {
+            "ripe": 0.983,
+            "hold": 0.009,
+            "unripe": 0.008
+          },
+          "edge_share": 0.008,
+          "tracks": 4,
+          "tracks_lasting_1s": 3,
+          "long_track_majority": {
+            "ripe": 3
+          },
+          "long_track_mean_agreement_with_majority": 0.991,
+          "long_tracks_with_any_change": 0.333,
+          "long_track_changes_per_second": 0.087,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.242,
+          "width_share_p90": 0.284,
+          "detections_at_least_quarter_width": 754,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_39536036": {
+          "fps": 25.0,
+          "frames": 408,
+          "detections": 1949,
+          "median_per_frame": 5.0,
+          "decisions": {
+            "ripe": 10,
+            "hold": 411,
+            "unripe": 1528
+          },
+          "share": {
+            "ripe": 0.005,
+            "hold": 0.211,
+            "unripe": 0.784
+          },
+          "edge_share": 0.209,
+          "tracks": 13,
+          "tracks_lasting_1s": 5,
+          "long_track_majority": {
+            "hold": 1,
+            "unripe": 4
+          },
+          "long_track_mean_agreement_with_majority": 0.985,
+          "long_tracks_with_any_change": 0.4,
+          "long_track_changes_per_second": 0.519,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.164,
+          "width_share_p90": 0.188,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.583
+        },
+        "pexels_35029165": {
+          "fps": 29.97002997002997,
+          "frames": 278,
+          "detections": 1539,
+          "median_per_frame": 6.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 1539
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.307,
+          "tracks": 31,
+          "tracks_lasting_1s": 8,
+          "long_track_majority": {
+            "unripe": 8
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.129,
+          "width_share_p90": 0.251,
+          "detections_at_least_quarter_width": 173,
+          "overlapping_pairs_per_frame": 0.054
+        },
+        "pexels_35123994": {
+          "fps": 24.0,
+          "frames": 246,
+          "detections": 496,
+          "median_per_frame": 2.0,
+          "decisions": {
+            "ripe": 115,
+            "hold": 129,
+            "unripe": 252
+          },
+          "share": {
+            "ripe": 0.232,
+            "hold": 0.26,
+            "unripe": 0.508
+          },
+          "edge_share": 0.0,
+          "tracks": 3,
+          "tracks_lasting_1s": 2,
+          "long_track_majority": {
+            "hold": 1,
+            "unripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 0.762,
+          "long_tracks_with_any_change": 0.5,
+          "long_track_changes_per_second": 4.683,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.151,
+          "width_share_p90": 0.155,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_14071435": {
+          "fps": 29.97002997002997,
+          "frames": 1500,
+          "detections": 6526,
+          "median_per_frame": 4.0,
+          "decisions": {
+            "ripe": 3905,
+            "hold": 1080,
+            "unripe": 1541
+          },
+          "share": {
+            "ripe": 0.598,
+            "hold": 0.165,
+            "unripe": 0.236
+          },
+          "edge_share": 0.414,
+          "tracks": 207,
+          "tracks_lasting_1s": 36,
+          "long_track_majority": {
+            "ripe": 23,
+            "unripe": 11,
+            "hold": 2
+          },
+          "long_track_mean_agreement_with_majority": 0.867,
+          "long_tracks_with_any_change": 0.583,
+          "long_track_changes_per_second": 2.762,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.103,
+          "width_share_p90": 0.126,
+          "detections_at_least_quarter_width": 3,
+          "overlapping_pairs_per_frame": 0.109
+        },
+        "pexels_5485677": {
+          "fps": 29.97002997002997,
+          "frames": 165,
+          "detections": 272,
+          "median_per_frame": 2.0,
+          "decisions": {
+            "ripe": 270,
+            "hold": 0,
+            "unripe": 2
+          },
+          "share": {
+            "ripe": 0.993,
+            "hold": 0.0,
+            "unripe": 0.007
+          },
+          "edge_share": 0.0,
+          "tracks": 7,
+          "tracks_lasting_1s": 3,
+          "long_track_majority": {
+            "ripe": 3
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.158,
+          "width_share_p90": 0.171,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.067
+        },
+        "pexels_4481634": {
+          "fps": 23.976023976023978,
+          "frames": 144,
+          "detections": 132,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 132
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.0,
+          "tracks": 1,
+          "tracks_lasting_1s": 1,
+          "long_track_majority": {
+            "unripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 0.917,
+          "width_share_median": 0.155,
+          "width_share_p90": 0.165,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_5243443": {
+          "fps": 25.0,
+          "frames": 399,
+          "detections": 473,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 15,
+            "hold": 3,
+            "unripe": 455
+          },
+          "share": {
+            "ripe": 0.032,
+            "hold": 0.006,
+            "unripe": 0.962
+          },
+          "edge_share": 0.197,
+          "tracks": 29,
+          "tracks_lasting_1s": 6,
+          "long_track_majority": {
+            "unripe": 6
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 0.955,
+          "width_share_median": 0.168,
+          "width_share_p90": 0.229,
+          "detections_at_least_quarter_width": 13,
+          "overlapping_pairs_per_frame": 0.013
+        },
+        "pixabay_47166": {
+          "fps": 30.0,
+          "frames": 720,
+          "detections": 1440,
+          "median_per_frame": 2.0,
+          "decisions": {
+            "ripe": 720,
+            "hold": 0,
+            "unripe": 720
+          },
+          "share": {
+            "ripe": 0.5,
+            "hold": 0.0,
+            "unripe": 0.5
+          },
+          "edge_share": 0.997,
+          "tracks": 2,
+          "tracks_lasting_1s": 2,
+          "long_track_majority": {
+            "ripe": 1,
+            "unripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.493,
+          "width_share_p90": 0.581,
+          "detections_at_least_quarter_width": 1440,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_5527139": {
+          "fps": 23.976023976023978,
+          "frames": 208,
+          "detections": 224,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 4,
+            "hold": 34,
+            "unripe": 186
+          },
+          "share": {
+            "ripe": 0.018,
+            "hold": 0.152,
+            "unripe": 0.83
+          },
+          "edge_share": 0.438,
+          "tracks": 5,
+          "tracks_lasting_1s": 3,
+          "long_track_majority": {
+            "unripe": 2,
+            "hold": 1
+          },
+          "long_track_mean_agreement_with_majority": 0.986,
+          "long_tracks_with_any_change": 0.333,
+          "long_track_changes_per_second": 0.229,
+          "frames_with_apple": 0.817,
+          "width_share_median": 0.251,
+          "width_share_p90": 0.422,
+          "detections_at_least_quarter_width": 112,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_40760572": {
+          "fps": 30.0,
+          "frames": 165,
+          "detections": 195,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 1,
+            "unripe": 194
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.005,
+            "unripe": 0.995
+          },
+          "edge_share": 0.395,
+          "tracks": 11,
+          "tracks_lasting_1s": 3,
+          "long_track_majority": {
+            "unripe": 3
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 0.745,
+          "width_share_median": 0.235,
+          "width_share_p90": 0.324,
+          "detections_at_least_quarter_width": 77,
+          "overlapping_pairs_per_frame": 0.176
+        },
+        "pexels_26935715": {
+          "fps": 29.97002997002997,
+          "frames": 398,
+          "detections": 796,
+          "median_per_frame": 2.0,
+          "decisions": {
+            "ripe": 396,
+            "hold": 2,
+            "unripe": 398
+          },
+          "share": {
+            "ripe": 0.497,
+            "hold": 0.003,
+            "unripe": 0.5
+          },
+          "edge_share": 0.0,
+          "tracks": 2,
+          "tracks_lasting_1s": 2,
+          "long_track_majority": {
+            "unripe": 1,
+            "ripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 0.997,
+          "long_tracks_with_any_change": 0.5,
+          "long_track_changes_per_second": 0.113,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.225,
+          "width_share_p90": 0.234,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pixabay_292292": {
+          "fps": 30.0,
+          "frames": 299,
+          "detections": 1361,
+          "median_per_frame": 5.0,
+          "decisions": {
+            "ripe": 1191,
+            "hold": 6,
+            "unripe": 164
+          },
+          "share": {
+            "ripe": 0.875,
+            "hold": 0.004,
+            "unripe": 0.12
+          },
+          "edge_share": 0.216,
+          "tracks": 15,
+          "tracks_lasting_1s": 6,
+          "long_track_majority": {
+            "ripe": 4,
+            "unripe": 2
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.192,
+          "width_share_p90": 0.239,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pexels_5479436": {
+          "fps": 25.0,
+          "frames": 326,
+          "detections": 385,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 385
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.094,
+          "tracks": 6,
+          "tracks_lasting_1s": 1,
+          "long_track_majority": {
+            "unripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.22,
+          "width_share_p90": 0.236,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pixabay_28122": {
+          "fps": 29.97002997002997,
+          "frames": 1140,
+          "detections": 1191,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 1191,
+            "hold": 0,
+            "unripe": 0
+          },
+          "share": {
+            "ripe": 1.0,
+            "hold": 0.0,
+            "unripe": 0.0
+          },
+          "edge_share": 0.043,
+          "tracks": 15,
+          "tracks_lasting_1s": 1,
+          "long_track_majority": {
+            "ripe": 1
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.199,
+          "width_share_p90": 0.201,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pixabay_91515": {
+          "fps": 23.976023976023978,
+          "frames": 736,
+          "detections": 791,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 785,
+            "hold": 0,
+            "unripe": 6
+          },
+          "share": {
+            "ripe": 0.992,
+            "hold": 0.0,
+            "unripe": 0.008
+          },
+          "edge_share": 0.07,
+          "tracks": 6,
+          "tracks_lasting_1s": 2,
+          "long_track_majority": {
+            "ripe": 2
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.194,
+          "width_share_p90": 0.195,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pixabay_176489": {
+          "fps": 29.97002997002997,
+          "frames": 362,
+          "detections": 533,
+          "median_per_frame": 1.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 533
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.0,
+          "tracks": 7,
+          "tracks_lasting_1s": 4,
+          "long_track_majority": {
+            "unripe": 4
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.286,
+          "width_share_p90": 0.289,
+          "detections_at_least_quarter_width": 362,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pixabay_364776": {
+          "fps": 29.97002997002997,
+          "frames": 439,
+          "detections": 2195,
+          "median_per_frame": 5.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 2195
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.002,
+          "tracks": 5,
+          "tracks_lasting_1s": 5,
+          "long_track_majority": {
+            "unripe": 5
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.284,
+          "width_share_p90": 0.308,
+          "detections_at_least_quarter_width": 1469,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pixabay_90990": {
+          "fps": 23.976023976023978,
+          "frames": 493,
+          "detections": 2232,
+          "median_per_frame": 5.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 2232
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.066,
+          "tracks": 15,
+          "tracks_lasting_1s": 9,
+          "long_track_majority": {
+            "unripe": 9
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 1.0,
+          "width_share_median": 0.133,
+          "width_share_p90": 0.142,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.034
+        },
+        "pixabay_128720": {
+          "fps": 25.0,
+          "frames": 281,
+          "detections": 30,
+          "median_per_frame": 0.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 30
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.0,
+          "tracks": 7,
+          "tracks_lasting_1s": 0,
+          "long_track_majority": {},
+          "long_track_mean_agreement_with_majority": null,
+          "long_tracks_with_any_change": null,
+          "long_track_changes_per_second": null,
+          "frames_with_apple": 0.107,
+          "width_share_median": 0.132,
+          "width_share_p90": 0.134,
+          "detections_at_least_quarter_width": 0,
+          "overlapping_pairs_per_frame": 0.0
+        },
+        "pixabay_126036": {
+          "fps": 29.97002997002997,
+          "frames": 1649,
+          "detections": 4582,
+          "median_per_frame": 2.0,
+          "decisions": {
+            "ripe": 0,
+            "hold": 0,
+            "unripe": 4582
+          },
+          "share": {
+            "ripe": 0.0,
+            "hold": 0.0,
+            "unripe": 1.0
+          },
+          "edge_share": 0.082,
+          "tracks": 206,
+          "tracks_lasting_1s": 44,
+          "long_track_majority": {
+            "unripe": 44
+          },
+          "long_track_mean_agreement_with_majority": 1.0,
+          "long_tracks_with_any_change": 0.0,
+          "long_track_changes_per_second": 0.0,
+          "frames_with_apple": 0.735,
+          "width_share_median": 0.066,
+          "width_share_p90": 0.106,
+          "detections_at_least_quarter_width": 8,
+          "overlapping_pairs_per_frame": 0.207
+        }
+      },
+      "all": {
+        "clips": 23,
+        "frames": 11709,
+        "detections": 32335,
+        "detections_per_frame": 2.76,
+        "frames_with_apple": 0.932,
+        "clips_with_no_apple": 0,
+        "share": {
+          "ripe": 0.374,
+          "hold": 0.052,
+          "unripe": 0.573
+        },
+        "detections_at_least_quarter_width": 6598,
+        "overlapping_pairs_per_frame": 0.07,
+        "long_tracks_with_any_change": 0.133
+      }
+    }
+  }
+}
