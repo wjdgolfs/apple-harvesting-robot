@@ -1,0 +1,159 @@
+{
+  "model": "ripeness_color_boosting.pkl (색 특징 부스팅, 데모와 같음)",
+  "ripe_at_or_above": 0.7735643401176059,
+  "unripe_below": 0.54,
+  "detector": "minneapple_epoch08_joint_ft_v3.pt, retina masks, conf 0.25",
+  "weight": "not computed: needs depth and focal length (diameter in mm)",
+  "clips": {
+    "나뭇가지_1280": {
+      "frames": 339,
+      "detections": 6969,
+      "median_per_frame": 21.0,
+      "decisions": {
+        "ripe": 109,
+        "hold": 89,
+        "unripe": 6771
+      },
+      "share": {
+        "ripe": 0.016,
+        "hold": 0.013,
+        "unripe": 0.972
+      },
+      "edge_share": 0.134,
+      "tracks": 101,
+      "tracks_lasting_1s": 43,
+      "long_track_majority": {
+        "unripe": 42,
+        "hold": 1
+      },
+      "long_track_mean_agreement_with_majority": 0.972,
+      "long_tracks_with_any_change": 0.233,
+      "long_track_changes_per_second": 0.218
+    },
+    "나뭇가지_640": {
+      "frames": 339,
+      "detections": 5050,
+      "median_per_frame": 15.0,
+      "decisions": {
+        "ripe": 59,
+        "hold": 22,
+        "unripe": 4969
+      },
+      "share": {
+        "ripe": 0.012,
+        "hold": 0.004,
+        "unripe": 0.984
+      },
+      "edge_share": 0.119,
+      "tracks": 95,
+      "tracks_lasting_1s": 35,
+      "long_track_majority": {
+        "unripe": 35
+      },
+      "long_track_mean_agreement_with_majority": 0.988,
+      "long_tracks_with_any_change": 0.143,
+      "long_track_changes_per_second": 0.087
+    },
+    "붉은사과_1280": {
+      "frames": 240,
+      "detections": 10926,
+      "median_per_frame": 45.0,
+      "decisions": {
+        "ripe": 6526,
+        "hold": 978,
+        "unripe": 3422
+      },
+      "share": {
+        "ripe": 0.597,
+        "hold": 0.09,
+        "unripe": 0.313
+      },
+      "edge_share": 0.157,
+      "tracks": 278,
+      "tracks_lasting_1s": 99,
+      "long_track_majority": {
+        "ripe": 60,
+        "unripe": 32,
+        "hold": 7
+      },
+      "long_track_mean_agreement_with_majority": 0.89,
+      "long_tracks_with_any_change": 0.455,
+      "long_track_changes_per_second": 1.392
+    },
+    "붉은사과_640": {
+      "frames": 240,
+      "detections": 11219,
+      "median_per_frame": 47.0,
+      "decisions": {
+        "ripe": 4509,
+        "hold": 1742,
+        "unripe": 4968
+      },
+      "share": {
+        "ripe": 0.402,
+        "hold": 0.155,
+        "unripe": 0.443
+      },
+      "edge_share": 0.138,
+      "tracks": 308,
+      "tracks_lasting_1s": 94,
+      "long_track_majority": {
+        "ripe": 33,
+        "unripe": 49,
+        "hold": 12
+      },
+      "long_track_mean_agreement_with_majority": 0.805,
+      "long_tracks_with_any_change": 0.713,
+      "long_track_changes_per_second": 2.195
+    },
+    "드론_1280": {
+      "frames": 360,
+      "detections": 23743,
+      "median_per_frame": 68.0,
+      "decisions": {
+        "ripe": 81,
+        "hold": 473,
+        "unripe": 23189
+      },
+      "share": {
+        "ripe": 0.003,
+        "hold": 0.02,
+        "unripe": 0.977
+      },
+      "edge_share": 0.019,
+      "tracks": 1194,
+      "tracks_lasting_1s": 178,
+      "long_track_majority": {
+        "unripe": 177,
+        "hold": 1
+      },
+      "long_track_mean_agreement_with_majority": 0.986,
+      "long_tracks_with_any_change": 0.101,
+      "long_track_changes_per_second": 0.585
+    },
+    "드론_640": {
+      "frames": 360,
+      "detections": 130,
+      "median_per_frame": 0.0,
+      "decisions": {
+        "ripe": 5,
+        "hold": 45,
+        "unripe": 80
+      },
+      "share": {
+        "ripe": 0.038,
+        "hold": 0.346,
+        "unripe": 0.615
+      },
+      "edge_share": 0.062,
+      "tracks": 46,
+      "tracks_lasting_1s": 1,
+      "long_track_majority": {
+        "hold": 1
+      },
+      "long_track_mean_agreement_with_majority": 0.452,
+      "long_tracks_with_any_change": 1.0,
+      "long_track_changes_per_second": 19.336
+    }
+  }
+}

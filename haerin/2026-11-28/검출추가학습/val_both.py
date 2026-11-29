@@ -24,12 +24,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("weights", nargs="+", type=Path)
     parser.add_argument("--out", type=Path, default=HERE / "검증분할_비교.json")
+    parser.add_argument("--imgsz", type=int, default=640, help="model input size (입력크기/README.md compares 1280)")
     args = parser.parse_args()
     report = json.loads(args.out.read_text(encoding="utf-8")) if args.out.exists() else {}
     for weights in args.weights:
         rows = {}
         for split, yaml in SPLITS.items():
-            m = YOLO(str(weights)).val(data=str(yaml), imgsz=640, batch=8, device=0, workers=0, plots=False,
+            m = YOLO(str(weights)).val(data=str(yaml), imgsz=args.imgsz, batch=8, device=0, workers=0, plots=False,
                                        verbose=False, project=str(HERE / "runs"), name="val", exist_ok=True)
             rows[split] = dict(box_precision=float(m.box.mp), box_recall=float(m.box.mr), box_map50=float(m.box.map50),
                                box_map50_95=float(m.box.map), mask_precision=float(m.seg.mp), mask_recall=float(m.seg.mr),

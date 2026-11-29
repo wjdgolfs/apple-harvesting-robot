@@ -77,11 +77,13 @@ def main():
     parser.add_argument("--archive", type=Path, default=DATA / "multistage_apple_v4/dataset-20260508.zip")
     parser.add_argument("--out", type=Path, default=HERE)
     parser.add_argument("--device", default="0")
+    parser.add_argument("--imgsz", type=int, default=640, help="model input size (입력크기/README.md compares 1280)")
     args = parser.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
     report_path = args.out / "근접검증_결과.json"
     report = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else dict(
         source="https://doi.org/10.17632/gfcmdbvw65.4", archive=args.archive.name, split="test_resize (640 x 480)",
-        input=640, confidence=.25, mask_iou=.5, size_proxy="annotated box width / frame width; distance not recorded",
+        input=args.imgsz, confidence=.25, mask_iou=.5, size_proxy="annotated box width / frame width; distance not recorded",
         clean_rule=f"no train/val file with the same base name and difference hash > {CLEAN_MIN_BITS}/256 bits from all train/val photos",
         results={})
     with zipfile.ZipFile(args.archive) as archive:
@@ -117,7 +119,7 @@ def main():
                         mask = np.zeros((h, w), np.uint8)
                         cv2.fillPoly(mask, [points], 1)
                         targets.append((region["region_attributes"].get("name", "unknown"), cv2.boundingRect(points)[2] / w, mask))
-                    pred = model.predict(img, imgsz=640, conf=.25, retina_masks=True, device=args.device, verbose=False)[0]
+                    pred = model.predict(img, imgsz=args.imgsz, conf=.25, retina_masks=True, device=args.device, verbose=False)[0]
                     masks = pred.masks.data.cpu().numpy().astype("uint8") if pred.masks is not None else []
                     scores = np.zeros((len(targets), len(masks)))
                     for row, (_, _, gt) in enumerate(targets):

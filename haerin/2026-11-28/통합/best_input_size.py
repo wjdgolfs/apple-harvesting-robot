@@ -59,6 +59,9 @@ def main():
     parser.add_argument("--weights", type=Path, default=WEEK / "weights/minneapple_colab_epoch08_best.pt")
     parser.add_argument("--n", type=int, default=24)
     parser.add_argument("--device", default="0")
+    parser.add_argument("--sizes", type=int, nargs="+", default=SIZES)
+    parser.add_argument("--out", type=Path, default=HERE / "best_입력크기_검증.json",
+                        help="JSON report; the per-photo CSV is written next to it")
     args = parser.parse_args()
     photos = validation_photos(args.n)
     model = YOLO(str(args.weights))
@@ -72,7 +75,7 @@ def main():
                  for r in item["regions"].values()]
         loaded.append((item["filename"], rgb, truth, [binary_mask(t, rgb.shape[:2]) for t in truth]))
     results, per_photo = [], []
-    for size in SIZES:
+    for size in args.sizes:
         rows_all, frag = [], 0
         for name, rgb, truth, gt in loaded:
             out = model.predict(rgb[:, :, ::-1].copy(), imgsz=size, conf=0.25, retina_masks=True,
@@ -94,8 +97,10 @@ def main():
                   split="AmodalAppleSize val", photos=[p[0] for p in loaded], annotated_apples=results[0]["gt"],
                   conf=0.25, match_iou=0.5, rule="most matches, then higher mean IoU", chosen_imgsz=chosen["imgsz"],
                   sizes=results)
-    (HERE / "best_입력크기_검증.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    with (HERE / "best_입력크기_사진별.csv").open("w", encoding="utf-8-sig", newline="") as stream:
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    csv_path = HERE / "best_입력크기_사진별.csv" if args.out.name == "best_입력크기_검증.json" else args.out.with_suffix(".csv")
+    with csv_path.open("w", encoding="utf-8-sig", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(per_photo[0]))
         writer.writeheader()
         writer.writerows(per_photo)
