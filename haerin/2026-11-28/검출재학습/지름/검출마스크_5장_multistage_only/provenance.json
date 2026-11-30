@@ -1,0 +1,23 @@
+{
+  "weights": "multistage_only_best.pt",
+  "weights_sha256": "25790ed0d22dea11cf998fe4e178f9d0a62fb1d88833aebe516ae57c1ed0255c",
+  "imgsz": 640,
+  "classes": null,
+  "conf": 0.25,
+  "retina_masks": true,
+  "refinement": "외곽선/audit_contours.py refine (GrabCut seeded by the predicted mask)",
+  "photos": [
+    "_MG_2669_18.png",
+    "_MG_2724_16.png",
+    "_MG_2756_08.png",
+    "_MG_2765_14.png",
+    "_MG_2800_19.png"
+  ],
+  "detections": {
+    "_MG_2669_18.png": 5,
+    "_MG_2724_16.png": 2,
+    "_MG_2756_08.png": 3,
+    "_MG_2765_14.png": 2,
+    "_MG_2800_19.png": 3
+  }
+}
