@@ -1,0 +1,9 @@
+{
+  "photos": 24,
+  "matched_instances": 100,
+  "tolerance_px": 3,
+  "mean_boundary_f1_before_after": [
+    0.7798135853944094,
+    0.7330434622309877
+  ]
+}

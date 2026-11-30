@@ -1,0 +1,498 @@
+{
+  "segments": [
+    "28122_c",
+    "128720_b"
+  ],
+  "raw": {
+    "tp": 310,
+    "fp": 0,
+    "fn": 0,
+    "frames": 110,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fp_per_frame": 0.0
+  },
+  "selected": {
+    "params": [
+      0.25,
+      1,
+      false
+    ],
+    "tp": 310,
+    "fp": 0,
+    "fn": 0,
+    "frames": 110,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "fp_per_frame": 0.0
+  },
+  "display_preset": {
+    "params": [
+      0.45,
+      3,
+      true
+    ],
+    "tp": 298,
+    "fp": 0,
+    "fn": 12,
+    "frames": 110,
+    "precision": 1.0,
+    "recall": 0.9612903225806452,
+    "f1": 0.9802631578947368,
+    "fp_per_frame": 0.0
+  },
+  "candidates": [
+    {
+      "params": [
+        0.25,
+        1,
+        false
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.25,
+        1,
+        true
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.25,
+        2,
+        false
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.25,
+        2,
+        true
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.25,
+        3,
+        false
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.25,
+        3,
+        true
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.35,
+        1,
+        false
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.35,
+        1,
+        true
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.35,
+        2,
+        false
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.35,
+        2,
+        true
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.35,
+        3,
+        false
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.35,
+        3,
+        true
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.45,
+        1,
+        false
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.45,
+        1,
+        true
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.45,
+        2,
+        false
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.45,
+        2,
+        true
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.45,
+        3,
+        false
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.45,
+        3,
+        true
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.5,
+        1,
+        false
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.5,
+        1,
+        true
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.5,
+        2,
+        false
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.5,
+        2,
+        true
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.5,
+        3,
+        false
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.5,
+        3,
+        true
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.6,
+        1,
+        false
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.6,
+        1,
+        true
+      ],
+      "tp": 310,
+      "fp": 0,
+      "fn": 0,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.6,
+        2,
+        false
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.6,
+        2,
+        true
+      ],
+      "tp": 304,
+      "fp": 0,
+      "fn": 6,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9806451612903225,
+      "f1": 0.990228013029316,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.6,
+        3,
+        false
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    },
+    {
+      "params": [
+        0.6,
+        3,
+        true
+      ],
+      "tp": 298,
+      "fp": 0,
+      "fn": 12,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9612903225806452,
+      "f1": 0.9802631578947368,
+      "fp_per_frame": 0.0
+    }
+  ]
+}

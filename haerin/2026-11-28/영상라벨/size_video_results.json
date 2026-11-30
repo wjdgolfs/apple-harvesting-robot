@@ -1,0 +1,112 @@
+{
+  "rgb_reference": {
+    "selected": "shape_colour",
+    "median_mm": 61.150000000000006,
+    "val_band_mm": 16.588556541746783,
+    "splits": {
+      "train": {
+        "fruit": 274,
+        "views": 2491,
+        "median_mae_mm": 12.605474452554745,
+        "model_mae_mm": 4.499829654991445,
+        "band_coverage": 0.9732503119051953
+      },
+      "val": {
+        "fruit": 84,
+        "views": 1151,
+        "median_mae_mm": 12.176190476190477,
+        "model_mae_mm": 7.195778307664489,
+        "band_coverage": 0.9001138081495225
+      },
+      "test": {
+        "fruit": 115,
+        "views": 3023,
+        "median_mae_mm": 12.934347826086954,
+        "model_mae_mm": 6.669881724604237,
+        "band_coverage": 0.9029133249040867
+      }
+    }
+  },
+  "per_scene": {
+    "28122_c": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "frames": 60,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    "128720_b": {
+      "tp": 246,
+      "fp": 0,
+      "fn": 4,
+      "frames": 50,
+      "precision": 1.0,
+      "recall": 0.984,
+      "f1": 0.9919354838709677,
+      "fp_per_frame": 0.0
+    },
+    "91515_t1": {
+      "tp": 72,
+      "fp": 0,
+      "fn": 0,
+      "frames": 72,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    "126036_t1": {
+      "tp": 449,
+      "fp": 16,
+      "fn": 666,
+      "frames": 30,
+      "precision": 0.9655913978494624,
+      "recall": 0.4026905829596413,
+      "f1": 0.5683544303797469,
+      "fp_per_frame": 0.5333333333333333
+    },
+    "47166_t1": {
+      "tp": 90,
+      "fp": 0,
+      "fn": 0,
+      "frames": 90,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_per_frame": 0.0
+    },
+    "90990_t1": {
+      "tp": 288,
+      "fp": 2,
+      "fn": 0,
+      "frames": 72,
+      "precision": 0.993103448275862,
+      "recall": 1.0,
+      "f1": 0.9965397923875432,
+      "fp_per_frame": 0.027777777777777776
+    }
+  },
+  "validation": {
+    "tp": 306,
+    "fp": 0,
+    "fn": 4,
+    "frames": 110,
+    "precision": 1.0,
+    "recall": 0.9870967741935484,
+    "f1": 0.9935064935064936,
+    "fp_per_frame": 0.0
+  },
+  "reviewed_test": {
+    "tp": 899,
+    "fp": 18,
+    "fn": 666,
+    "frames": 264,
+    "precision": 0.9803707742639041,
+    "recall": 0.5744408945686901,
+    "f1": 0.7244157937147462,
+    "fp_per_frame": 0.06818181818181818
+  }
+}
