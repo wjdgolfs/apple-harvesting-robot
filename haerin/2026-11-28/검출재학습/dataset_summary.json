@@ -1,0 +1,9 @@
+{
+  "step": 3,
+  "repeat": 3,
+  "train_images": 177,
+  "train_apples": 805,
+  "val_images": 37,
+  "val_apples": 105,
+  "joint_yaml": "joint_minneapple_amodal_multistage_close_v4.yaml"
+}

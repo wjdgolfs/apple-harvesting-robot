@@ -1,0 +1,170 @@
+{
+  "image": "_MG_2765_14.png",
+  "focal_px": 5805.34,
+  "settings": {
+    "fill_threshold": 0.75,
+    "min_depth_valid": 0.5,
+    "diameter_method": "shape",
+    "shape_range_mm": {
+      "높음": 7.103472896005794,
+      "중간": 12.764142411583578,
+      "낮음": 14.772773440273431
+    },
+    "supplement": true,
+    "supplement_range_mm": {
+      "경계": 15.853015917477165,
+      "깊이": 18.89545533265979
+    },
+    "shape_cv_mae_mm": 4.985480077903781,
+    "diameter_scale": 1.0418546803661064,
+    "weight_a": 0.0036986932463824425,
+    "weight_b": 2.5245038454742397,
+    "weight_lab_range_mm": [
+      59.18007874275852,
+      93.28264134617092
+    ],
+    "weight_cv_mae_g": 14.19873490449341,
+    "ripeness_model": "color",
+    "ripeness_label": "익음도: 색 특징 부스팅(검증으로 재선정), 익음 ≥ 0.77 · 미숙 < 0.54 · 사이는 보류",
+    "ripeness_ripe_threshold": 0.7735643401176059,
+    "ripeness_unripe_threshold": 0.54,
+    "mask_source": "검출 JSON"
+  },
+  "timing": {
+    "per_image_s": 0.23065369995310903,
+    "apples": 5,
+    "device": "cpu"
+  },
+  "apples": [
+    {
+      "id": "2",
+      "score": 0.7810062170028687,
+      "ripeness": "unripe",
+      "ripeness_logit": 0.00030424125881647055,
+      "longer_side_px": 114,
+      "fill_ratio": 0.2531587398888628,
+      "depth_valid_fraction": 0.9632352941176471,
+      "edge": true,
+      "depth_m": 2.249701976776123,
+      "diameter_mm": 62.29487900451244,
+      "diameter_range_mm": 15.853015917477165,
+      "confidence": "참고",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 44.177606368012555,
+      "diameter_estimate_mm": 46.026645961885386,
+      "diameter_rule_mm": null,
+      "estimate_note": "화면 경계 보완",
+      "weight_g": 125.35745424267024,
+      "weight_range_g": [
+        59.72664155153328,
+        222.19039274213523
+      ],
+      "weight_note": "",
+      "number": 1
+    },
+    {
+      "id": "4",
+      "score": 0.7644447088241577,
+      "ripeness": "unripe",
+      "ripeness_logit": 0.0006687630015921435,
+      "longer_side_px": 114,
+      "fill_ratio": 0.4939730520586865,
+      "depth_valid_fraction": 0.9674732249107497,
+      "edge": false,
+      "depth_m": 3.094045639038086,
+      "diameter_mm": 73.56422124893508,
+      "diameter_range_mm": 14.772773440273431,
+      "confidence": "낮음",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 60.75806117304788,
+      "diameter_estimate_mm": 63.30107040311014,
+      "diameter_rule_mm": null,
+      "estimate_note": "",
+      "weight_g": 190.74599584154507,
+      "weight_range_g": [
+        108.3150247523183,
+        302.7560583787521
+      ],
+      "weight_note": "",
+      "number": 2
+    },
+    {
+      "id": "1",
+      "score": 0.9088481068611145,
+      "ripeness": "ripe",
+      "ripeness_logit": 0.7991359599013638,
+      "longer_side_px": 151,
+      "fill_ratio": 0.9800164032324067,
+      "depth_valid_fraction": 0.9875213675213675,
+      "edge": false,
+      "depth_m": 2.566926956176758,
+      "diameter_mm": 71.63487258870067,
+      "diameter_range_mm": 7.103472896005794,
+      "confidence": "높음",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 66.76714376465296,
+      "diameter_estimate_mm": 69.56166122588039,
+      "diameter_rule_mm": 69.56166122588039,
+      "estimate_note": "",
+      "weight_g": 178.36811806420144,
+      "weight_range_g": [
+        137.0321204406699,
+        226.45289754367312
+      ],
+      "weight_note": "",
+      "number": 3
+    },
+    {
+      "id": "0",
+      "score": 0.9350625872612,
+      "ripeness": "ripe",
+      "ripeness_logit": 0.8598798301702065,
+      "longer_side_px": 161,
+      "fill_ratio": 1.0007708994419275,
+      "depth_valid_fraction": 0.997889466967704,
+      "edge": false,
+      "depth_m": 2.6373021602630615,
+      "diameter_mm": 75.48011702884705,
+      "diameter_range_mm": 7.103472896005794,
+      "confidence": "높음",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 73.14053058087087,
+      "diameter_estimate_mm": 76.20180411014066,
+      "diameter_rule_mm": 76.20180411014066,
+      "estimate_note": "",
+      "weight_g": 203.53722327288972,
+      "weight_range_g": [
+        158.5915583215917,
+        255.41945699119145
+      ],
+      "weight_note": "",
+      "number": 4
+    },
+    {
+      "id": "3",
+      "score": 0.7695443034172058,
+      "ripeness": "unripe",
+      "ripeness_logit": 0.000979918290721213,
+      "longer_side_px": 147,
+      "fill_ratio": 0.6228615496966728,
+      "depth_valid_fraction": 0.8936713650553401,
+      "edge": true,
+      "depth_m": 2.584411382675171,
+      "diameter_mm": 77.2507196848256,
+      "diameter_range_mm": 15.853015917477165,
+      "confidence": "참고",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 65.44120986079199,
+      "diameter_estimate_mm": 68.18023078228673,
+      "diameter_rule_mm": null,
+      "estimate_note": "화면 경계 보완",
+      "weight_g": 215.80699701713021,
+      "weight_range_g": [
+        120.84960648256288,
+        345.71111781662586
+      ],
+      "weight_note": "",
+      "number": 5
+    }
+  ]
+}

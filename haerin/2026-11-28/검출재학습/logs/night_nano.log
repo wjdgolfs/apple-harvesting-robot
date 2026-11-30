@@ -1,0 +1,14 @@
+== 01:02:14 build dataset
+{'step': 3, 'repeat': 3, 'train_images': 177, 'train_apples': 805, 'val_images': 37, 'val_apples': 105, 'joint_yaml': 'joint_minneapple_amodal_multistage_close_v4.yaml'}
+== 01:02:19 v3 and Multi-Stage-only predictions
+90990_t1_hq.mp4 72 frames 1280 720
+multistage_only 90990_t1 done
+== 01:04:38 train v4n
+== 01:52:03 video test predictions
+== 01:53:21 validation splits
+== 01:53:50 Multi-Stage close-range test
+== 01:54:08 24 validation photos, outlines
+== 01:54:19 diameter on the 24 held-out photos
+== 01:55:35 demo photos with ripeness, diameter and weight labels
+== 01:56:01 done v4n
+== 01:56:01 nano chain finished

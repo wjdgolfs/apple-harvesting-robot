@@ -1,0 +1,230 @@
+{
+  "purpose": "YOLO-outline diameter re-check on photos whose apples the size model never saw",
+  "photos": 24,
+  "annotated_views": 117,
+  "annotated_apples": 94,
+  "views_with_calliper": 117,
+  "detector_missed": {
+    "raw": 17,
+    "refined": 18
+  },
+  "size_model_refit": {
+    "held_out_apples": 115,
+    "inside_views": 6619,
+    "edge_model_views": 10406,
+    "recipe": "지름추정/shape_model.py make(), demo fit with the held-out apples removed"
+  },
+  "matched_by_both_detectors_with_diameter": {
+    "views": 99,
+    "apples": 85
+  },
+  "mae": {
+    "all": {
+      "annotated": {
+        "views": 99,
+        "apples": 85,
+        "mae_mm": 5.048253294740592,
+        "ci95_mm": [
+          4.0049150922408385,
+          6.26058994045366
+        ]
+      },
+      "raw": {
+        "views": 99,
+        "apples": 85,
+        "mae_mm": 4.941358438142765,
+        "ci95_mm": [
+          4.0780142835075885,
+          5.965179990363295
+        ]
+      },
+      "refined": {
+        "views": 99,
+        "apples": 85,
+        "mae_mm": 5.821073153838471,
+        "ci95_mm": [
+          4.93385284767776,
+          6.735709308340666
+        ]
+      }
+    },
+    "inside_photo": {
+      "annotated": {
+        "views": 75,
+        "apples": 70,
+        "mae_mm": 4.797642585321575,
+        "ci95_mm": [
+          3.689703930391744,
+          6.114173558553527
+        ]
+      },
+      "raw": {
+        "views": 75,
+        "apples": 70,
+        "mae_mm": 4.596832678584067,
+        "ci95_mm": [
+          3.654664338746527,
+          5.6002433304264745
+        ]
+      },
+      "refined": {
+        "views": 75,
+        "apples": 70,
+        "mae_mm": 5.472430878522975,
+        "ci95_mm": [
+          4.484305385922717,
+          6.522226401971798
+        ]
+      }
+    },
+    "reference_edge_or_depth": {
+      "annotated": {
+        "views": 24,
+        "apples": 22,
+        "mae_mm": 5.83141176167502,
+        "ci95_mm": [
+          3.68041195334381,
+          8.383164523293246
+        ]
+      },
+      "raw": {
+        "views": 24,
+        "apples": 22,
+        "mae_mm": 6.018001436763694,
+        "ci95_mm": [
+          4.028654969120966,
+          8.425823545255836
+        ]
+      },
+      "refined": {
+        "views": 24,
+        "apples": 22,
+        "mae_mm": 6.910580264199389,
+        "ci95_mm": [
+          4.906495650504981,
+          8.866098517815596
+        ]
+      }
+    }
+  },
+  "paired": {
+    "all": {
+      "raw_minus_annotated": {
+        "views": 99,
+        "apples": 85,
+        "mean_mm": -0.10689485659782734,
+        "ci95_mm": [
+          -0.8621882830543824,
+          0.5625096748037448
+        ],
+        "views_where_second_is_closer": 54
+      },
+      "refined_minus_raw": {
+        "views": 99,
+        "apples": 85,
+        "mean_mm": 0.8797147156957054,
+        "ci95_mm": [
+          0.30592787407365596,
+          1.4406764787198894
+        ],
+        "views_where_second_is_closer": 37
+      }
+    },
+    "inside_photo": {
+      "raw_minus_annotated": {
+        "views": 75,
+        "apples": 70,
+        "mean_mm": -0.200809906737508,
+        "ci95_mm": [
+          -1.1846127256981738,
+          0.6131188302417845
+        ],
+        "views_where_second_is_closer": 40
+      },
+      "refined_minus_raw": {
+        "views": 75,
+        "apples": 70,
+        "mean_mm": 0.8755981999389085,
+        "ci95_mm": [
+          0.336210805791731,
+          1.4136904345260284
+        ],
+        "views_where_second_is_closer": 27
+      }
+    }
+  },
+  "bias_mm": {
+    "annotated": -0.2862132935104158,
+    "raw": 0.4309656020601651,
+    "refined": 2.000475703617186
+  },
+  "rule_longer_side_no_training": {
+    "note": "긴 변 x 깊이 / 초점거리 x 1.042, no learned model; every matched view with depth",
+    "annotated": {
+      "views": 99,
+      "apples": 85,
+      "mae_mm": 7.502049125618516,
+      "ci95_mm": [
+        5.769227788663458,
+        9.345248721818205
+      ]
+    },
+    "raw": {
+      "views": 99,
+      "apples": 85,
+      "mae_mm": 8.090656050175017,
+      "ci95_mm": [
+        6.410325266194606,
+        9.826969293557417
+      ]
+    },
+    "refined": {
+      "views": 99,
+      "apples": 85,
+      "mae_mm": 8.150945169142053,
+      "ci95_mm": [
+        6.727253275456899,
+        9.68600370147817
+      ]
+    }
+  },
+  "confidence_changed_vs_annotated": {
+    "raw": 23,
+    "refined": 16
+  },
+  "ripeness": {
+    "compared_views": 99,
+    "changed_vs_annotated": {
+      "raw": 1,
+      "refined": 3
+    },
+    "decisions": {
+      "annotated": {
+        "ripe": 7,
+        "hold": 4,
+        "unripe": 88
+      },
+      "raw": {
+        "ripe": 7,
+        "hold": 3,
+        "unripe": 89
+      },
+      "refined": {
+        "ripe": 7,
+        "hold": 3,
+        "unripe": 89
+      }
+    },
+    "labelled_views": 96,
+    "ripe_call_on_unripe_label": {
+      "annotated": 0,
+      "raw": 0,
+      "refined": 0
+    },
+    "unripe_call_on_ripe_label": {
+      "annotated": 0,
+      "raw": 0,
+      "refined": 0
+    }
+  }
+}

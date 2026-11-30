@@ -1,0 +1,27 @@
+{
+  "device": "RTX 5070 Laptop GPU",
+  "input": 640,
+  "retina_masks": true,
+  "frames": 60,
+  "note": "1280x720 frames of 126036_t1, includes pre/post-processing",
+  "models": {
+    "v3 (nano)": {
+      "ms_per_frame": 12.5,
+      "fps": 79.7,
+      "params_m": 3.39,
+      "file_mb": 7.0
+    },
+    "v4 nano": {
+      "ms_per_frame": 12.6,
+      "fps": 79.4,
+      "params_m": 3.39,
+      "file_mb": 7.0
+    },
+    "v4 small": {
+      "ms_per_frame": 12.3,
+      "fps": 81.0,
+      "params_m": 11.79,
+      "file_mb": 23.8
+    }
+  }
+}
