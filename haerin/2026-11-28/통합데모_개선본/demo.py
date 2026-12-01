@@ -291,7 +291,8 @@ def draw_screen(rgb, results, settings, timing, path):
     canvas = Image.new("RGB", (photo.width + 640, 84 + max(photo.height, 860) + 52), "#fcfcfb")
     canvas.paste(photo, (24, 84))
     draw = ImageDraw.Draw(canvas)
-    draw.text((24, 22), "사과별 결과 화면 · 익음도 · 지름 · 무게 · 판단 보류", font=title, fill="#0b0b0b")
+    heading = "사과별 결과 화면 · 익음도 · 지름 · 무게"
+    draw.text((24, 22), heading + (" · 흡착 후보점" if settings.get("suction") else " · 판단 보류"), font=title, fill="#0b0b0b")
     draw.text((photo.width + 56, 52), "윤곽 색 = 익음도 예측 (빨강 익음, 초록 미숙, 회색 보류)", font=small, fill="#52514e")
     for r in results:
         paths = [[((x - box[0]) * scale + 24, (y - box[1]) * scale + 84) for x, y in path]
@@ -300,6 +301,15 @@ def draw_screen(rgb, results, settings, timing, path):
         for pts in paths:
             draw.line(pts + pts[:1], fill="white", width=5)
             draw.line(pts + pts[:1], fill=color, width=3)
+        contact = r.get("suction")
+        if contact and contact["xy_px"]:
+            x, y = contact["xy_px"]
+            px, py = (x - box[0]) * scale + 24, (y - box[1]) * scale + 84
+            radius = contact["radius_px"] * scale
+            circle = (px - radius, py - radius, px + radius, py + radius)
+            draw.ellipse(circle, outline="#102f40", width=5)
+            draw.ellipse(circle, outline="#67eeff", width=2)
+            draw.ellipse((px - 3, py - 3, px + 3, py + 3), fill="#67eeff", outline="#102f40")
         cx = min(p[0] for pts in paths for p in pts)
         cy = min(p[1] for pts in paths for p in pts)
         tag = str(r["number"])
@@ -311,6 +321,8 @@ def draw_screen(rgb, results, settings, timing, path):
     cols = (x0, x0 + 56, x0 + 140, x0 + 225, x0 + 315)
     for c, h in zip(cols, head):
         draw.text((c, y), h, font=body, fill="#52514e")
+    if settings.get("suction"):
+        draw.text((x0 + 465, y), "흡착점", font=body, fill="#52514e")
     y += 34
     if not results:
         draw.text((x0, y), "검출된 사과 0개", font=body, fill="#52514e")
@@ -330,6 +342,8 @@ def draw_screen(rgb, results, settings, timing, path):
         judge = r["hold_reason"] or (f"참고·{r['estimate_note'][:2]}" if r.get("estimate_note") else
                                      f"신뢰도 {r['confidence']}" if r.get("confidence") else "사용")
         draw.text((cols[4], y), judge, font=body, fill=HOLD if r["hold_reason"] or r.get("confidence") == "낮음" else "#0b0b0b")
+        if "suction" in r:
+            draw.text((x0 + 465, y), "후보" if r["suction"]["xy_px"] else "보류", font=body, fill="#204751")
         y += 32
         if r.get("truth_ripeness") or r.get("truth_diameter_mm"):
             truth = f"정답 {KO.get(r.get('truth_ripeness'), '라벨 없음')}"
@@ -359,6 +373,8 @@ def draw_screen(rgb, results, settings, timing, path):
              f"* 지름이 식을 맞춘 범위({settings['weight_lab_range_mm'][0]:.0f}~{settings['weight_lab_range_mm'][1]:.0f} mm) 밖",
              f"처리 시간 {timing['per_image_s']:.2f} s (모델 로드 제외, {timing['device']})",
              f"입력 마스크: {settings['mask_source']}"]
+    if settings.get("suction"):
+        notes.insert(0, f"하늘색 점 = 흡착 후보 · 원 = 가정한 컵 지름 {settings['suction']['cup_mm']:g} mm")
     for n in notes:
         draw.text((x0, y), n, font=small, fill="#52514e")
         y += 24
@@ -407,6 +423,7 @@ def main():
     parser.add_argument("--out", type=Path, default=HERE / "results")
     parser.add_argument("--no-truth", action="store_true", help="Leave out the ground-truth comparison columns")
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
+    parser.add_argument("--suction", action="store_true", help="Add the trained geometric suction-point estimate")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     torch.set_num_threads(2)
@@ -416,11 +433,16 @@ def main():
                     ripeness_ripe_threshold=ripeness.t_ripe, ripeness_unripe_threshold=ripeness.t_unripe,
                     mask_source="검출 JSON" if args.detections_dir else "데이터셋의 보이는 사과 윤곽(검출기 대신)")
 
+    ranker = None
+    if args.suction:
+        from 흡착점.suction import load_ranker
+        ranker = load_ranker()
+        settings["suction"] = dict(cup_mm=ranker["cup_mm"], target="geometric_proxy")
     summary = []
     with ZipFile(args.data_root / "02-annotated_data_fuji.zip") as archive:
         focal_table = measure.table(archive, "focal_length.txt")
         for name in args.image:
-            summary.append(run_one(args, archive, focal_table, name, ripeness, settings))
+            summary.append(run_one(args, archive, focal_table, name, ripeness, settings, ranker))
     times = [s["per_image_s"] for s in summary]
     report = dict(images=summary, mean_s=float(np.mean(times)), apples=int(sum(s["apples"] for s in summary)),
                   device=args.device, note="Model loading and file reading excluded; RGB+depth already in memory")
@@ -428,7 +450,7 @@ def main():
     print(json.dumps(report, ensure_ascii=False, indent=1))
 
 
-def run_one(args, archive, focal_table, name, ripeness, settings):
+def run_one(args, archive, focal_table, name, ripeness, settings, ranker=None):
     focal = focal_table[name]
     depth = np.load(io.BytesIO(archive.read(f"{ZIP_ROOT}/depth_maps/{Path(name).stem}.npy")))
     with Image.open(find_image(args.data_root, name)) as source:
@@ -447,7 +469,12 @@ def run_one(args, archive, focal_table, name, ripeness, settings):
     logits = ripeness.region_scores([region_of(rgb, visible_geometry(det)) for det in detections])
     results = []
     for det, logit in zip(detections, logits):
-        size = diameter_of(visible_geometry(det), depth, focal, settings)
+        mask, (left, top) = rasterize_geometry(visible_geometry(det), depth.shape)
+        window = depth[top:top + mask.shape[0], left:left + mask.shape[1]]
+        size = measure_region(mask, left, top, window, depth.shape, focal, settings)
+        if ranker is not None:
+            from 흡착점.suction import pick
+            size["suction"] = pick(ranker, mask, window, focal, left, top)
         weight, weight_note, weight_range = None, "", None
         if size["diameter_mm"]:
             weight = settings["weight_a"] * size["diameter_mm"] ** settings["weight_b"]
@@ -457,6 +484,8 @@ def run_one(args, archive, focal_table, name, ripeness, settings):
             low, high = settings["weight_lab_range_mm"]
             if not low <= size["diameter_mm"] <= high:
                 weight_note = "식 범위 밖"
+        if ranker is not None:
+            size["suction"]["estimated_weight_force_n"] = None if weight is None else weight * 0.00980665
         results.append(dict(id=str(det["id"]), score=det.get("score"), outlines=outline_paths(visible_geometry(det)),
                             ripeness=ripeness.decide(logit),
                             ripeness_logit=logit, **size, weight_g=weight, weight_range_g=weight_range, weight_note=weight_note))
