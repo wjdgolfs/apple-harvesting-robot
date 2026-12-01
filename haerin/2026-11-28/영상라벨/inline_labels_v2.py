@@ -23,6 +23,9 @@ from size_video import ROOT, decode_rle
 from inline_labels import FOOT, HEIGHT, INK, NOTE, TAG, WHITE, WIDTH, label_width, placement
 
 HULL_GAIN = 1.6  # 1.15 left loops where a leaf crosses the apple (the visible mask wraps around the leaf)
+# --no-size (12/1): video without depth shows ripeness only. The RGB diameter is a Fuji appearance guess, not a
+# measurement, so the final video demo leaves diameter and weight to the RGB-D photos (2026-12-01/RGBD시연).
+SHOW_SIZE = True
 
 
 def chaikin(pts, rounds=3):
@@ -85,9 +88,12 @@ def draw(rgb, items, previous, footer, credit):
     integral = cv2.integral(mask)
     boxes, tags, offsets = [], [], {}
     for row, cs in sorted(items, key=lambda item: int(item[0]["id"])):
-        text = f"{row['ripeness']} · {float(row['diameter_mm']):.0f} mm · {float(row['weight_g']):.0f} g"
-        if row["extrapolated"] == "True":
-            text += "*"
+        if SHOW_SIZE:
+            text = f"{row['ripeness']} · {float(row['diameter_mm']):.0f} mm · {float(row['weight_g']):.0f} g"
+            if row["extrapolated"] == "True":
+                text += "*"
+        else:
+            text = row["ripeness"]
         w, h = label_width(text), 25
         points = np.concatenate(cs).reshape(-1, 2)
         x, y, bw, bh = cv2.boundingRect(points)
@@ -132,7 +138,7 @@ def merged_records(name, _model):
 
 
 def main(csv_name="사과별_지름_예상무게.csv", merged=False, video="사과옆_익음도_지름_무게_v2.mp4", tag="v2", sam=False,
-         scenes=TEST, photos=("_MG_2669_18", "_MG_2756_08"), sam_files=("sam_outlines.json",)):
+         scenes=TEST, photos=("_MG_2669_18", "_MG_2756_08"), sam_files=("sam_outlines.json",), rgb_footer=None):
     """sam=True: outlines from sam_outlines.py (traced on enlarged crops, leaves left out, already corrected) are
     drawn as they are, without the convex fill; apples SAM could not trace keep the previous outline + tidy."""
     import json
@@ -145,7 +151,7 @@ def main(csv_name="사과별_지름_예상무게.csv", merged=False, video="사�
         for row in csv.DictReader(f):
             values[row["source"], int(row["frame"])].append(row)
     drawn = 0
-    rgb_footer = "익음도 · 지름 · 예상 무게   |   모두 후지 사진으로 학습한 추정, 지름은 깊이 없이 색·모양으로   |   * 무게식 범위 밖"
+    rgb_footer = rgb_footer or "익음도 · 지름 · 예상 무게   |   모두 후지 사진으로 학습한 추정, 지름은 깊이 없이 색·모양으로   |   * 무게식 범위 밖"
     with encoder(video, WIDTH, HEIGHT + FOOT) as stream:
         for name in scenes:
             frames = prepare(load_records(name, "v4s"))
@@ -208,7 +214,13 @@ def main(csv_name="사과별_지름_예상무게.csv", merged=False, video="사�
 
 if __name__ == "__main__":
     import sys
-    if "--videos" in sys.argv:
+    if "--videos" in sys.argv and "--no-size" in sys.argv:
+        # python inline_labels_v2.py --videos --no-size -> 사과옆_익음도_영상.mp4, 사과옆_라벨_익음도_*.jpg
+        SHOW_SIZE = False
+        main("사과별_지름_예상무게_영상.csv", True, "사과옆_익음도_영상.mp4", "익음도", sam=True,
+             scenes=TEST + ("friend_t1",), photos=(), sam_files=tuple(f"sam_outlines_{n}.json" for n in TEST + ("friend_t1",)),
+             rgb_footer="익음도   |   후지 사진으로 학습한 색 기준   |   영상에는 깊이가 없어 지름·무게는 RGB-D 사진에서만 표시")
+    elif "--videos" in sys.argv:
         main("사과별_지름_예상무게_영상.csv", True, "사과옆_익음도_지름_무게_영상.mp4", "영상", sam=True,
              scenes=TEST + ("friend_t1",), photos=(), sam_files=tuple(f"sam_outlines_{n}.json" for n in TEST + ("friend_t1",)))
     elif "--sam" in sys.argv:

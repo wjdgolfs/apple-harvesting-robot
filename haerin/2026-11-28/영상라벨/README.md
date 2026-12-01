@@ -74,5 +74,6 @@ Set-Location 'D:\Apple-harvest-data\13주차_실험\과수원_후처리'
 & $yolo -X utf8 -B sam_outlines.py 91515_t1 126036_t1 47166_t1 90990_t1 friend_t1 --batch
 & $py -X utf8 -B video_results.py --values            # 0.5초 규칙, 값, 채점, 요약
 & $py -X utf8 -B inline_labels_v2.py --videos         # 라벨 영상
+& $py -X utf8 -B inline_labels_v2.py --videos --no-size   # 익음도만 표시한 라벨 영상 (12/1 추가, 최종 시연용)
 & $py -X utf8 -B fp_audit.py                          # 오검출 특징, 팀원 영상 사과별 타일
 ```
