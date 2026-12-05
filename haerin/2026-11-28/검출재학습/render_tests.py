@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 import score_video as sv
 
-LABEL = {"v3": "v3 (현재)", "multistage_only": "Multi-Stage 전용", "v4n": "v4 nano (재학습)", "v4s": "v4 small (재학습)"}
+LABEL = {"v3": "v3 (현재)", "multistage_only": "Multi-Stage 전용", "v4n": "v4 nano (재학습)", "v4s": "v4 small (재학습)", "v4x": "v4 x (재학습)"}
 COL = {"ripe": (227, 73, 72), "hold": (170, 168, 160), "unripe": (12, 163, 12)}
 KO = {"ripe": "익음", "hold": "보류", "unripe": "미숙"}
 F_LAB = ImageFont.truetype("C:/Windows/Fonts/malgunbd.ttf", 15)

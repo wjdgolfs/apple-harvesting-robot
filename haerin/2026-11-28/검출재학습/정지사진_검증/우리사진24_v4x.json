@@ -1,0 +1,49 @@
+{
+  "weights": "close_v4x.pt",
+  "weights_sha256": "202bab3b40c99332b685314607107c7dbb796c09f497a56bf2cede64dd3543af",
+  "split": "AmodalAppleSize val",
+  "photos": [
+    "_MG_6389_15.png",
+    "_MG_2771_14.png",
+    "_MG_6352_22.png",
+    "_MG_6392_12.png",
+    "_MG_6438_16.png",
+    "_MG_2671_21.png",
+    "_MG_2711_02.png",
+    "_MG_6417_05.png",
+    "_MG_2700_23.png",
+    "_MG_2784_03.png",
+    "_MG_2766_13.png",
+    "_MG_6511_04.png",
+    "_MG_2728_13.png",
+    "_MG_2666_05.png",
+    "_MG_2725_13.png",
+    "_MG_6394_12.png",
+    "_MG_6457_06.png",
+    "_MG_6494_03.png",
+    "_MG_2786_07.png",
+    "_MG_2708_03.png",
+    "_MG_2659_23.png",
+    "_MG_2710_16.png",
+    "_MG_6479_14.png",
+    "_MG_2791_15.png"
+  ],
+  "annotated_apples": 105,
+  "conf": 0.25,
+  "match_iou": 0.5,
+  "rule": "most matches, then higher mean IoU",
+  "chosen_imgsz": 640,
+  "sizes": [
+    {
+      "imgsz": 640,
+      "gt": 105,
+      "predictions": 101,
+      "matches": 92,
+      "recall": 0.8761904761904762,
+      "unmatched_predictions": 9,
+      "fragments_inside_apples": 2,
+      "matched_mean_iou": 0.8740913325837721,
+      "matched_mean_boundary_f1": 0.6804834330531474
+    }
+  ]
+}

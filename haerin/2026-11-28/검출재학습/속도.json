@@ -23,5 +23,28 @@
       "params_m": 11.79,
       "file_mb": 23.8
     }
+  },
+  "remeasured_2026_12_05": {
+    "note": "same setup (60 frames of 126036_t1, input 640, retina masks, conf 0.25), median of 3 passes after 5 warm-up frames, measured together after v4 x training; v3 and v4 small came out about 1.5 ms slower than on 11/30",
+    "models": {
+      "v3 (nano)": {
+        "ms_per_frame": 14.0,
+        "fps": 71.5,
+        "params_m": 3.39,
+        "file_mb": 7.0
+      },
+      "v4 small": {
+        "ms_per_frame": 14.3,
+        "fps": 70.2,
+        "params_m": 11.79,
+        "file_mb": 23.8
+      },
+      "v4 x": {
+        "ms_per_frame": 38.8,
+        "fps": 25.8,
+        "params_m": 71.75,
+        "file_mb": 144.0
+      }
+    }
   }
 }

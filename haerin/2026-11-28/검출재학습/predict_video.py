@@ -8,7 +8,7 @@ import sys
 import segments as seg
 
 WEIGHTS = {"v3": "minneapple_epoch08_joint_ft_v3.pt", "multistage_only": "multistage_only_best.pt",
-           "v4n": "close_v4n.pt", "v4s": "close_v4s.pt"}
+           "v4n": "close_v4n.pt", "v4s": "close_v4s.pt", "v4x": "close_v4x.pt"}
 TESTS = [n for n, (_, role, _, _) in seg.SEGMENTS.items() if role == "test"]
 
 

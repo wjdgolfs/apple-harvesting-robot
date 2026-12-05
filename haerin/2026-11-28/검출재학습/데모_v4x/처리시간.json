@@ -1,0 +1,38 @@
+{
+  "images": [
+    {
+      "image": "_MG_2669_18.png",
+      "per_image_s": 0.31245840003248304,
+      "apples": 8,
+      "device": "cpu"
+    },
+    {
+      "image": "_MG_2724_16.png",
+      "per_image_s": 0.3437495999969542,
+      "apples": 9,
+      "device": "cpu"
+    },
+    {
+      "image": "_MG_2756_08.png",
+      "per_image_s": 0.2597322000656277,
+      "apples": 7,
+      "device": "cpu"
+    },
+    {
+      "image": "_MG_2765_14.png",
+      "per_image_s": 0.2753237000433728,
+      "apples": 7,
+      "device": "cpu"
+    },
+    {
+      "image": "_MG_2800_19.png",
+      "per_image_s": 0.25948659994173795,
+      "apples": 7,
+      "device": "cpu"
+    }
+  ],
+  "mean_s": 0.29015010001603514,
+  "apples": 38,
+  "device": "cpu",
+  "note": "Model loading and file reading excluded; RGB+depth already in memory"
+}

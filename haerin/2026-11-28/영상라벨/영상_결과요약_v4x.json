@@ -1,0 +1,226 @@
+{
+  "note": "videos only; diameter from RGB colour/shape (Fuji reference, no depth); weight = Fuji formula of that diameter; one value per tracked apple (median over its frames), ripeness = majority over its frames",
+  "min_frames": 15,
+  "test_scores": {
+    "all": {
+      "before": {
+        "tp": 1128,
+        "fp": 43,
+        "fn": 437,
+        "frames": 264,
+        "precision": 0.9632792485055508,
+        "recall": 0.7207667731629392,
+        "f1": 0.8245614035087719,
+        "fp_per_frame": 0.16287878787878787
+      },
+      "after": {
+        "tp": 1082,
+        "fp": 14,
+        "fn": 483,
+        "frames": 264,
+        "precision": 0.9872262773722628,
+        "recall": 0.6913738019169329,
+        "f1": 0.813228109733183,
+        "fp_per_frame": 0.05303030303030303
+      }
+    },
+    "per_scene": {
+      "91515_t1": {
+        "before": {
+          "tp": 72,
+          "fp": 0,
+          "fn": 0,
+          "frames": 72,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fp_per_frame": 0.0
+        },
+        "after": {
+          "tp": 72,
+          "fp": 0,
+          "fn": 0,
+          "frames": 72,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fp_per_frame": 0.0
+        }
+      },
+      "126036_t1": {
+        "before": {
+          "tp": 678,
+          "fp": 30,
+          "fn": 437,
+          "frames": 30,
+          "precision": 0.9576271186440678,
+          "recall": 0.6080717488789238,
+          "f1": 0.743828853538124,
+          "fp_per_frame": 1.0
+        },
+        "after": {
+          "tp": 632,
+          "fp": 14,
+          "fn": 483,
+          "frames": 30,
+          "precision": 0.978328173374613,
+          "recall": 0.5668161434977579,
+          "f1": 0.7177739920499716,
+          "fp_per_frame": 0.4666666666666667
+        }
+      },
+      "47166_t1": {
+        "before": {
+          "tp": 90,
+          "fp": 0,
+          "fn": 0,
+          "frames": 90,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fp_per_frame": 0.0
+        },
+        "after": {
+          "tp": 90,
+          "fp": 0,
+          "fn": 0,
+          "frames": 90,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fp_per_frame": 0.0
+        }
+      },
+      "90990_t1": {
+        "before": {
+          "tp": 288,
+          "fp": 13,
+          "fn": 0,
+          "frames": 72,
+          "precision": 0.9568106312292359,
+          "recall": 1.0,
+          "f1": 0.9779286926994907,
+          "fp_per_frame": 0.18055555555555555
+        },
+        "after": {
+          "tp": 288,
+          "fp": 0,
+          "fn": 0,
+          "frames": 72,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "fp_per_frame": 0.0
+        }
+      }
+    }
+  },
+  "scenes": {
+    "91515_t1": {
+      "seconds": 3.0,
+      "frames": 72,
+      "apples_tracked": 1,
+      "apples_per_frame_median": 1.0,
+      "ripeness": {
+        "익음": 1
+      },
+      "diameter_mm_median": 81.0,
+      "diameter_mm_range": [
+        81.0,
+        81.0
+      ],
+      "weight_g_median": 243.1,
+      "weight_g_range": [
+        243.1,
+        243.1
+      ],
+      "outside_weight_formula": 0,
+      "sam_outlines_used": "72/72"
+    },
+    "126036_t1": {
+      "seconds": 3.0,
+      "frames": 90,
+      "apples_tracked": 32,
+      "apples_per_frame_median": 21.0,
+      "ripeness": {
+        "미숙": 32
+      },
+      "diameter_mm_median": 54.5,
+      "diameter_mm_range": [
+        51.6,
+        58.5
+      ],
+      "weight_g_median": 89.4,
+      "weight_g_range": [
+        77.9,
+        106.9
+      ],
+      "outside_weight_formula": 32,
+      "sam_outlines_used": "1892/1892"
+    },
+    "47166_t1": {
+      "seconds": 3.0,
+      "frames": 90,
+      "apples_tracked": 1,
+      "apples_per_frame_median": 1.0,
+      "ripeness": {
+        "익음": 1
+      },
+      "diameter_mm_median": 78.5,
+      "diameter_mm_range": [
+        78.5,
+        78.5
+      ],
+      "weight_g_median": 224.8,
+      "weight_g_range": [
+        224.8,
+        224.8
+      ],
+      "outside_weight_formula": 0,
+      "sam_outlines_used": "90/90"
+    },
+    "90990_t1": {
+      "seconds": 3.0,
+      "frames": 72,
+      "apples_tracked": 4,
+      "apples_per_frame_median": 4.0,
+      "ripeness": {
+        "미숙": 4
+      },
+      "diameter_mm_median": 58.8,
+      "diameter_mm_range": [
+        57.1,
+        61.3
+      ],
+      "weight_g_median": 108.6,
+      "weight_g_range": [
+        100.5,
+        120.6
+      ],
+      "outside_weight_formula": 2,
+      "sam_outlines_used": "288/288"
+    },
+    "friend_t1": {
+      "seconds": 13.6,
+      "frames": 327,
+      "apples_tracked": 38,
+      "apples_per_frame_median": 17.0,
+      "ripeness": {
+        "미숙": 37,
+        "보류": 1
+      },
+      "diameter_mm_median": 65.1,
+      "diameter_mm_range": [
+        53.6,
+        80.2
+      ],
+      "weight_g_median": 140.0,
+      "weight_g_range": [
+        86.0,
+        237.3
+      ],
+      "outside_weight_formula": 8,
+      "sam_outlines_used": "5398/5402"
+    }
+  }
+}
