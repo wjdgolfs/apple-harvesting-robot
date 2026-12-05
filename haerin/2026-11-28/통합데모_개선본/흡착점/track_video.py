@@ -12,7 +12,9 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from threadpoolctl import threadpool_limits
 
-from video_model import FEATURES, HERE, crop_mask, rows_by_frame, samples
+from suction_force import required
+from video_model import FEATURES, HERE, crop_mask, rescale_contours, rows_by_frame, samples
+from view_gate import screen
 
 
 def flow_positions(previous, current, active):
@@ -45,30 +47,37 @@ def rgb_point(bundle, frame, region, anchor):
     return dict(xy_px=xy[i].tolist(), predicted_margin_fraction=float(scores[i])), None
 
 
-def metric_point(bundle, frame_region, depth, focal, demo, settings):
+def metric_point(bundle, frame_region, depth, focal, demo, settings, allow_contact=True):
     from suction import pick
     (left,top), mask = frame_region
     h,w = mask.shape
     window = depth[top:top+h,left:left+w]
-    contact = pick(bundle, mask.astype(bool), window, focal, left, top)
+    contact = (pick(bundle, mask.astype(bool), window, focal, left, top) if allow_contact
+               else dict(status="hold", xy_px=None, cup_mm=bundle["cup_mm"]))
     size = demo.measure_region(mask.astype(bool), left, top, window, depth.shape, focal, settings)
     diameter = size.get("diameter_mm")
     mass = settings["weight_a"] * diameter ** settings["weight_b"] if diameter else None
     contact.update(diameter_mm=diameter, estimated_weight_g=mass,
-                   estimated_weight_force_n=mass * .00980665 if mass else None)
+                   estimated_weight_force_n=mass * .00980665 if mass else None,
+                   suction_force=required(mass))
     return contact
 
 
 def draw_track(frame, row, region, contact):
     (left, top), mask = region
     xy = contact.get("xy_px")
-    color = (219,233,53) if xy else (155,151,147)
+    blocked = contact["view_action"] == "blocked"
+    color = (219,233,53) if xy else ((48,139,246) if blocked else (155,151,147))
     for c in row["contours"]:
         if len(c) >= 3:
             cv2.polylines(frame, [np.asarray(c, np.int32)], True, color, 1, cv2.LINE_AA)
     label = f"#{row['track']}"
+    if not xy:
+        label += " BLOCK" if blocked else " VIEW"
     if xy and contact.get("diameter_mm"):
         label += f" {contact['diameter_mm']:.0f}mm {contact['estimated_weight_g']:.0f}g"
+        if contact.get("suction_force"):
+            label += f" {contact['suction_force']['required_force_n']:.0f}N"
     pos = (max(2,left), max(15,top+13))
     cv2.putText(frame,label,pos,cv2.FONT_HERSHEY_SIMPLEX,.47,(16,22,20),3,cv2.LINE_AA)
     cv2.putText(frame,label,pos,cv2.FONT_HERSHEY_SIMPLEX,.47,(245,250,248),1,cv2.LINE_AA)
@@ -87,12 +96,14 @@ def video_header(width, mode):
     try:
         font = ImageFont.truetype("C:/Windows/Fonts/malgunbd.ttf", 20)
         small = ImageFont.truetype("C:/Windows/Fonts/malgun.ttf", 14)
-        title = "사과 흡착 후보점"
-        note = "RGB 영상  ·  점은 영상 좌표  ·  실물 컵 크기 미확인" if mode == "rgb" else "RGB-D 영상  ·  원은 실험용 30 mm 컵"
+        title = "현재 시점에서 본 사과 흡착 후보"
+        note = "점 = 접촉 후보   ·   BLOCK = 접근 보류   ·   VIEW = 재확인"
+        if mode == "rgbd":
+            note += "   ·   원 = 실험용 30 mm 컵"
     except OSError:
         font = small = ImageFont.load_default()
         title = "Apple contact candidates"
-        note = "RGB / points in px / physical cup fit unmeasured" if mode == "rgb" else "RGB-D / experimental 30 mm cup"
+        note = "Point = proposal / BLOCK = obstructed / VIEW = recheck"
     pen.text((14,2),title,font=font,fill="#f0fafb")
     pen.text((14,30),note,font=small,fill="#d6ece6")
     return cv2.cvtColor(np.asarray(header), cv2.COLOR_RGB2BGR)
@@ -121,12 +132,11 @@ def run(args):
         # Restore original pixel centres so depth, focal length and output coordinates agree.
         scale = np.array([w/mw, h/mh])
         for batch in tracks.values():
-            for row in batch:
-                row["contours"] = [np.rint((np.asarray(c)+.5)*scale-.5).astype(np.int32).tolist()
-                                   for c in row["contours"] if len(c)>=3]
+            rescale_contours(batch,scale)
     if any(k < 0 or k >= n for k in tracks):
         raise ValueError("Track frame outside video")
     demo = settings = None
+    view_model = joblib.load(HERE / "view_gate.joblib")
     if mode == "rgb":
         bundle = joblib.load(HERE / "video_ranker.joblib")
         if tuple(bundle["features"]) != FEATURES:
@@ -149,7 +159,7 @@ def run(args):
     counts = Counter(frames=0)
     base_header = video_header(w, mode)
     issued_ids = set()
-    previous, anchors, last_ids = None, {}, set()
+    previous, anchors, last_clear = None, {}, set()
     try:
         with subprocess.Popen(cmd,stdin=subprocess.PIPE) as writer, work_points.open("w",encoding="utf-8") as stream:
             for k in range(n):
@@ -165,25 +175,37 @@ def run(args):
                         raise ValueError(f"Unaligned depth at frame {k}")
                 result = []
                 annotated = frame.copy()
-                current_ids, anchors = set(), {}
-                for row in tracks.get(k,[]):
+                current_ids, clear_ids, anchors = set(), set(), {}
+                rows = tracks.get(k,[])
+                regions = [crop_mask(row["contours"],frame.shape) for row in rows]
+                decisions = screen(frame,rows,regions,view_model)
+                for row,region,decision in zip(rows,regions,decisions):
                     tid = int(row["track"])
                     if tid in current_ids:
                         raise ValueError(f"Duplicate track {tid} at frame {k}")
                     current_ids.add(tid)
-                    region = crop_mask(row["contours"],frame.shape)
                     contact = dict(status="hold", xy_px=None, reason="empty_mask")
                     if region is not None:
+                        if decision["action"] == "propose":
+                            clear_ids.add(tid)
+                        allow_contact = tid in last_clear and tid in clear_ids
                         if mode == "rgbd":
-                            contact = metric_point(bundle,region,depth,args.focal_px,demo,settings)
-                        elif tid not in last_ids:
-                            contact["reason"] = "await_consecutive_detection"
-                        else:
+                            contact = metric_point(bundle,region,depth,args.focal_px,demo,settings,allow_contact)
+                        if decision["action"] != "propose":
+                            contact["reason"] = ("likely_visual_obstruction" if decision["action"] == "blocked"
+                                                 else "uncertain_view")
+                        elif not allow_contact:
+                            contact["reason"] = "await_consecutive_clear_view"
+                        elif mode == "rgb":
                             pick, reason = rgb_point(bundle, frame, region, next_anchors.get(tid))
                             if pick is None:
                                 contact["reason"] = reason
                             else:
                                 contact = dict(status="candidate",reason=None,**pick)
+                    contact["view_action"] = decision["action"]
+                    contact["view_scores"] = decision["scores"]
+                    counts["view_" + decision["action"]] += 1
+                    if region is not None:
                         draw_track(annotated,row,region,contact)
                     if contact["xy_px"] is not None:
                         anchors[tid] = contact["xy_px"]
@@ -198,7 +220,7 @@ def run(args):
                 stream.write(json.dumps(dict(frame=k,time_s=k/fps,mode=mode,apples=result),allow_nan=False)+"\n")
                 counts["frames"] += 1
                 counts["frames_with_candidate"] += bool(anchors)
-                previous, last_ids = gray, current_ids
+                previous, last_clear = gray, clear_ids
             writer.stdin.close()
             if writer.wait() != 0:
                 raise RuntimeError("Video encoding failed")

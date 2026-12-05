@@ -1,0 +1,862 @@
+{
+  "defaults": null,
+  "tuning": [
+    {
+      "occluder_mm": 10.0,
+      "trim": 0.02,
+      "rgb_fit": {
+        "answered": 363,
+        "median_mm": 3.3530220202100387,
+        "p90_mm": 15.636745344192878
+      },
+      "rgbd_fit": {
+        "answered": 360,
+        "median_mm": 3.202643663399754,
+        "p90_mm": 14.797857072648714
+      },
+      "rgbd_fit_diameter": {
+        "answered": 283,
+        "median_mm": 3.3737865092061634,
+        "p90_mm": 15.738807893254652
+      }
+    },
+    {
+      "occluder_mm": 10.0,
+      "trim": 0.04,
+      "rgb_fit": {
+        "answered": 365,
+        "median_mm": 3.325568238618174,
+        "p90_mm": 16.44342778136077
+      },
+      "rgbd_fit": {
+        "answered": 366,
+        "median_mm": 3.203299768712764,
+        "p90_mm": 16.333119300282306
+      },
+      "rgbd_fit_diameter": {
+        "answered": 320,
+        "median_mm": 3.630046641611256,
+        "p90_mm": 16.134492667183537
+      }
+    },
+    {
+      "occluder_mm": 10.0,
+      "trim": 0.08,
+      "rgb_fit": {
+        "answered": 369,
+        "median_mm": 3.5199324542187944,
+        "p90_mm": 16.259077692642478
+      },
+      "rgbd_fit": {
+        "answered": 368,
+        "median_mm": 3.13353924804618,
+        "p90_mm": 15.191196470311903
+      },
+      "rgbd_fit_diameter": {
+        "answered": 342,
+        "median_mm": 3.8097899221033913,
+        "p90_mm": 18.79243883857029
+      }
+    },
+    {
+      "occluder_mm": 15.0,
+      "trim": 0.02,
+      "rgb_fit": {
+        "answered": 363,
+        "median_mm": 3.3530220202100387,
+        "p90_mm": 15.636745344192878
+      },
+      "rgbd_fit": {
+        "answered": 360,
+        "median_mm": 3.2888167538467137,
+        "p90_mm": 14.794020898912278
+      },
+      "rgbd_fit_diameter": {
+        "answered": 286,
+        "median_mm": 3.3574303229096385,
+        "p90_mm": 15.802823772110333
+      }
+    },
+    {
+      "occluder_mm": 15.0,
+      "trim": 0.04,
+      "rgb_fit": {
+        "answered": 365,
+        "median_mm": 3.325568238618174,
+        "p90_mm": 16.44342778136077
+      },
+      "rgbd_fit": {
+        "answered": 366,
+        "median_mm": 3.1488957935346917,
+        "p90_mm": 17.29743311035704
+      },
+      "rgbd_fit_diameter": {
+        "answered": 315,
+        "median_mm": 3.659855384821138,
+        "p90_mm": 16.419979087569725
+      }
+    },
+    {
+      "occluder_mm": 15.0,
+      "trim": 0.08,
+      "rgb_fit": {
+        "answered": 369,
+        "median_mm": 3.5199324542187944,
+        "p90_mm": 16.259077692642478
+      },
+      "rgbd_fit": {
+        "answered": 370,
+        "median_mm": 3.3518705049445723,
+        "p90_mm": 16.07249124220052
+      },
+      "rgbd_fit_diameter": {
+        "answered": 342,
+        "median_mm": 3.93770019410967,
+        "p90_mm": 18.923301996218836
+      }
+    },
+    {
+      "occluder_mm": 25.0,
+      "trim": 0.02,
+      "rgb_fit": {
+        "answered": 363,
+        "median_mm": 3.3530220202100387,
+        "p90_mm": 15.636745344192878
+      },
+      "rgbd_fit": {
+        "answered": 364,
+        "median_mm": 3.318577168188048,
+        "p90_mm": 15.750394141954644
+      },
+      "rgbd_fit_diameter": {
+        "answered": 284,
+        "median_mm": 3.6909767492083345,
+        "p90_mm": 17.656375857594494
+      }
+    },
+    {
+      "occluder_mm": 25.0,
+      "trim": 0.04,
+      "rgb_fit": {
+        "answered": 365,
+        "median_mm": 3.325568238618174,
+        "p90_mm": 16.44342778136077
+      },
+      "rgbd_fit": {
+        "answered": 366,
+        "median_mm": 3.2712981941656514,
+        "p90_mm": 18.19811582196577
+      },
+      "rgbd_fit_diameter": {
+        "answered": 317,
+        "median_mm": 3.866930759284002,
+        "p90_mm": 16.669814556129477
+      }
+    },
+    {
+      "occluder_mm": 25.0,
+      "trim": 0.08,
+      "rgb_fit": {
+        "answered": 369,
+        "median_mm": 3.5199324542187944,
+        "p90_mm": 16.259077692642478
+      },
+      "rgbd_fit": {
+        "answered": 370,
+        "median_mm": 3.322966877249847,
+        "p90_mm": 16.482984658832684
+      },
+      "rgbd_fit_diameter": {
+        "answered": 342,
+        "median_mm": 3.9925634197433544,
+        "p90_mm": 19.111445859472102
+      }
+    }
+  ],
+  "validation": {
+    "views": 393,
+    "apples": 94,
+    "methods": {
+      "lowest_visible": {
+        "answered": 393,
+        "all": {
+          "n": 393,
+          "median_mm": 7.964224550678438,
+          "p90_mm": 31.614917929108582,
+          "within_10mm": 0.5725190839694656,
+          "within_16_5mm": 0.7430025445292621
+        },
+        "mostly_visible": {
+          "n": 62,
+          "median_mm": 3.3382149224170563,
+          "p90_mm": 9.91380195690561,
+          "within_10mm": 0.9032258064516129,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 109,
+          "median_mm": 4.8683832129599125,
+          "p90_mm": 14.887561464889076,
+          "within_10mm": 0.7339449541284404,
+          "within_16_5mm": 0.9541284403669725
+        },
+        "mostly_hidden": {
+          "n": 222,
+          "median_mm": 13.360659873258008,
+          "p90_mm": 39.75544760701859,
+          "within_10mm": 0.4009009009009009,
+          "within_16_5mm": 0.5675675675675675
+        },
+        "median_abs_dx_mm": 5.7181008972534535,
+        "median_dy_mm": -2.625921972401594
+      },
+      "centroid_plus_radius": {
+        "answered": 393,
+        "all": {
+          "n": 393,
+          "median_mm": 11.237426948647638,
+          "p90_mm": 23.29204433790603,
+          "within_10mm": 0.4300254452926209,
+          "within_16_5mm": 0.7150127226463104
+        },
+        "mostly_visible": {
+          "n": 62,
+          "median_mm": 2.217541110468854,
+          "p90_mm": 3.77235671977086,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 109,
+          "median_mm": 6.870033071390265,
+          "p90_mm": 12.128948070006343,
+          "within_10mm": 0.6880733944954128,
+          "within_16_5mm": 0.981651376146789
+        },
+        "mostly_hidden": {
+          "n": 222,
+          "median_mm": 16.42112907206834,
+          "p90_mm": 28.442018421090562,
+          "within_10mm": 0.14414414414414414,
+          "within_16_5mm": 0.5045045045045045
+        },
+        "median_abs_dx_mm": 5.979875094270426,
+        "median_dy_mm": 2.1537761463798715
+      },
+      "rgb_fit": {
+        "answered": 365,
+        "all": {
+          "n": 365,
+          "median_mm": 3.325568238618174,
+          "p90_mm": 16.44342778136077,
+          "within_10mm": 0.8,
+          "within_16_5mm": 0.9013698630136986
+        },
+        "mostly_visible": {
+          "n": 62,
+          "median_mm": 1.3791920091069119,
+          "p90_mm": 2.3616121393664367,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 109,
+          "median_mm": 2.7197369845728647,
+          "p90_mm": 6.882167667232393,
+          "within_10mm": 0.9541284403669725,
+          "within_16_5mm": 1.0
+        },
+        "mostly_hidden": {
+          "n": 194,
+          "median_mm": 6.907365232100217,
+          "p90_mm": 23.97746499083712,
+          "within_10mm": 0.6494845360824743,
+          "within_16_5mm": 0.8144329896907216
+        },
+        "median_abs_dx_mm": 2.1054146021750064,
+        "median_dy_mm": -0.706155390850547,
+        "status": {
+          "candidate:None": 210,
+          "hold:corridor_outside_photo": 91,
+          "hold:too_little_outline": 28,
+          "blocked:fruit_below": 64
+        },
+        "bottom_seen": {
+          "n": 173,
+          "median_mm": 2.0381103845504027,
+          "p90_mm": 9.37510810489032,
+          "within_10mm": 0.9190751445086706,
+          "within_16_5mm": 0.9826589595375722
+        },
+        "bottom_not_seen": {
+          "n": 192,
+          "median_mm": 5.7677048905743,
+          "p90_mm": 22.894838275940163,
+          "within_10mm": 0.6927083333333334,
+          "within_16_5mm": 0.828125
+        },
+        "fruit_below": {
+          "truth": 49,
+          "predicted": 72,
+          "both": 32
+        }
+      },
+      "rgbd_fit": {
+        "answered": 368,
+        "all": {
+          "n": 368,
+          "median_mm": 3.13353924804618,
+          "p90_mm": 15.191196470311903,
+          "within_10mm": 0.8016304347826086,
+          "within_16_5mm": 0.9130434782608695
+        },
+        "mostly_visible": {
+          "n": 62,
+          "median_mm": 1.3277187896506897,
+          "p90_mm": 2.3170974609676342,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 109,
+          "median_mm": 2.660616375725863,
+          "p90_mm": 7.0426706623937045,
+          "within_10mm": 0.944954128440367,
+          "within_16_5mm": 0.9908256880733946
+        },
+        "mostly_hidden": {
+          "n": 197,
+          "median_mm": 6.520813687677407,
+          "p90_mm": 23.206461687335647,
+          "within_10mm": 0.6598984771573604,
+          "within_16_5mm": 0.8426395939086294
+        },
+        "median_abs_dx_mm": 2.1736291093217286,
+        "median_dy_mm": -1.0702679215959137,
+        "status": {
+          "candidate:None": 34,
+          "hold:corridor_hidden": 155,
+          "candidate:leaves_below": 56,
+          "hold:corridor_outside_photo": 95,
+          "hold:too_little_outline": 25,
+          "blocked:fruit_below": 28
+        },
+        "bottom_seen": {
+          "n": 210,
+          "median_mm": 2.17455194999086,
+          "p90_mm": 9.714226205440987,
+          "within_10mm": 0.9095238095238095,
+          "within_16_5mm": 0.9666666666666667
+        },
+        "bottom_not_seen": {
+          "n": 158,
+          "median_mm": 6.714213703453252,
+          "p90_mm": 23.07914189002736,
+          "within_10mm": 0.6582278481012658,
+          "within_16_5mm": 0.8417721518987342
+        },
+        "fruit_below": {
+          "truth": 49,
+          "predicted": 28,
+          "both": 26
+        }
+      },
+      "rgbd_fit_diameter": {
+        "answered": 342,
+        "all": {
+          "n": 342,
+          "median_mm": 3.8097899221033913,
+          "p90_mm": 18.79243883857029,
+          "within_10mm": 0.7602339181286549,
+          "within_16_5mm": 0.868421052631579
+        },
+        "mostly_visible": {
+          "n": 62,
+          "median_mm": 1.67946677298969,
+          "p90_mm": 3.7889669083678212,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 109,
+          "median_mm": 3.9686517202293796,
+          "p90_mm": 11.647052580312309,
+          "within_10mm": 0.8440366972477065,
+          "within_16_5mm": 0.944954128440367
+        },
+        "mostly_hidden": {
+          "n": 171,
+          "median_mm": 5.58080045803694,
+          "p90_mm": 25.307852480364314,
+          "within_10mm": 0.6198830409356725,
+          "within_16_5mm": 0.7719298245614035
+        },
+        "median_abs_dx_mm": 2.1560235064428053,
+        "median_dy_mm": 0.6218351828136954,
+        "status": {
+          "candidate:None": 38,
+          "hold:corridor_hidden": 138,
+          "candidate:leaves_below": 51,
+          "hold:corridor_outside_photo": 91,
+          "hold:too_little_outline": 51,
+          "blocked:fruit_below": 24
+        },
+        "bottom_seen": {
+          "n": 152,
+          "median_mm": 2.1113103595020686,
+          "p90_mm": 6.698949408012611,
+          "within_10mm": 0.9539473684210527,
+          "within_16_5mm": 0.9868421052631579
+        },
+        "bottom_not_seen": {
+          "n": 190,
+          "median_mm": 7.498055854723097,
+          "p90_mm": 22.72661595844797,
+          "within_10mm": 0.6052631578947368,
+          "within_16_5mm": 0.7736842105263158
+        },
+        "fruit_below": {
+          "truth": 49,
+          "predicted": 24,
+          "both": 23
+        }
+      },
+      "rgbd_fit_gt_diameter": {
+        "answered": 329,
+        "all": {
+          "n": 329,
+          "median_mm": 2.5417360681030075,
+          "p90_mm": 13.439994829937579,
+          "within_10mm": 0.8541033434650456,
+          "within_16_5mm": 0.9240121580547113
+        },
+        "mostly_visible": {
+          "n": 62,
+          "median_mm": 1.5810669149987193,
+          "p90_mm": 3.275050006957732,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 109,
+          "median_mm": 2.376000123369321,
+          "p90_mm": 9.087370902209928,
+          "within_10mm": 0.9174311926605505,
+          "within_16_5mm": 0.9908256880733946
+        },
+        "mostly_hidden": {
+          "n": 158,
+          "median_mm": 3.214691494577517,
+          "p90_mm": 24.456314887268512,
+          "within_10mm": 0.7531645569620253,
+          "within_16_5mm": 0.8481012658227848
+        },
+        "median_abs_dx_mm": 1.604257383850648,
+        "median_dy_mm": 0.037307242173498345,
+        "status": {
+          "candidate:None": 39,
+          "hold:corridor_hidden": 135,
+          "hold:corridor_outside_photo": 81,
+          "candidate:leaves_below": 51,
+          "hold:too_little_outline": 64,
+          "blocked:fruit_below": 23
+        },
+        "bottom_seen": {
+          "n": 159,
+          "median_mm": 1.848170444526228,
+          "p90_mm": 5.173909647813929,
+          "within_10mm": 0.9433962264150944,
+          "within_16_5mm": 0.9874213836477987
+        },
+        "bottom_not_seen": {
+          "n": 170,
+          "median_mm": 3.385683980747291,
+          "p90_mm": 20.14461341317125,
+          "within_10mm": 0.7705882352941177,
+          "within_16_5mm": 0.8647058823529412
+        },
+        "fruit_below": {
+          "truth": 49,
+          "predicted": 23,
+          "both": 22
+        }
+      }
+    }
+  },
+  "test": {
+    "views": 462,
+    "apples": 101,
+    "methods": {
+      "lowest_visible": {
+        "answered": 462,
+        "all": {
+          "n": 462,
+          "median_mm": 8.197206193148771,
+          "p90_mm": 32.3428903862924,
+          "within_10mm": 0.5411255411255411,
+          "within_16_5mm": 0.70995670995671
+        },
+        "mostly_visible": {
+          "n": 101,
+          "median_mm": 2.559056830479177,
+          "p90_mm": 8.537326696334398,
+          "within_10mm": 0.9405940594059405,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 125,
+          "median_mm": 6.268203002528253,
+          "p90_mm": 17.06869632778796,
+          "within_10mm": 0.656,
+          "within_16_5mm": 0.856
+        },
+        "mostly_hidden": {
+          "n": 236,
+          "median_mm": 16.132418778752246,
+          "p90_mm": 45.24138059255916,
+          "within_10mm": 0.3093220338983051,
+          "within_16_5mm": 0.5084745762711864
+        },
+        "median_abs_dx_mm": 6.046520967288462,
+        "median_dy_mm": -2.4588621899947145
+      },
+      "centroid_plus_radius": {
+        "answered": 462,
+        "all": {
+          "n": 462,
+          "median_mm": 10.380538063789269,
+          "p90_mm": 26.31083063688198,
+          "within_10mm": 0.487012987012987,
+          "within_16_5mm": 0.7012987012987013
+        },
+        "mostly_visible": {
+          "n": 101,
+          "median_mm": 2.4180691852974814,
+          "p90_mm": 5.084029818865949,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 125,
+          "median_mm": 7.858520078604825,
+          "p90_mm": 12.497656122830392,
+          "within_10mm": 0.736,
+          "within_16_5mm": 1.0
+        },
+        "mostly_hidden": {
+          "n": 236,
+          "median_mm": 18.234417073551118,
+          "p90_mm": 30.237892459286137,
+          "within_10mm": 0.13559322033898305,
+          "within_16_5mm": 0.4152542372881356
+        },
+        "median_abs_dx_mm": 5.0287320401530575,
+        "median_dy_mm": 1.2035041681909275
+      },
+      "rgb_fit": {
+        "answered": 433,
+        "all": {
+          "n": 433,
+          "median_mm": 3.3303255627849335,
+          "p90_mm": 18.12571153867221,
+          "within_10mm": 0.7990762124711316,
+          "within_16_5mm": 0.8799076212471132
+        },
+        "mostly_visible": {
+          "n": 101,
+          "median_mm": 1.562381423680676,
+          "p90_mm": 3.695020635532171,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 125,
+          "median_mm": 2.253073575424619,
+          "p90_mm": 5.7412113427078495,
+          "within_10mm": 0.976,
+          "within_16_5mm": 0.984
+        },
+        "mostly_hidden": {
+          "n": 207,
+          "median_mm": 8.08970764637383,
+          "p90_mm": 25.181101075886932,
+          "within_10mm": 0.5942028985507246,
+          "within_16_5mm": 0.7584541062801933
+        },
+        "median_abs_dx_mm": 2.0626065645386773,
+        "median_dy_mm": -0.5950078894532644,
+        "status": {
+          "candidate:None": 248,
+          "blocked:fruit_below": 78,
+          "hold:corridor_outside_photo": 107,
+          "hold:too_little_outline": 29
+        },
+        "bottom_seen": {
+          "n": 221,
+          "median_mm": 2.217437569357911,
+          "p90_mm": 7.563250751605324,
+          "within_10mm": 0.9502262443438914,
+          "within_16_5mm": 0.9683257918552036
+        },
+        "bottom_not_seen": {
+          "n": 212,
+          "median_mm": 6.233160120723983,
+          "p90_mm": 24.82280497872187,
+          "within_10mm": 0.6415094339622641,
+          "within_16_5mm": 0.7877358490566038
+        },
+        "fruit_below": {
+          "truth": 67,
+          "predicted": 80,
+          "both": 38
+        }
+      },
+      "rgbd_fit": {
+        "answered": 436,
+        "all": {
+          "n": 436,
+          "median_mm": 3.1798146192549153,
+          "p90_mm": 18.297739037495074,
+          "within_10mm": 0.7935779816513762,
+          "within_16_5mm": 0.8761467889908257
+        },
+        "mostly_visible": {
+          "n": 101,
+          "median_mm": 1.4446443447651398,
+          "p90_mm": 3.2461463183043167,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 125,
+          "median_mm": 2.188172620256078,
+          "p90_mm": 6.305601713655991,
+          "within_10mm": 0.976,
+          "within_16_5mm": 0.984
+        },
+        "mostly_hidden": {
+          "n": 210,
+          "median_mm": 7.7024505391396545,
+          "p90_mm": 23.60148136691729,
+          "within_10mm": 0.5857142857142857,
+          "within_16_5mm": 0.7523809523809524
+        },
+        "median_abs_dx_mm": 1.9186311119175572,
+        "median_dy_mm": -0.825671371313756,
+        "status": {
+          "candidate:leaves_below": 71,
+          "candidate:None": 29,
+          "hold:corridor_hidden": 180,
+          "hold:corridor_outside_photo": 113,
+          "hold:too_little_outline": 26,
+          "blocked:fruit_below": 37,
+          "blocked:branch_below": 6
+        },
+        "bottom_seen": {
+          "n": 246,
+          "median_mm": 2.1591651575840975,
+          "p90_mm": 7.42260132119836,
+          "within_10mm": 0.9308943089430894,
+          "within_16_5mm": 0.9471544715447154
+        },
+        "bottom_not_seen": {
+          "n": 190,
+          "median_mm": 7.163161939228699,
+          "p90_mm": 22.837772318537176,
+          "within_10mm": 0.6157894736842106,
+          "within_16_5mm": 0.7842105263157895
+        },
+        "fruit_below": {
+          "truth": 67,
+          "predicted": 39,
+          "both": 37
+        }
+      },
+      "rgbd_fit_diameter": {
+        "answered": 392,
+        "all": {
+          "n": 392,
+          "median_mm": 3.823530480023913,
+          "p90_mm": 19.425753553311143,
+          "within_10mm": 0.7908163265306123,
+          "within_16_5mm": 0.8877551020408163
+        },
+        "mostly_visible": {
+          "n": 101,
+          "median_mm": 1.793524578309069,
+          "p90_mm": 4.261061283787096,
+          "within_10mm": 0.9900990099009901,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 125,
+          "median_mm": 3.3929695281525016,
+          "p90_mm": 11.485879540446282,
+          "within_10mm": 0.88,
+          "within_16_5mm": 0.952
+        },
+        "mostly_hidden": {
+          "n": 166,
+          "median_mm": 6.939503859437677,
+          "p90_mm": 29.209976581059205,
+          "within_10mm": 0.6024096385542169,
+          "within_16_5mm": 0.7710843373493976
+        },
+        "median_abs_dx_mm": 2.351667144738863,
+        "median_dy_mm": 0.2705879142946793,
+        "status": {
+          "candidate:leaves_below": 65,
+          "candidate:None": 31,
+          "hold:corridor_hidden": 159,
+          "hold:too_little_outline": 70,
+          "hold:corridor_outside_photo": 100,
+          "blocked:fruit_below": 34,
+          "blocked:branch_below": 3
+        },
+        "bottom_seen": {
+          "n": 180,
+          "median_mm": 2.2594166783993623,
+          "p90_mm": 6.5473908834333105,
+          "within_10mm": 0.9277777777777778,
+          "within_16_5mm": 0.9666666666666667
+        },
+        "bottom_not_seen": {
+          "n": 212,
+          "median_mm": 6.4146002475987185,
+          "p90_mm": 25.32202063261432,
+          "within_10mm": 0.6745283018867925,
+          "within_16_5mm": 0.8207547169811321
+        },
+        "fruit_below": {
+          "truth": 67,
+          "predicted": 37,
+          "both": 34
+        }
+      },
+      "rgbd_fit_gt_diameter": {
+        "answered": 376,
+        "all": {
+          "n": 376,
+          "median_mm": 2.3794429558682326,
+          "p90_mm": 13.145498804944978,
+          "within_10mm": 0.8590425531914894,
+          "within_16_5mm": 0.9175531914893617
+        },
+        "mostly_visible": {
+          "n": 101,
+          "median_mm": 1.5930389094493473,
+          "p90_mm": 3.2010349829213154,
+          "within_10mm": 1.0,
+          "within_16_5mm": 1.0
+        },
+        "partly_hidden": {
+          "n": 125,
+          "median_mm": 2.0934288369434695,
+          "p90_mm": 5.981450710044478,
+          "within_10mm": 0.944,
+          "within_16_5mm": 0.984
+        },
+        "mostly_hidden": {
+          "n": 150,
+          "median_mm": 4.904044690247677,
+          "p90_mm": 24.74193848864304,
+          "within_10mm": 0.6933333333333334,
+          "within_16_5mm": 0.8066666666666666
+        },
+        "median_abs_dx_mm": 1.3895502520478855,
+        "median_dy_mm": -0.15284966461710797,
+        "status": {
+          "candidate:leaves_below": 60,
+          "candidate:None": 30,
+          "hold:corridor_hidden": 152,
+          "hold:too_little_outline": 86,
+          "hold:corridor_outside_photo": 96,
+          "blocked:fruit_below": 35,
+          "blocked:branch_below": 3
+        },
+        "bottom_seen": {
+          "n": 190,
+          "median_mm": 1.8971347745745275,
+          "p90_mm": 5.4584645063305715,
+          "within_10mm": 0.968421052631579,
+          "within_16_5mm": 0.9842105263157894
+        },
+        "bottom_not_seen": {
+          "n": 186,
+          "median_mm": 3.393077683441976,
+          "p90_mm": 21.163625663949816,
+          "within_10mm": 0.7473118279569892,
+          "within_16_5mm": 0.8494623655913979
+        },
+        "fruit_below": {
+          "truth": 67,
+          "predicted": 37,
+          "both": 34
+        }
+      }
+    }
+  },
+  "chosen": {
+    "occluder_mm": 10.0,
+    "trim": 0.08,
+    "best_per_method": {
+      "rgb_fit": {
+        "occluder_mm": 10.0,
+        "trim": 0.04,
+        "rgb_fit": {
+          "answered": 365,
+          "median_mm": 3.325568238618174,
+          "p90_mm": 16.44342778136077
+        },
+        "rgbd_fit": {
+          "answered": 366,
+          "median_mm": 3.203299768712764,
+          "p90_mm": 16.333119300282306
+        },
+        "rgbd_fit_diameter": {
+          "answered": 320,
+          "median_mm": 3.630046641611256,
+          "p90_mm": 16.134492667183537
+        }
+      },
+      "rgbd_fit": {
+        "occluder_mm": 10.0,
+        "trim": 0.08,
+        "rgb_fit": {
+          "answered": 369,
+          "median_mm": 3.5199324542187944,
+          "p90_mm": 16.259077692642478
+        },
+        "rgbd_fit": {
+          "answered": 368,
+          "median_mm": 3.13353924804618,
+          "p90_mm": 15.191196470311903
+        },
+        "rgbd_fit_diameter": {
+          "answered": 342,
+          "median_mm": 3.8097899221033913,
+          "p90_mm": 18.79243883857029
+        }
+      },
+      "rgbd_fit_diameter": {
+        "occluder_mm": 10.0,
+        "trim": 0.08,
+        "rgb_fit": {
+          "answered": 369,
+          "median_mm": 3.5199324542187944,
+          "p90_mm": 16.259077692642478
+        },
+        "rgbd_fit": {
+          "answered": 368,
+          "median_mm": 3.13353924804618,
+          "p90_mm": 15.191196470311903
+        },
+        "rgbd_fit_diameter": {
+          "answered": 342,
+          "median_mm": 3.8097899221033913,
+          "p90_mm": 18.79243883857029
+        }
+      }
+    }
+  }
+}

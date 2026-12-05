@@ -24,6 +24,12 @@ def rows_by_frame(path, start=0, stop=None):
     return result
 
 
+def rescale_contours(rows, scale):
+    for row in rows:
+        row["contours"] = [np.rint((np.asarray(c)+.5)*scale-.5).astype(np.int32).tolist()
+                           for c in row["contours"] if len(c)>=3]
+
+
 def crop_mask(contours, shape):
     parts = [np.asarray(c, dtype=np.int32).reshape(-1, 2) for c in contours if len(c) >= 3]
     if not parts:
