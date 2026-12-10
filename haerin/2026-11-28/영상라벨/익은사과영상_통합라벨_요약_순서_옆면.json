@@ -1,0 +1,290 @@
+{
+  "approach": "side",
+  "experimental_bottom_screen": false,
+  "style": "side",
+  "order": "ripe",
+  "calyx_threshold": 0.18244309723377228,
+  "numbered_apples": {
+    "292292_d1": 8,
+    "40773896_d1": 3,
+    "31182856_d2": 1,
+    "14071435_d1": 3,
+    "35123994_d1": 2,
+    "40773896_d2": 1,
+    "5485677_d1": 1,
+    "39536036_d1": 1,
+    "47166_d1": 1,
+    "28122_d1": 1,
+    "91515_d1": 1,
+    "31182856_d3": 1
+  },
+  "bottom_settings": {
+    "corridor_mm": 60.0,
+    "corridor_length_mm": 100.0,
+    "edge_px": 6,
+    "occluder_mm": 10.0,
+    "depth_tol_mm": 10.0,
+    "trim": 0.08,
+    "trim_rgb": 0.04,
+    "rounds": 4,
+    "min_points": 12,
+    "min_arc_deg": 90.0,
+    "use_diameter": false,
+    "blocked_fraction": 0.02,
+    "wood_fraction": 0.04,
+    "leaf_exg": 0.03,
+    "bright": 0.85,
+    "red": 0.06,
+    "sky_light": 0.75,
+    "sky_saturation": 0.25,
+    "min_blob_mm2": 30.0,
+    "hidden_fraction": 0.5,
+    "outside_fraction": 0.5,
+    "fruit_size_ratio": [
+      0.67,
+      1.5
+    ],
+    "default_diameter_mm": 75.0
+  },
+  "assumptions": {
+    "cup_mm": 40.0,
+    "supply_kpa": 65.0,
+    "friction": 0.5,
+    "safety": 1.5,
+    "accel_ms2": 5.0,
+    "detach_n": 28.3,
+    "twist_nm": 0.257,
+    "detach": "side_twist_pull",
+    "area_mm2": 1256.6370614359173,
+    "capacity_n": 81.68140899333461,
+    "torque_capacity_nm": 0.8168140899333461,
+    "weight_range_within_supply_g": [
+      1,
+      1333
+    ],
+    "smallest_cup_mm_for_200g": 31.5
+  },
+  "videos": [
+    "사과옆_익음도_지름_무게_흡착_영상_순서_옆면.mp4"
+  ],
+  "observations": {
+    "292292_d1": {
+      "total": 663,
+      "옆면 후보": 622,
+      "보류(가림)": 41
+    },
+    "40773896_d1": {
+      "total": 357,
+      "옆면 후보": 327,
+      "보류(악와부 위치)": 28,
+      "보류(마스크 작음)": 2
+    },
+    "31182856_d2": {
+      "total": 225,
+      "옆면 후보": 74,
+      "보류(가림)": 81,
+      "보류(악와부 위치)": 70
+    },
+    "14071435_d1": {
+      "total": 893,
+      "옆면 후보": 554,
+      "보류(가림)": 179,
+      "보류(마스크 작음)": 89,
+      "보류(악와부 위치)": 71
+    },
+    "35123994_d1": {
+      "total": 269,
+      "옆면 후보": 160,
+      "보류(가림)": 69,
+      "보류(마스크 작음)": 40
+    },
+    "40773896_d2": {
+      "total": 287,
+      "옆면 후보": 212,
+      "보류(가림)": 75
+    },
+    "5485677_d1": {
+      "total": 90,
+      "옆면 후보": 90
+    },
+    "39536036_d1": {
+      "total": 414,
+      "옆면 후보": 305,
+      "보류(가림)": 109
+    },
+    "47166_d1": {
+      "total": 90,
+      "옆면 후보": 90
+    },
+    "28122_d1": {
+      "total": 90,
+      "옆면 후보": 90
+    },
+    "91515_d1": {
+      "total": 72,
+      "옆면 후보": 72
+    },
+    "31182856_d3": {
+      "total": 72,
+      "옆면 후보": 72
+    }
+  },
+  "apples": {
+    "292292_d1": {
+      "count": 8,
+      "within_supply": 8,
+      "ever_candidate": 8,
+      "required_force_n": [
+        49.1,
+        49.6
+      ],
+      "hold_force_n": [
+        10.1,
+        10.8
+      ]
+    },
+    "40773896_d1": {
+      "count": 4,
+      "within_supply": 4,
+      "ever_candidate": 4,
+      "required_force_n": [
+        49.2,
+        49.8
+      ],
+      "hold_force_n": [
+        10.2,
+        11.0
+      ]
+    },
+    "31182856_d2": {
+      "count": 4,
+      "within_supply": 4,
+      "ever_candidate": 2,
+      "required_force_n": [
+        48.6,
+        49.4
+      ],
+      "hold_force_n": [
+        9.2,
+        10.5
+      ]
+    },
+    "14071435_d1": {
+      "count": 10,
+      "within_supply": 10,
+      "ever_candidate": 7,
+      "required_force_n": [
+        49.1,
+        50.3
+      ],
+      "hold_force_n": [
+        10.1,
+        11.9
+      ]
+    },
+    "35123994_d1": {
+      "count": 4,
+      "within_supply": 4,
+      "ever_candidate": 3,
+      "required_force_n": [
+        47.2,
+        49.4
+      ],
+      "hold_force_n": [
+        7.2,
+        10.5
+      ]
+    },
+    "40773896_d2": {
+      "count": 4,
+      "within_supply": 4,
+      "ever_candidate": 4,
+      "required_force_n": [
+        47.5,
+        49.7
+      ],
+      "hold_force_n": [
+        7.6,
+        10.9
+      ]
+    },
+    "5485677_d1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "required_force_n": [
+        49.2,
+        49.2
+      ],
+      "hold_force_n": [
+        10.2,
+        10.2
+      ]
+    },
+    "39536036_d1": {
+      "count": 6,
+      "within_supply": 6,
+      "ever_candidate": 6,
+      "required_force_n": [
+        49.0,
+        50.4
+      ],
+      "hold_force_n": [
+        10.0,
+        12.0
+      ]
+    },
+    "47166_d1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "required_force_n": [
+        49.1,
+        49.1
+      ],
+      "hold_force_n": [
+        10.0,
+        10.0
+      ]
+    },
+    "28122_d1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "required_force_n": [
+        49.5,
+        49.5
+      ],
+      "hold_force_n": [
+        10.7,
+        10.7
+      ]
+    },
+    "91515_d1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "required_force_n": [
+        49.6,
+        49.6
+      ],
+      "hold_force_n": [
+        10.8,
+        10.8
+      ]
+    },
+    "31182856_d3": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "required_force_n": [
+        49.5,
+        49.5
+      ],
+      "hold_force_n": [
+        10.7,
+        10.7
+      ]
+    }
+  }
+}
