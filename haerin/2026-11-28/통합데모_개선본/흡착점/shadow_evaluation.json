@@ -1,0 +1,66 @@
+{
+  "training_counts": {
+    "FRESH": 145,
+    "synthetic_shadow": 228,
+    "y": 39,
+    "s": 15,
+    "n": 18
+  },
+  "threshold": 0.6764671416251753,
+  "calibration": {
+    "baseline": {
+      "valid": 44,
+      "accepted_valid": 42,
+      "invalid": 33,
+      "accepted_invalid": 0
+    },
+    "guarded": {
+      "valid": 44,
+      "accepted_valid": 40,
+      "invalid": 33,
+      "accepted_invalid": 0
+    }
+  },
+  "fresh_test": {
+    "baseline": {
+      "valid": 44,
+      "accepted_valid": 40,
+      "invalid": 21,
+      "accepted_invalid": 0
+    },
+    "guarded": {
+      "valid": 44,
+      "accepted_valid": 33,
+      "invalid": 21,
+      "accepted_invalid": 0
+    }
+  },
+  "old_video": {
+    "baseline": {
+      "valid": 7,
+      "accepted_valid": 7,
+      "invalid": 23,
+      "accepted_invalid": 0
+    },
+    "guarded": {
+      "valid": 7,
+      "accepted_valid": 7,
+      "invalid": 23,
+      "accepted_invalid": 0
+    }
+  },
+  "test": {
+    "baseline": {
+      "valid": 3,
+      "accepted_valid": 3,
+      "invalid": 16,
+      "accepted_invalid": 2
+    },
+    "guarded": {
+      "valid": 3,
+      "accepted_valid": 3,
+      "invalid": 16,
+      "accepted_invalid": 1
+    }
+  }
+}

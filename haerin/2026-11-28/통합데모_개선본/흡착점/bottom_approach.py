@@ -225,7 +225,7 @@ def corridor(circle, px_per_mm, photo_shape, target, others, valid, depth, cente
 
 
 def plan(target, others, photo_shape, depth=None, focal_px=None, diameter_mm=None, valid=None, s=DEFAULT, rgb=None,
-         other_scales=None):
+         other_scales=None, contact_x=None):
     """target / others: ((left, top), mask) in photo pixels. depth: full photo in metres (0 or NaN = none).
 
     valid: bool array of real photo content (False on padding); default all True.
@@ -292,7 +292,14 @@ def plan(target, others, photo_shape, depth=None, focal_px=None, diameter_mm=Non
                 ys, xs = np.nonzero(om)
                 size = .5 * max(np.ptp(xs) + 1, np.ptp(ys) + 1) if xs.size else 0.0
                 near.append(low <= size / fit["r"] <= high)
-    lane = corridor(fit, px_per_mm, photo_shape, target, others, valid, depth, center_mm, s, near,
+    lane_origin = fit
+    if contact_x is not None:
+        dx = contact_x - fit["cx"]
+        if abs(dx) > fit["r"]:
+            return result
+        bottom_y = fit["cy"] + np.sqrt(fit["r"]**2 - dx**2)
+        lane_origin = dict(cx=contact_x, cy=bottom_y-fit["r"], r=fit["r"])
+    lane = corridor(lane_origin, px_per_mm, photo_shape, target, others, valid, depth, center_mm, s, near,
                     rgb if depth is not None else None)
     result.update(xy_px=[round(fit["cx"], 1), round(fit["cy"] + fit["r"], 1)],
                   circle_px=[round(fit["cx"], 1), round(fit["cy"], 1), round(fit["r"], 1)],
@@ -322,7 +329,7 @@ def label(result):
     return text if result["reason"] is None else f"{text}({REASON_KO.get(result['reason'], result['reason'])})"
 
 
-def plan_all_rgb(regions, photo_shape, diameters, valid=None, s=DEFAULT):
+def plan_all_rgb(regions, photo_shape, diameters, valid=None, s=DEFAULT, contact_xs=None):
     """RGB only: plan every apple of one frame (regions may hold None). A first pass gives each apple's px/mm
     scale (fitted radius / half its estimated diameter); the second pass uses the other apples' scales to keep
     only those at a similar depth as corridor obstacles."""
@@ -331,8 +338,10 @@ def plan_all_rgb(regions, photo_shape, diameters, valid=None, s=DEFAULT):
     def run(i, scales=None):
         others = [j for j in idx if j != i]
         return plan(regions[i], [regions[j] for j in others], photo_shape, diameter_mm=diameters[i], valid=valid, s=s,
-                    other_scales=None if scales is None else [scales[j] for j in others])
+                    other_scales=None if scales is None else [scales[j] for j in others],
+                    contact_x=None if contact_xs is None or scales is None else contact_xs[i])
 
     first = {i: run(i) for i in idx}
     scales = {i: first[i].get("px_per_mm") for i in idx}
-    return [run(i, scales) if i in first else None for i in range(len(regions))]
+    return [run(i, scales) if i in first and (contact_xs is None or contact_xs[i] is not None) else None
+            for i in range(len(regions))]

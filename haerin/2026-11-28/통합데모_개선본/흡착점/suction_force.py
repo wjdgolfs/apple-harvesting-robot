@@ -15,6 +15,17 @@ about the stem axis as far as it can; then it pulls the apple off along the stem
 - transfer: after detachment the cup may tilt sideways to put the apple down (Figs. 9B-9C), so the
   Schmalz case for a vertical cup with a vertical load is checked: F >= S * m (g + a) / mu.
 
+Side sequence (detach="side_twist_pull"), Tevel EP 3 881 669 Figs. 5A-6 and its flying harvester: the cup comes
+horizontally from the camera side, holds the apple on its side face, the arm rotates about its own axis, then
+pulls the apple off horizontally.
+- twist: same lip-friction torque as above, F >= S * T_stem / (mu * R) (the measured twist torque is used for
+  the rotation; rotating about the arm axis also bends the stem, which needs less force, so this is conservative).
+- pull: horizontal, so the weight does not help and must be held by friction: F >= S * (F_stem + m g / mu).
+  Horizontal pulls in the field: 33.2 +- 7.5 N (obtuse stem-branch angle) and 13.0 +- 7.0 N (acute)
+  (Li et al. 2020, Scientia Horticulturae, "Experimental and simulation analysis of optimum picking patterns
+  for robotic apple harvesting"); the 95 % value 28.3 N of Lu et al. (2022) is kept for consistency.
+- transfer: as above.
+
 Other sequences: "side_pull" (cup on the side of the apple, pulled straight off: F >= S (F_stem + m g / mu))
 and "none" (another tool separates the apple; transfer only).
 
@@ -40,7 +51,7 @@ from dataclasses import asdict, dataclass
 import math
 
 G = 9.80665
-SEQUENCES = ("support_twist_pull", "side_pull", "none")
+SEQUENCES = ("support_twist_pull", "side_twist_pull", "side_pull", "none")
 
 
 @dataclass(frozen=True)
@@ -90,6 +101,9 @@ def phases(weight_g, a=DEFAULT):
     if a.detach == "support_twist_pull":
         out["twist"] = a.safety * a.twist_nm / (a.friction * a.radius_m)
         out["pull"] = a.safety * max(0.0, a.detach_n - m * G)
+    elif a.detach == "side_twist_pull":
+        out["twist"] = a.safety * a.twist_nm / (a.friction * a.radius_m)
+        out["pull"] = (a.detach_n + m * G / a.friction) * a.safety
     elif a.detach == "side_pull":
         out["pull"] = (a.detach_n + m * G / a.friction) * a.safety
     return out
