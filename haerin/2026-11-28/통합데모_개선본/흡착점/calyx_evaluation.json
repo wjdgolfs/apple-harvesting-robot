@@ -1,0 +1,73 @@
+{
+ "weights": "D:\\Apple-harvest-data\\\ud1b5\ud569\ub370\ubaa8_\uac1c\uc120\ubcf8\\\ud761\ucc29\uc810\\calyx_contact.pt",
+ "epoch": 21,
+ "threshold": 0.10784328728914261,
+ "note": "threshold chosen on fresh_validation (best balanced accuracy); distances in crop units",
+ "fresh_validation": {
+  "n": 72,
+  "visible": 42,
+  "auc": 0.9658730158730159,
+  "said_visible": 39,
+  "correct_visible": 37,
+  "precision": 0.9487179487179487,
+  "recall": 0.8809523809523809,
+  "model": {
+   "median": 0.016,
+   "within_0_1": 1.0,
+   "n": 42
+  },
+  "box_centre": {
+   "median": 0.21,
+   "within_0_1": 0.095,
+   "n": 42
+  }
+ },
+ "orchard": {
+  "n": 144,
+  "visible": 28,
+  "auc": 0.8611453201970444,
+  "said_visible": 24,
+  "correct_visible": 16,
+  "precision": 0.6666666666666666,
+  "recall": 0.5714285714285714,
+  "model": {
+   "median": 0.035,
+   "within_0_1": 0.893,
+   "n": 28
+  },
+  "box_bottom": {
+   "median": 0.242,
+   "within_0_1": 0.0,
+   "n": 28
+  },
+  "box_centre": {
+   "median": 0.176,
+   "within_0_1": 0.071,
+   "n": 28
+  }
+ },
+ "video": {
+  "n": 39,
+  "visible": 7,
+  "auc": 0.9732142857142857,
+  "said_visible": 7,
+  "correct_visible": 6,
+  "precision": 0.8571428571428571,
+  "recall": 0.8571428571428571,
+  "model": {
+   "median": 0.029,
+   "within_0_1": 1.0,
+   "n": 7
+  },
+  "box_bottom": {
+   "median": 0.356,
+   "within_0_1": 0.0,
+   "n": 7
+  },
+  "box_centre": {
+   "median": 0.134,
+   "within_0_1": 0.143,
+   "n": 7
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "epoch": 4,
+  "tolerance_crop": 0.1,
+  "calibration": "localized F1 on FRESH validation",
+  "threshold": 0.18244309723377228,
+  "validation": {
+    "observations": 72,
+    "visible": 42,
+    "hidden": 24,
+    "ambiguous": 6,
+    "located": 41,
+    "misplaced": 0,
+    "missed": 1,
+    "false_points": 0,
+    "ambiguous_issued": 5
+  },
+  "fresh_test": {
+    "observations": 72,
+    "visible": 44,
+    "hidden": 21,
+    "ambiguous": 7,
+    "located": 40,
+    "misplaced": 0,
+    "missed": 4,
+    "false_points": 0,
+    "ambiguous_issued": 0
+  },
+  "orchard_photos": {
+    "observations": 144,
+    "visible": 28,
+    "hidden": 88,
+    "ambiguous": 28,
+    "located": 22,
+    "misplaced": 0,
+    "missed": 6,
+    "false_points": 5,
+    "ambiguous_issued": 11
+  },
+  "video_crops": {
+    "observations": 39,
+    "visible": 7,
+    "hidden": 23,
+    "ambiguous": 9,
+    "located": 7,
+    "misplaced": 0,
+    "missed": 0,
+    "false_points": 0,
+    "ambiguous_issued": 3
+  }
+}

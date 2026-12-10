@@ -1,0 +1,505 @@
+{
+  "training_labels": {
+    "blocked": 28,
+    "propose": 35,
+    "reobserve": 49
+  },
+  "train_sources": [
+    "128720",
+    "176489",
+    "28122",
+    "292292",
+    "364776",
+    "pexels_14071435",
+    "pexels_26935715",
+    "pexels_31182856",
+    "pexels_35029165",
+    "pexels_35123994",
+    "pexels_35355604",
+    "pexels_39536036",
+    "pexels_40760572",
+    "pexels_40773896",
+    "pexels_4481634",
+    "pexels_5243443",
+    "pexels_5479436",
+    "pexels_5485677",
+    "pexels_5527139"
+  ],
+  "validation": "leave one training source out",
+  "propose_threshold": 0.525,
+  "validation_blocked_proposed": 4,
+  "validation_clear_proposed": 24,
+  "test_sources": [
+    "126036",
+    "47166",
+    "90990",
+    "91515",
+    "friend"
+  ],
+  "test": {
+    "order": [
+      "propose",
+      "blocked",
+      "reobserve"
+    ],
+    "rows_actual_cols_predicted": [
+      [
+        10,
+        0,
+        5
+      ],
+      [
+        4,
+        3,
+        7
+      ],
+      [
+        1,
+        1,
+        24
+      ]
+    ]
+  },
+  "test_predictions": [
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 1,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 2,
+      "label": "foliage_crossing",
+      "predicted": "blocked"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 3,
+      "label": "insufficient_view",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 4,
+      "label": "foreground_fruit",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 5,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 6,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 7,
+      "label": "clear_face",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 8,
+      "label": "foreground_fruit",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 9,
+      "label": "clear_face",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 10,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 12,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 17,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 18,
+      "label": "clear_face",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 19,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 21,
+      "label": "clear_face",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 34,
+      "label": "foliage_crossing",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 36,
+      "label": "foreground_fruit",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 50,
+      "label": "foreground_fruit",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 55,
+      "label": "clear_face",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 56,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "47166_t1",
+      "frame": 19,
+      "track": 1,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "47166_t1",
+      "frame": 19,
+      "track": 2,
+      "label": "insufficient_view",
+      "predicted": "blocked"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 1,
+      "label": "foreground_fruit",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 2,
+      "label": "foreground_fruit",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 3,
+      "label": "foreground_fruit",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 4,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 5,
+      "label": "unidentifiable_target",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 51,
+      "track": 8,
+      "label": "unidentifiable_target",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 51,
+      "track": 11,
+      "label": "unidentifiable_target",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "91515_t1",
+      "frame": 15,
+      "track": 1,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "91515_t1",
+      "frame": 15,
+      "track": 2,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "91515_t1",
+      "frame": 15,
+      "track": 3,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "91515_t1",
+      "frame": 15,
+      "track": 4,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "91515_t1",
+      "frame": 51,
+      "track": 6,
+      "label": "unidentifiable_target",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 1,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 2,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 3,
+      "label": "foreground_fruit",
+      "predicted": "blocked"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 4,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 5,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 6,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 7,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 9,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 10,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 11,
+      "label": "foliage_crossing",
+      "predicted": "blocked"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 19,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 20,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 26,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 33,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 34,
+      "label": "foliage_crossing",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 41,
+      "label": "clear_face",
+      "predicted": "propose"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 57,
+      "label": "wood_crossing",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 62,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 69,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 70,
+      "label": "insufficient_view",
+      "predicted": "reobserve"
+    },
+    {
+      "split": "test",
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 77,
+      "label": "foliage_crossing",
+      "predicted": "reobserve"
+    }
+  ]
+}
