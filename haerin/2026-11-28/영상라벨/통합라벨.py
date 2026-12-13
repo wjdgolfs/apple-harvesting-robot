@@ -34,6 +34,11 @@ their own suction state.
 The default support/twist/pull mode matches automatic v4x landmarks to the measured apple masks, checks local
 appearance for shadows, and withholds the point when evidence is missing. Only ripe apples with a stable
 landmark and clear projected support corridor receive an order number. --bottom-only selects the geometric mode.
+--approach both (12/13, output names get _악와옆면): one cup position per apple, no corridor check. When the automatic
+landmark confirms a visible calyx basin (악와부), the cup circle is centred on it (support from below -> twist about
+the stem axis -> pull, as Tevel EP 3 881 669 Figs. 7A-7B); otherwise the side rule of --approach side picks the
+camera-facing point (Figs. 5A-6, side twist and pull). Space below or in front of the apple is not judged. Ripe
+apples with either cup position are numbered nearest first.
 --style clear (12/5, output names get _새표시): the bottom point is a large ringed dot with an arrow from below
 (cyan = candidate, amber = blocked by an apple below), drawn on top of the labels and kept free by the label
 placement; corridor boxes are not drawn; the label's suction line is short and the detaching force, which is the
@@ -90,7 +95,11 @@ SIDE_SMALL = "보류(마스크 작음)"
 SIDE_STATES = (SIDE_OK, "보류(가림)", SIDE_TILT, SIDE_CALYX, SIDE_SMALL)
 FRONTAL_SIN = math.sin(math.radians(35))  # same frontal rule as the photo suction model (normalised radius <= sin 35 deg)
 CALYX_MARGIN_MM = 5.0
-CANDIDATE = {"후보", "아래 후보", CALYX, SIDE_OK}
+# Combined approach (--approach both): cup on the confirmed calyx basin if one is visible, else on the side.
+CALYX_CUP = "악와부 후보"
+BOTH_STATES = (CALYX_CUP, SIDE_OK, "보류(가림)", SIDE_TILT, SIDE_SMALL)
+PINK = (236, 72, 153)
+CANDIDATE = {"후보", "아래 후보", CALYX, SIDE_OK, CALYX_CUP}
 BLOCKED = {"보류(가림)", "아래 막힘(사과)", "아래 막힘(영상 장애물)"}
 PHASE = {"twist": "회전", "pull": "당김", "transfer": "이송"}
 
@@ -135,6 +144,16 @@ def side_point(region, res, scale, cup_mm, landmark):
         return SIDE_TILT, None, r_cup
     y, x = np.unravel_index(np.argmin(np.where(front, d, np.inf)), d.shape)
     return SIDE_OK, (float(xx[y, x]), float(yy[y, x])), r_cup
+
+
+def both_point(region, res, scale, cup_mm, landmark):
+    """--approach both: the cup circle centred on a confirmed calyx basin when there is one (the cup lip is meant to
+    rest on the skin around the basin, so the basin sits inside the cup), otherwise side_point without a basin.
+    Returns (state, xy, cup radius in px, mode)."""
+    if landmark is not None and scale:
+        return CALYX_CUP, (float(landmark[0]), float(landmark[1])), cup_mm / 2 * scale, "악와"
+    state, xy, r_cup = side_point(region, res, scale, cup_mm, None)
+    return state, xy, r_cup, "옆면"
 
 
 def state_of(s):
@@ -331,6 +350,21 @@ def footer_lines(layers, a, approach="bottom", screen_bottom=False):
     return lines
 
 
+def footer_lines_both(layers, a):
+    """--approach both footer: which cup position, the two detaching rules, and that no corridor is judged."""
+    lines = footer_lines(tuple(l for l in layers if l != "흡착"), a)
+    if "흡착" in layers:
+        lines.append(f"분홍 원 = 악와부가 보이면 그 중심에 {a.cup_mm:g} mm 컵: 아래에서 받치고 → 꼭지 축으로 회전 → 당기기 "
+                     f"(Tevel 특허 도 7)")
+        lines.append(f"하늘색 원 = 악와부가 안 보이면 옆면 중심 쪽(곡면 기울기 35° 이내, 마스크 안): 옆면 흡착 → 회전 → 당기기 "
+                     f"(도 5–6)   |   통로는 판정하지 않음")
+        lines.append(f"뜯기 = 회전·당김 중 큰 값: 회전 = 꼭지 {a.twist_nm:g} N·m ÷ (마찰 {a.friction:g} × 컵 반지름), "
+                     f"당김 = 악와부 {a.detach_n:g} N - 무게 · 옆면 {a.detach_n:g} N + 무게 ÷ 마찰")
+        lines.append(f"유지 = 무게 × (g + {a.accel_ms2:g} m/s²) ÷ 마찰 {a.friction:g}   |   모두 × 안전계수 {a.safety:g}   |   "
+                     f"! = {a.cup_mm:g} mm 컵, -{a.supply_kpa:g} kPa 이론 한계 {a.capacity_n:.0f} N 초과   |   컵·진공도는 가정")
+    return lines
+
+
 def draw_marker(d, xy, state, arrow=True):
     """--style clear/dot: ringed dot at the bottom point; with arrow, candidates also get an arrow from below."""
     x, y = (int(round(v)) for v in xy)
@@ -360,7 +394,7 @@ def draw(rgb, items, previous, layers, footer, credit, style="box"):
         for row, _, state, xy, _, _ in items:
             if xy is not None and row.get("cup_r_px"):
                 x, y, r = int(round(xy[0])), int(round(xy[1])), float(row["cup_r_px"])
-                side_marks.append((x, y, r))
+                side_marks.append((x, y, r, PINK if row.get("cup_mode") == "악와" else CYAN))
                 cv2.circle(mask, (x, y), int(r) + 4, 1, -1)  # keep labels off the cup circle
     elif "흡착" in layers and style == "clear":
         for _, _, state, xy, _, _ in items:
@@ -427,10 +461,10 @@ def draw(rgb, items, previous, layers, footer, credit, style="box"):
                 d.ellipse((x-radius,y-radius,x+radius,y+radius),outline=color,width=width)
         else:
             draw_marker(d, xy, state, arrow=style == "clear")
-    for x, y, r in side_marks:
+    for x, y, r, tone in side_marks:
         d.ellipse((x - r, y - r, x + r, y + r), outline=INK, width=5)
-        d.ellipse((x - r, y - r, x + r, y + r), outline=CYAN, width=2)
-        d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=CYAN, outline=INK, width=1)
+        d.ellipse((x - r, y - r, x + r, y + r), outline=tone, width=2)
+        d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=tone, outline=INK, width=1)
     for j, text in enumerate(footer):
         d.text((15, HEIGHT + 6 + 22 * j + 11), text, font=NOTE, fill=WHITE, anchor="lm")
     d.text((WIDTH - 15, HEIGHT + 6 + 11), credit, font=NOTE, fill=(197, 212, 204), anchor="rm")
@@ -474,8 +508,9 @@ def main():
     parser.add_argument("--supply-kpa", type=float, default=65.0)
     parser.add_argument("--friction", type=float, default=0.5)
     parser.add_argument("--tag", default="", help="suffix for output file names, e.g. _33mm")
-    parser.add_argument("--approach", choices=("bottom", "front", "side"), default="bottom",
-                        help="bottom: cup from below on the calyx side (team method); front: camera-facing point (_정면)")
+    parser.add_argument("--approach", choices=("bottom", "front", "side", "both"), default="bottom",
+                        help="bottom: cup from below on the calyx side (team method); front: camera-facing point (_정면); "
+                             "both: cup on a confirmed calyx basin, else on the side, no corridor check (_악와옆면)")
     parser.add_argument("--screen-bottom",action="store_true",help="Experimental RGB corridor model; adds _RGB실험 to output names")
     parser.add_argument("--bottom-only", action="store_true",
                         help="always use the bottom point, ignoring a visible calyx hollow (the default uses "
@@ -496,11 +531,14 @@ def main():
     args = parser.parse_args()
     args.calyx = args.approach == "bottom" and not args.bottom_only and not args.screen_bottom
     args.side = args.approach == "side"
+    args.both = args.approach == "both"
     if args.side and args.detach == "support_twist_pull":
         args.detach = "side_twist_pull"
+    if args.both:
+        args.detach = "support_twist_pull"  # calyx cup; the side cup uses side_twist_pull (a_side below)
     if args.order is None:
-        args.order = "ripe" if (args.calyx and args.style=="dot") or args.side else "none"
-    if args.side:
+        args.order = "ripe" if (args.calyx and args.style=="dot") or args.side or args.both else "none"
+    if args.side or args.both:
         args.style = "side"
     elif args.approach != "bottom" or args.screen_bottom:
         args.style = "box"  # front approach and the RGB experiment keep their own drawing and names
@@ -509,13 +547,15 @@ def main():
     elif args.style == "clear":
         args.tag += "_새표시"
     if args.order != "none":
-        if not args.side and (args.approach != "bottom" or args.style != "dot"):
-            parser.error("--order needs the side approach, or the bottom approach with --style dot")
+        if not (args.side or args.both) and (args.approach != "bottom" or args.style != "dot"):
+            parser.error("--order needs the side or both approach, or the bottom approach with --style dot")
         args.tag += "_순서"
     calyx_threshold = None
     if args.side:
         args.tag += "_옆면"
-    if args.calyx or args.side:
+    if args.both:
+        args.tag += "_악와옆면"
+    if args.calyx or args.side or args.both:
         args.tag += "_그림자판정" if args.calyx else ""
         missing = [n for n in args.scenes if not (args.calyx_results / f"{n}.jsonl").is_file()]
         if missing:
@@ -532,12 +572,15 @@ def main():
         args.tag += "_RGB실험"
     if args.approach == "front":
         args.tag += "_정면"
-    states = BOTTOM_STATES if args.approach == "bottom" else (SIDE_STATES if args.side else STATES)
+    states = (BOTTOM_STATES if args.approach == "bottom" else BOTH_STATES if args.both
+              else SIDE_STATES if args.side else STATES)
     if args.calyx:
         states += (CALYX,HOLD)
     if args.screen_bottom:
         states += ("아래 막힘(영상 장애물)", "아래 보류(통로 재확인)")
     a = Assumptions(cup_mm=args.cup_mm, supply_kpa=args.supply_kpa, friction=args.friction, detach=args.detach)
+    a_side = Assumptions(cup_mm=args.cup_mm, supply_kpa=args.supply_kpa, friction=args.friction,
+                         detach="side_twist_pull") if args.both else None
     chosen = tuple(x for x in LAYERS if x in args.layers.split(","))
     if not chosen or set(args.layers.split(",")) - set(LAYERS):
         parser.error("--layers takes 익음도, 크기, 흡착")
@@ -556,12 +599,14 @@ def main():
     counts = defaultdict(Counter)
     numbered = {}
     with ExitStack() as stack:
-        decisions = stack.enter_context((OUT/f"흡착점_프레임판정{args.tag}.jsonl").open("w",encoding="utf8")) if args.calyx or args.side else None
+        decisions = (stack.enter_context((OUT/f"흡착점_프레임판정{args.tag}.jsonl").open("w",encoding="utf8"))
+                     if args.calyx or args.side or args.both else None)
         streams = {}
         detach = detach_text([required(float(r["weight_g"]), a) for (src, _), rs in values.items()
                               if src in args.scenes for r in rs])
         for lay in outputs:
             footer = (footer_lines_clear(lay, a, detach) if args.style == "clear"
+                      else footer_lines_both(lay, a) if args.both
                       else footer_lines(lay, a, args.approach, args.screen_bottom))
             if args.calyx:
                 footer=footer_lines(lay,a,args.approach,args.screen_bottom)
@@ -569,7 +614,10 @@ def main():
             elif args.style == "dot":
                 footer = [(CALYX_LEGEND if args.calyx else DOT_LEGEND) if line.startswith("▲ = ") else line
                           for line in footer]
-            if args.side and args.order != "none":
+            if args.both and args.order != "none":
+                footer=["번호 = 익음 · 컵 자리(악와부 또는 옆면)가 있는 사과의 추정 접근 순서 (화면 크기 / 추정 지름 기준)"
+                        + ("   |   미숙은 따지 않음" if args.skip_unripe else "")] + footer
+            elif args.side and args.order != "none":
                 footer=["번호 = 익음 · 옆면 후보인 사과의 추정 접근 순서 (화면 크기 / 추정 지름 기준)"
                         + ("   |   미숙은 따지 않음" if args.skip_unripe else "")] + footer
             elif args.calyx and args.order != "none":
@@ -597,7 +645,7 @@ def main():
             previous = {lay: {} for lay in outputs}
             scale_hist = defaultdict(list)
             fusion = ScenePoints(args.calyx_results/f"{name}.jsonl",args.point_tracks/f"{name}.jsonl",n,
-                                SUCTION/"shadow_gate.json",(WIDTH,HEIGHT),fps) if args.calyx or args.side else None
+                                SUCTION/"shadow_gate.json",(WIDTH,HEIGHT),fps) if args.calyx or args.side or args.both else None
             side_scale = defaultdict(list)
             side_xy = defaultdict(lambda: deque(maxlen=5))
             if fusion:
@@ -639,6 +687,20 @@ def main():
                             side_xy[row["id"]].append(xy)
                             xy = tuple(float(v) for v in np.median(np.array(side_xy[row["id"]]), axis=0))
                         row = dict(row, cup_r_px=r_cup)
+                    elif args.both:
+                        res = planned[i]
+                        if res is not None and res.get("px_per_mm"):
+                            side_scale[row["id"]].append(float(res["px_per_mm"]))
+                        scale = float(np.median(side_scale[row["id"]])) if side_scale[row["id"]] else None
+                        landmark = points[i]["xy"] if points is not None else None
+                        state, xy, r_cup, mode = both_point(regions[i], res, scale, args.cup_mm, landmark)
+                        if mode == "옆면" and xy is not None:  # the side point is smoothed like --approach side
+                            side_xy[row["id"]].append(xy)
+                            xy = tuple(float(v) for v in np.median(np.array(side_xy[row["id"]]), axis=0))
+                        elif mode == "악와":  # the landmark is already checked for consistency frame to frame
+                            side_xy[row["id"]].clear()
+                        force = required(float(row["weight_g"]), a if mode == "악와" else a_side)
+                        row = dict(row, cup_r_px=r_cup, cup_mode=mode)
                     elif args.approach == "front":
                         s = suction[k].get(link[i]) if i in link else None
                         state = state_of(s)
@@ -669,13 +731,16 @@ def main():
                     apple[f"frames_{state}"] += 1
                 rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
                 badges = []
-                if args.calyx or args.side:
+                if args.calyx or args.side or args.both:
+                    pickable = (CALYX_CUP, SIDE_OK) if args.both else (SIDE_OK,) if args.side else (CALYX,)
                     ready=[]
                     for i,(row,cs,state,xy,force,lane) in enumerate(items):
-                        if row["ripeness"]=="익음" and state==(SIDE_OK if args.side else CALYX):
+                        if row["ripeness"]=="익음" and state in pickable:
                             history=scale_hist[row["id"]]
-                            history.append(planned[i]["px_per_mm"])
-                            ready.append((i,float(np.median(history)),int(row["id"])))
+                            if (planned[i] or {}).get("px_per_mm"):  # a calyx cup can outlive this frame's fit
+                                history.append(planned[i]["px_per_mm"])
+                            if history:
+                                ready.append((i,float(np.median(history)),int(row["id"])))
                     order={i:j for j,(i,_,_) in enumerate(sorted(ready,key=lambda r:(-r[1],r[2])),1)} if args.order=="ripe" else {}
                     for i,(row,cs,state,xy,force,lane) in enumerate(items):
                         if i in order:
@@ -685,7 +750,8 @@ def main():
                         decision=dict(scene=name,frame=k,id=int(row["id"]),ripeness=row["ripeness"],
                                       diameter_mm=float(row["diameter_mm"]),weight_g=float(row["weight_g"]),
                                       holding_n=force["transfer_phase_n"] if force else None,state=state,
-                                      corridor_status=(planned[i] or {}).get("status"),order=order.get(i),**points[i])
+                                      corridor_status=None if args.both else (planned[i] or {}).get("status"),
+                                      cup_mode=row.get("cup_mode"),order=order.get(i),**points[i])
                         decisions.write(json.dumps(decision,ensure_ascii=False)+"\n")
                     if args.skip_unripe:  # labelled but never picked: no point, no corridor (same as the dot mode)
                       items=[(dict(row,skip=f"따지 않음 ({row['ripeness']})"),cs,"판정 없음",None,force,None)
@@ -749,11 +815,17 @@ def main():
         numbered_apples={name: len(v) for name, v in numbered.items()},
         bottom_settings=None if args.approach == "front" else {k: v for k, v in vars(BOTTOM).items()},
         assumptions=describe(a),
+        assumptions_side_cup=describe(a_side) if args.both else None,
+        corridor_checked=not args.both,
         videos=[names[lay] for lay in outputs],
         observations={name: dict(total=sum(c.values()), **c) for name, c in counts.items()},
         apples={name: dict(count=sum(r["source"] == name for r in rows),
                            within_supply=sum(r["source"] == name and r["within_supply"] for r in rows),
-                           ever_candidate=sum(r["source"] == name and r[f"frames_{CALYX if args.calyx else states[0]}"] > 0 for r in rows),
+                           ever_candidate=sum(r["source"] == name and (
+                               r[f"frames_{CALYX_CUP}"] + r[f"frames_{SIDE_OK}"] if args.both
+                               else r[f"frames_{CALYX if args.calyx else states[0]}"]) > 0 for r in rows),
+                           ever_calyx_cup=sum(r["source"] == name and r[f"frames_{CALYX_CUP}"] > 0
+                                              for r in rows) if args.both else None,
                            required_force_n=[round(min(r["required_force_n"] for r in rows if r["source"] == name), 1),
                                              round(max(r["required_force_n"] for r in rows if r["source"] == name), 1)],
                            hold_force_n=[round(min(r["transfer_phase_n"] for r in rows if r["source"] == name), 1),
