@@ -1,0 +1,149 @@
+{
+  "approach": "bottom",
+  "experimental_bottom_screen": false,
+  "bottom_settings": {
+    "corridor_mm": 60.0,
+    "corridor_length_mm": 100.0,
+    "edge_px": 6,
+    "occluder_mm": 10.0,
+    "depth_tol_mm": 10.0,
+    "trim": 0.08,
+    "trim_rgb": 0.04,
+    "rounds": 4,
+    "min_points": 12,
+    "min_arc_deg": 90.0,
+    "use_diameter": false,
+    "blocked_fraction": 0.02,
+    "wood_fraction": 0.04,
+    "leaf_exg": 0.03,
+    "bright": 0.85,
+    "red": 0.06,
+    "sky_light": 0.75,
+    "sky_saturation": 0.25,
+    "min_blob_mm2": 30.0,
+    "hidden_fraction": 0.5,
+    "outside_fraction": 0.5,
+    "fruit_size_ratio": [
+      0.67,
+      1.5
+    ],
+    "default_diameter_mm": 75.0
+  },
+  "assumptions": {
+    "cup_mm": 30.0,
+    "supply_kpa": 65.0,
+    "friction": 0.5,
+    "safety": 1.5,
+    "accel_ms2": 5.0,
+    "detach_n": 28.3,
+    "twist_nm": 0.257,
+    "detach": "support_twist_pull",
+    "area_mm2": 706.8583470577034,
+    "capacity_n": 45.945792558750725,
+    "torque_capacity_nm": 0.3445934441906304,
+    "weight_range_within_supply_g": null,
+    "smallest_cup_mm_for_200g": 31.5
+  },
+  "videos": [
+    "사과옆_익음도_지름_무게_흡착_영상.mp4",
+    "사과옆_익음도_영상.mp4",
+    "사과옆_지름_무게_영상.mp4",
+    "사과옆_흡착_흡입력_영상.mp4"
+  ],
+  "observations": {
+    "91515_t1": {
+      "total": 72,
+      "아래 후보": 72
+    },
+    "126036_t1": {
+      "total": 1892,
+      "아래 후보": 1109,
+      "아래 막힘(사과)": 706,
+      "아래 보류(화면 밖)": 73,
+      "아래 보류(윤곽 부족)": 4
+    },
+    "47166_t1": {
+      "total": 90,
+      "아래 보류(화면 밖)": 90
+    },
+    "90990_t1": {
+      "total": 288,
+      "아래 후보": 144,
+      "아래 막힘(사과)": 144
+    },
+    "friend_t1": {
+      "total": 5402,
+      "아래 후보": 3883,
+      "아래 막힘(사과)": 1017,
+      "아래 보류(윤곽 부족)": 38,
+      "아래 보류(화면 밖)": 464
+    }
+  },
+  "apples": {
+    "91515_t1": {
+      "count": 1,
+      "within_supply": 0,
+      "ever_candidate": 1,
+      "required_force_n": [
+        51.4,
+        51.4
+      ],
+      "hold_force_n": [
+        10.8,
+        10.8
+      ]
+    },
+    "126036_t1": {
+      "count": 32,
+      "within_supply": 0,
+      "ever_candidate": 30,
+      "required_force_n": [
+        51.4,
+        51.4
+      ],
+      "hold_force_n": [
+        3.5,
+        4.7
+      ]
+    },
+    "47166_t1": {
+      "count": 1,
+      "within_supply": 0,
+      "ever_candidate": 0,
+      "required_force_n": [
+        51.4,
+        51.4
+      ],
+      "hold_force_n": [
+        10.0,
+        10.0
+      ]
+    },
+    "90990_t1": {
+      "count": 4,
+      "within_supply": 0,
+      "ever_candidate": 2,
+      "required_force_n": [
+        51.4,
+        51.4
+      ],
+      "hold_force_n": [
+        4.5,
+        5.4
+      ]
+    },
+    "friend_t1": {
+      "count": 38,
+      "within_supply": 0,
+      "ever_candidate": 35,
+      "required_force_n": [
+        51.4,
+        51.4
+      ],
+      "hold_force_n": [
+        3.8,
+        10.5
+      ]
+    }
+  }
+}

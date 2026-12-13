@@ -1,0 +1,256 @@
+{
+  "main_detector": "v4x",
+  "note": "keys named v4s are the main detector of this folder",
+  "v4s": {
+    "per_scene": {
+      "28122_c": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "frames": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "128720_b": {
+        "tp": 246,
+        "fp": 0,
+        "fn": 4,
+        "frames": 50,
+        "precision": 1.0,
+        "recall": 0.984,
+        "f1": 0.9919354838709677,
+        "fp_per_frame": 0.0
+      },
+      "91515_t1": {
+        "tp": 72,
+        "fp": 0,
+        "fn": 0,
+        "frames": 72,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "126036_t1": {
+        "tp": 631,
+        "fp": 27,
+        "fn": 484,
+        "frames": 30,
+        "precision": 0.958966565349544,
+        "recall": 0.5659192825112107,
+        "f1": 0.7117879300620418,
+        "fp_per_frame": 0.9
+      },
+      "47166_t1": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "frames": 90,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "90990_t1": {
+        "tp": 288,
+        "fp": 4,
+        "fn": 0,
+        "frames": 72,
+        "precision": 0.9863013698630136,
+        "recall": 1.0,
+        "f1": 0.993103448275862,
+        "fp_per_frame": 0.05555555555555555
+      }
+    },
+    "validation": {
+      "tp": 306,
+      "fp": 0,
+      "fn": 4,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9870967741935484,
+      "f1": 0.9935064935064936,
+      "fp_per_frame": 0.0
+    },
+    "test": {
+      "tp": 1081,
+      "fp": 31,
+      "fn": 484,
+      "frames": 264,
+      "precision": 0.9721223021582733,
+      "recall": 0.6907348242811502,
+      "f1": 0.80762047067613,
+      "fp_per_frame": 0.11742424242424243
+    }
+  },
+  "merged": {
+    "per_scene": {
+      "28122_c": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "frames": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "128720_b": {
+        "tp": 246,
+        "fp": 0,
+        "fn": 4,
+        "frames": 50,
+        "precision": 1.0,
+        "recall": 0.984,
+        "f1": 0.9919354838709677,
+        "fp_per_frame": 0.0
+      },
+      "91515_t1": {
+        "tp": 72,
+        "fp": 0,
+        "fn": 0,
+        "frames": 72,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "126036_t1": {
+        "tp": 691,
+        "fp": 38,
+        "fn": 424,
+        "frames": 30,
+        "precision": 0.9478737997256516,
+        "recall": 0.6197309417040359,
+        "f1": 0.7494577006507592,
+        "fp_per_frame": 1.2666666666666666
+      },
+      "47166_t1": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "frames": 90,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "90990_t1": {
+        "tp": 288,
+        "fp": 19,
+        "fn": 0,
+        "frames": 72,
+        "precision": 0.9381107491856677,
+        "recall": 1.0,
+        "f1": 0.9680672268907563,
+        "fp_per_frame": 0.2638888888888889
+      }
+    },
+    "validation": {
+      "tp": 306,
+      "fp": 0,
+      "fn": 4,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9870967741935484,
+      "f1": 0.9935064935064936,
+      "fp_per_frame": 0.0
+    },
+    "test": {
+      "tp": 1141,
+      "fp": 57,
+      "fn": 424,
+      "frames": 264,
+      "precision": 0.9524207011686143,
+      "recall": 0.729073482428115,
+      "f1": 0.8259138617444807,
+      "fp_per_frame": 0.2159090909090909
+    }
+  },
+  "merged_strict": {
+    "per_scene": {
+      "28122_c": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "frames": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "128720_b": {
+        "tp": 246,
+        "fp": 0,
+        "fn": 4,
+        "frames": 50,
+        "precision": 1.0,
+        "recall": 0.984,
+        "f1": 0.9919354838709677,
+        "fp_per_frame": 0.0
+      },
+      "91515_t1": {
+        "tp": 72,
+        "fp": 0,
+        "fn": 0,
+        "frames": 72,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "126036_t1": {
+        "tp": 678,
+        "fp": 30,
+        "fn": 437,
+        "frames": 30,
+        "precision": 0.9576271186440678,
+        "recall": 0.6080717488789238,
+        "f1": 0.743828853538124,
+        "fp_per_frame": 1.0
+      },
+      "47166_t1": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "frames": 90,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fp_per_frame": 0.0
+      },
+      "90990_t1": {
+        "tp": 288,
+        "fp": 13,
+        "fn": 0,
+        "frames": 72,
+        "precision": 0.9568106312292359,
+        "recall": 1.0,
+        "f1": 0.9779286926994907,
+        "fp_per_frame": 0.18055555555555555
+      }
+    },
+    "validation": {
+      "tp": 306,
+      "fp": 0,
+      "fn": 4,
+      "frames": 110,
+      "precision": 1.0,
+      "recall": 0.9870967741935484,
+      "f1": 0.9935064935064936,
+      "fp_per_frame": 0.0
+    },
+    "test": {
+      "tp": 1128,
+      "fp": 43,
+      "fn": 437,
+      "frames": 264,
+      "precision": 0.9632792485055508,
+      "recall": 0.7207667731629392,
+      "f1": 0.8245614035087719,
+      "fp_per_frame": 0.16287878787878787
+    }
+  }
+}

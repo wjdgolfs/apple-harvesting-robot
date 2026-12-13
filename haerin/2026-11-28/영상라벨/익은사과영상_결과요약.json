@@ -1,0 +1,410 @@
+{
+  "292292_d1": {
+    "scene": "292292_d1",
+    "source": {
+      "name": "292292_d1",
+      "clip": "pixabay_292292",
+      "role": "demo",
+      "start_s": 3.0,
+      "first_frame": 90,
+      "frames": 90,
+      "fps": 30.0,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        3840,
+        2160
+      ],
+      "note": "ripe-apple demo; frames not used in training (292292_a/b are 1-3 s and 6-8 s); no ground truth"
+    },
+    "frames": 90,
+    "apples_tracked": 8,
+    "apples_per_frame_median": 7.0,
+    "ripeness": {
+      "익음": 8
+    },
+    "diameter_mm_median": 80.3,
+    "sam_outlines_used": "663/663"
+  },
+  "14071435_d1": {
+    "scene": "14071435_d1",
+    "source": {
+      "name": "14071435_d1",
+      "clip": "pexels_14071435",
+      "role": "demo",
+      "start_s": 10.0,
+      "first_frame": 300,
+      "frames": 90,
+      "fps": 29.97002997002997,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1920,
+        1080
+      ],
+      "step": 1,
+      "crop": null,
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 90,
+    "apples_tracked": 10,
+    "apples_per_frame_median": 10.0,
+    "ripeness": {
+      "익음": 6,
+      "보류": 1,
+      "미숙": 3
+    },
+    "diameter_mm_median": 81.1,
+    "sam_outlines_used": "893/893"
+  },
+  "40773896_d1": {
+    "scene": "40773896_d1",
+    "source": {
+      "name": "40773896_d1",
+      "clip": "pexels_40773896",
+      "role": "demo",
+      "start_s": 2.0,
+      "first_frame": 120,
+      "frames": 90,
+      "fps": 29.933774834437084,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1080,
+        1920
+      ],
+      "step": 2,
+      "crop": [
+        0,
+        1050,
+        1080,
+        608
+      ],
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 90,
+    "apples_tracked": 4,
+    "apples_per_frame_median": 4.0,
+    "ripeness": {
+      "익음": 3,
+      "미숙": 1
+    },
+    "diameter_mm_median": 80.8,
+    "sam_outlines_used": "357/357"
+  },
+  "31182856_d1": {
+    "scene": "31182856_d1",
+    "source": {
+      "name": "31182856_d1",
+      "clip": "pexels_31182856",
+      "role": "demo",
+      "start_s": 13.0,
+      "first_frame": 312,
+      "frames": 72,
+      "fps": 23.976023976023978,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1080,
+        1920
+      ],
+      "step": 1,
+      "crop": [
+        0,
+        400,
+        1080,
+        608
+      ],
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 72,
+    "apples_tracked": 3,
+    "apples_per_frame_median": 2.0,
+    "ripeness": {
+      "보류": 1,
+      "익음": 2
+    },
+    "diameter_mm_median": 78.9,
+    "sam_outlines_used": "163/163"
+  },
+  "31182856_d2": {
+    "scene": "31182856_d2",
+    "source": {
+      "name": "31182856_d2",
+      "clip": "pexels_31182856",
+      "role": "demo",
+      "start_s": 13.0,
+      "first_frame": 312,
+      "frames": 72,
+      "fps": 23.976023976023978,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1080,
+        1920
+      ],
+      "step": 1,
+      "crop": [
+        0,
+        640,
+        1080,
+        608
+      ],
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 72,
+    "apples_tracked": 4,
+    "apples_per_frame_median": 3.0,
+    "ripeness": {
+      "익음": 2,
+      "미숙": 1,
+      "보류": 1
+    },
+    "diameter_mm_median": 79.5,
+    "sam_outlines_used": "225/225"
+  },
+  "28122_d1": {
+    "scene": "28122_d1",
+    "source": {
+      "name": "28122_d1",
+      "clip": "pixabay_28122",
+      "role": "demo",
+      "start_s": 10.0,
+      "first_frame": 300,
+      "frames": 90,
+      "fps": 29.97002997002997,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1920,
+        1080
+      ],
+      "step": 1,
+      "crop": null,
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 90,
+    "apples_tracked": 1,
+    "apples_per_frame_median": 1.0,
+    "ripeness": {
+      "익음": 1
+    },
+    "diameter_mm_median": 80.6,
+    "sam_outlines_used": "90/90"
+  },
+  "47166_d1": {
+    "scene": "47166_d1",
+    "source": {
+      "name": "47166_d1",
+      "clip": "pixabay_47166",
+      "role": "demo",
+      "start_s": 17.0,
+      "first_frame": 510,
+      "frames": 90,
+      "fps": 30.0,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1920,
+        1080
+      ],
+      "step": 1,
+      "crop": null,
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 90,
+    "apples_tracked": 1,
+    "apples_per_frame_median": 1.0,
+    "ripeness": {
+      "익음": 1
+    },
+    "diameter_mm_median": 78.5,
+    "sam_outlines_used": "90/90"
+  },
+  "91515_d1": {
+    "scene": "91515_d1",
+    "source": {
+      "name": "91515_d1",
+      "clip": "pixabay_91515",
+      "role": "demo",
+      "start_s": 22.0,
+      "first_frame": 527,
+      "frames": 72,
+      "fps": 23.976023976023978,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1920,
+        1080
+      ],
+      "step": 1,
+      "crop": null,
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 72,
+    "apples_tracked": 1,
+    "apples_per_frame_median": 1.0,
+    "ripeness": {
+      "익음": 1
+    },
+    "diameter_mm_median": 80.9,
+    "sam_outlines_used": "72/72"
+  },
+  "5485677_d1": {
+    "scene": "5485677_d1",
+    "source": {
+      "name": "5485677_d1",
+      "clip": "pexels_5485677",
+      "role": "demo",
+      "start_s": 1.0,
+      "first_frame": 30,
+      "frames": 90,
+      "fps": 29.97002997002997,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1920,
+        1080
+      ],
+      "step": 1,
+      "crop": null,
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 90,
+    "apples_tracked": 1,
+    "apples_per_frame_median": 1.0,
+    "ripeness": {
+      "익음": 1
+    },
+    "diameter_mm_median": 79.2,
+    "sam_outlines_used": "90/90"
+  },
+  "26935715_d1": {
+    "scene": "26935715_d1",
+    "source": {
+      "name": "26935715_d1",
+      "clip": "pexels_26935715",
+      "role": "demo",
+      "start_s": 4.0,
+      "first_frame": 120,
+      "frames": 90,
+      "fps": 29.97002997002997,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1920,
+        1080
+      ],
+      "step": 1,
+      "crop": null,
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 90,
+    "apples_tracked": 1,
+    "apples_per_frame_median": 1.0,
+    "ripeness": {
+      "익음": 1
+    },
+    "diameter_mm_median": 79.9,
+    "sam_outlines_used": "90/90"
+  },
+  "35123994_d1": {
+    "scene": "35123994_d1",
+    "source": {
+      "name": "35123994_d1",
+      "clip": "pexels_35123994",
+      "role": "demo",
+      "start_s": 1.0,
+      "first_frame": 24,
+      "frames": 72,
+      "fps": 24.0,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1920,
+        1080
+      ],
+      "step": 1,
+      "crop": null,
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 72,
+    "apples_tracked": 4,
+    "apples_per_frame_median": 4.0,
+    "ripeness": {
+      "익음": 2,
+      "미숙": 2
+    },
+    "diameter_mm_median": 79.7,
+    "sam_outlines_used": "269/269"
+  },
+  "40773896_d2": {
+    "scene": "40773896_d2",
+    "source": {
+      "name": "40773896_d2",
+      "clip": "pexels_40773896",
+      "role": "demo",
+      "start_s": 2.0,
+      "first_frame": 120,
+      "frames": 90,
+      "fps": 29.933774834437084,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1080,
+        1920
+      ],
+      "step": 2,
+      "crop": [
+        0,
+        0,
+        1080,
+        608
+      ],
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 90,
+    "apples_tracked": 4,
+    "apples_per_frame_median": 3.0,
+    "ripeness": {
+      "미숙": 3,
+      "익음": 1
+    },
+    "diameter_mm_median": 80.3,
+    "sam_outlines_used": "287/287"
+  },
+  "31182856_d3": {
+    "scene": "31182856_d3",
+    "source": {
+      "name": "31182856_d3",
+      "clip": "pexels_31182856",
+      "role": "demo",
+      "start_s": 13.0,
+      "first_frame": 312,
+      "frames": 72,
+      "fps": 23.976023976023978,
+      "width": 1280,
+      "height": 720,
+      "source_size": [
+        1080,
+        1920
+      ],
+      "step": 1,
+      "crop": [
+        0,
+        1300,
+        1080,
+        608
+      ],
+      "note": "ripe-apple demo segment; not used in training; no ground truth"
+    },
+    "frames": 72,
+    "apples_tracked": 1,
+    "apples_per_frame_median": 1.0,
+    "ripeness": {
+      "익음": 1
+    },
+    "diameter_mm_median": 80.6,
+    "sam_outlines_used": "72/72"
+  }
+}

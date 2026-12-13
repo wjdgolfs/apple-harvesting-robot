@@ -1,0 +1,105 @@
+{
+  "assumptions": {
+    "cup_mm": 33.0,
+    "supply_kpa": 65.0,
+    "friction": 0.5,
+    "safety": 1.5,
+    "accel_ms2": 5.0,
+    "detach_n": 28.3,
+    "twist_nm": 0.257,
+    "detach": "support_twist_pull",
+    "area_mm2": 855.2985999398212,
+    "capacity_n": 55.59440899608838,
+    "torque_capacity_nm": 0.4586538742177292,
+    "weight_range_within_supply_g": [
+      1,
+      1251
+    ],
+    "smallest_cup_mm_for_200g": 31.5
+  },
+  "videos": [
+    "사과옆_익음도_지름_무게_흡착_영상_33mm.mp4"
+  ],
+  "observations": {
+    "91515_t1": {
+      "total": 72,
+      "확인 중": 1,
+      "후보": 71
+    },
+    "126036_t1": {
+      "total": 1792,
+      "확인 중": 67,
+      "재확인": 1082,
+      "판정 없음": 225,
+      "후보": 362,
+      "보류(가림)": 56
+    },
+    "47166_t1": {
+      "total": 90,
+      "확인 중": 1,
+      "후보": 89
+    },
+    "90990_t1": {
+      "total": 288,
+      "보류(가림)": 73,
+      "확인 중": 5,
+      "후보": 203,
+      "재확인": 7
+    },
+    "friend_t1": {
+      "total": 4506,
+      "재확인": 2097,
+      "확인 중": 27,
+      "보류(가림)": 198,
+      "후보": 1623,
+      "판정 없음": 561
+    }
+  },
+  "apples": {
+    "91515_t1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "required_force_n": [
+        46.7,
+        46.7
+      ]
+    },
+    "126036_t1": {
+      "count": 33,
+      "within_supply": 33,
+      "ever_candidate": 14,
+      "required_force_n": [
+        46.7,
+        46.7
+      ]
+    },
+    "47166_t1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "required_force_n": [
+        46.7,
+        46.7
+      ]
+    },
+    "90990_t1": {
+      "count": 4,
+      "within_supply": 4,
+      "ever_candidate": 3,
+      "required_force_n": [
+        46.7,
+        46.7
+      ]
+    },
+    "friend_t1": {
+      "count": 35,
+      "within_supply": 35,
+      "ever_candidate": 8,
+      "required_force_n": [
+        46.7,
+        46.7
+      ]
+    }
+  }
+}

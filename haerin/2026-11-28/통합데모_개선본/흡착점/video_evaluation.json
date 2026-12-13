@@ -1,0 +1,84 @@
+{
+  "test": {
+    "91515_t1": {
+      "decoded_frames": 72,
+      "scored_frames": 72,
+      "reference_views": 72,
+      "matched_views": 72,
+      "scored_issued": 296,
+      "all_issued": 296,
+      "issued_on_matched": 71,
+      "center_inside": 71,
+      "passes_relative_margin": 71,
+      "deepest_point_baseline_passes": 71,
+      "adjacent_same_id_views": 70,
+      "median_step_in_reference_box": 0.0,
+      "p90_step_in_reference_box": 0.004320378651392699
+    },
+    "47166_t1": {
+      "decoded_frames": 90,
+      "scored_frames": 90,
+      "reference_views": 90,
+      "matched_views": 90,
+      "scored_issued": 178,
+      "all_issued": 178,
+      "issued_on_matched": 89,
+      "center_inside": 89,
+      "passes_relative_margin": 89,
+      "deepest_point_baseline_passes": 89,
+      "adjacent_same_id_views": 88,
+      "median_step_in_reference_box": 0.0,
+      "p90_step_in_reference_box": 0.005736137667303964
+    },
+    "90990_t1": {
+      "decoded_frames": 72,
+      "scored_frames": 72,
+      "reference_views": 288,
+      "matched_views": 288,
+      "scored_issued": 408,
+      "all_issued": 408,
+      "issued_on_matched": 284,
+      "center_inside": 284,
+      "passes_relative_margin": 284,
+      "deepest_point_baseline_passes": 284,
+      "adjacent_same_id_views": 280,
+      "median_step_in_reference_box": 0.006134969325153339,
+      "p90_step_in_reference_box": 0.013096423794546466
+    },
+    "126036_t1": {
+      "decoded_frames": 90,
+      "scored_frames": 30,
+      "reference_views": 1115,
+      "matched_views": 513,
+      "scored_issued": 484,
+      "all_issued": 1659,
+      "issued_on_matched": 460,
+      "center_inside": 460,
+      "passes_relative_margin": 459,
+      "deepest_point_baseline_passes": 460,
+      "adjacent_issued_id_switches": 1,
+      "adjacent_same_id_views": 420,
+      "median_step_in_reference_box": 0.027268330598288704,
+      "p90_step_in_reference_box": 0.06572828157743803
+    }
+  },
+  "totals": {
+    "scored_frames": 264,
+    "reference_views": 1565,
+    "matched_views": 963,
+    "scored_issued": 1366,
+    "issued_on_matched": 904,
+    "center_inside": 904,
+    "passes_relative_margin": 903,
+    "deepest_point_baseline_passes": 904,
+    "adjacent_issued_id_switches": 1
+  },
+  "team_video": {
+    "decoded_frames": 327,
+    "all_issued": 4361,
+    "adjacent_same_id_views": 0,
+    "median_step_in_reference_box": null,
+    "p90_step_in_reference_box": null
+  },
+  "reference_margin_fraction": 0.12
+}

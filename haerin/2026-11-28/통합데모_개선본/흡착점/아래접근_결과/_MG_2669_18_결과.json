@@ -1,0 +1,695 @@
+{
+  "image": "_MG_2669_18.png",
+  "focal_px": 5805.34,
+  "settings": {
+    "fill_threshold": 0.75,
+    "min_depth_valid": 0.5,
+    "diameter_method": "shape",
+    "shape_range_mm": {
+      "높음": 7.103472896005794,
+      "중간": 12.764142411583578,
+      "낮음": 14.772773440273431
+    },
+    "supplement": true,
+    "supplement_range_mm": {
+      "경계": 15.853015917477165,
+      "깊이": 18.89545533265979
+    },
+    "shape_cv_mae_mm": 4.985480077903781,
+    "diameter_scale": 1.0418546803661064,
+    "weight_a": 0.0036986932463824425,
+    "weight_b": 2.5245038454742397,
+    "weight_lab_range_mm": [
+      59.18007874275852,
+      93.28264134617092
+    ],
+    "weight_cv_mae_g": 14.19873490449341,
+    "ripeness_model": "color",
+    "ripeness_label": "익음도: 색 특징 부스팅(검증으로 재선정), 익음 ≥ 0.77 · 미숙 < 0.54 · 사이는 보류",
+    "ripeness_ripe_threshold": 0.7735643401176059,
+    "ripeness_unripe_threshold": 0.54,
+    "mask_source": "검출 JSON",
+    "suction": {
+      "approach": "bottom",
+      "corridor_mm": 60.0,
+      "corridor_length_mm": 100.0,
+      "target": "calyx_side_geometry"
+    }
+  },
+  "timing": {
+    "per_image_s": 1.26947060006205,
+    "apples": 8,
+    "device": "cpu"
+  },
+  "apples": [
+    {
+      "id": "7",
+      "score": 0.803533673286438,
+      "ripeness": "unripe",
+      "ripeness_logit": 0.5277693039661168,
+      "longer_side_px": 119,
+      "fill_ratio": 0.6342371123904976,
+      "depth_valid_fraction": 0.9886589169265665,
+      "edge": false,
+      "depth_m": 3.5489611625671387,
+      "diameter_mm": 79.3775953181344,
+      "diameter_range_mm": 12.764142411583578,
+      "confidence": "중간",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 72.74791456581174,
+      "diameter_estimate_mm": 75.7927552772646,
+      "diameter_rule_mm": null,
+      "estimate_note": "",
+      "suction": {
+        "status": "candidate",
+        "reason": "leaves_below",
+        "xy_px": [
+          441.3,
+          299.0
+        ],
+        "circle_px": [
+          441.3,
+          236.1,
+          62.9
+        ],
+        "mode": "rgbd",
+        "outline_kept_fraction": 0.6081424936386769,
+        "depth_m": 3.5762828956541193,
+        "fitted_diameter_mm": 77.51379483400702,
+        "arc_deg": 193.34534057096656,
+        "outline_points_used": 136,
+        "bottom_seen": true,
+        "bottom_seen_fraction": 0.8888888888888888,
+        "px_per_mm": 1.6232888083475219,
+        "corridor": {
+          "box_px": [
+            392.6,
+            299.0,
+            490.0,
+            461.3
+          ],
+          "width_mm": 60.0,
+          "length_mm": 100.0,
+          "obstacle_fraction": 0.47633205474036194,
+          "fruit_fraction": 0.0006957446025951376,
+          "wood_fraction": 0.0,
+          "leaf_fraction": 0.4756363101377668,
+          "sky_fraction": 0.211443109679595,
+          "hidden_fraction": 0.16358848866199094,
+          "outside_fraction": -0.020657332007066875,
+          "nearest_obstacle_mm": -0.0001492565254649741
+        },
+        "approach": "bottom",
+        "candidate_xy_px": [
+          441.3,
+          299.0
+        ],
+        "estimated_weight_force_n": 2.2665418375504585,
+        "suction_force": {
+          "required_force_n": 51.400000000000006,
+          "required_vacuum_kpa": 72.71612511043041,
+          "limiting_phase": "twist",
+          "transfer_phase_n": 10.266469701365857,
+          "twist_phase_n": 51.400000000000006,
+          "pull_phase_n": 39.050187243674316,
+          "capacity_n": 45.945792558750725,
+          "margin": 0.8938870147616872,
+          "within_supply": false
+        }
+      },
+      "weight_g": 231.1229459142988,
+      "weight_range_g": [
+        148.46957287988099,
+        336.7643002717357
+      ],
+      "weight_note": "",
+      "number": 1
+    },
+    {
+      "id": "5",
+      "score": 0.859850287437439,
+      "ripeness": "unripe",
+      "ripeness_logit": 0.4294749428701967,
+      "longer_side_px": 147,
+      "fill_ratio": 0.9108709390559896,
+      "depth_valid_fraction": 0.87308364059771,
+      "edge": false,
+      "depth_m": 3.019418478012085,
+      "diameter_mm": 83.00240331579504,
+      "diameter_range_mm": 7.103472896005794,
+      "confidence": "높음",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 76.45624825897819,
+      "diameter_estimate_mm": 79.6563000918494,
+      "diameter_rule_mm": 79.6563000918494,
+      "estimate_note": "",
+      "suction": {
+        "status": "candidate",
+        "reason": "leaves_below",
+        "xy_px": [
+          970.7,
+          558.2
+        ],
+        "circle_px": [
+          970.7,
+          481.5,
+          76.8
+        ],
+        "mode": "rgbd",
+        "outline_kept_fraction": 0.9196078431372549,
+        "depth_m": 3.047760078954304,
+        "fitted_diameter_mm": 80.62411919230514,
+        "arc_deg": 301.1426905004464,
+        "outline_points_used": 269,
+        "bottom_seen": true,
+        "bottom_seen_fraction": 0.8333333333333334,
+        "px_per_mm": 1.9047890416596802,
+        "corridor": {
+          "box_px": [
+            913.5,
+            558.2,
+            1027.8,
+            748.7
+          ],
+          "width_mm": 60.0,
+          "length_mm": 100.0,
+          "obstacle_fraction": 0.2931647715789359,
+          "fruit_fraction": 0.0,
+          "wood_fraction": 0.0,
+          "leaf_fraction": 0.2931647715789359,
+          "sky_fraction": 0.1251761207384206,
+          "hidden_fraction": 0.47692459198224013,
+          "outside_fraction": -0.008988437438315122,
+          "nearest_obstacle_mm": -0.12510970786158818
+        },
+        "approach": "bottom",
+        "candidate_xy_px": [
+          970.7,
+          558.2
+        ],
+        "estimated_weight_force_n": 2.5370017084903855,
+        "suction_force": {
+          "required_force_n": 51.400000000000006,
+          "required_vacuum_kpa": 72.71612511043041,
+          "limiting_phase": "twist",
+          "transfer_phase_n": 11.49153778722168,
+          "twist_phase_n": 51.400000000000006,
+          "pull_phase_n": 38.64449743726442,
+          "capacity_n": 45.945792558750725,
+          "margin": 0.8938870147616872,
+          "within_supply": false
+        }
+      },
+      "weight_g": 258.702177450035,
+      "weight_range_g": [
+        206.4003634676395,
+        318.29518440276337
+      ],
+      "weight_note": "",
+      "number": 2
+    },
+    {
+      "id": "6",
+      "score": 0.8117142915725708,
+      "ripeness": "hold",
+      "ripeness_logit": 0.6789507759882228,
+      "longer_side_px": 129,
+      "fill_ratio": 0.4412458659027513,
+      "depth_valid_fraction": 0.7114617652158834,
+      "edge": true,
+      "depth_m": 3.09619140625,
+      "diameter_mm": 80.39364279836956,
+      "diameter_range_mm": 15.853015917477165,
+      "confidence": "참고",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 68.80022382948286,
+      "diameter_estimate_mm": 71.67983520698245,
+      "diameter_rule_mm": null,
+      "estimate_note": "화면 경계 보완",
+      "suction": {
+        "status": "hold",
+        "reason": "corridor_hidden",
+        "xy_px": [
+          1136.3,
+          657.0
+        ],
+        "circle_px": [
+          1136.3,
+          592.2,
+          64.7
+        ],
+        "mode": "rgbd",
+        "outline_kept_fraction": 0.9073170731707317,
+        "depth_m": 3.120716179031394,
+        "fitted_diameter_mm": 69.60160160745356,
+        "arc_deg": 194.95570649035173,
+        "outline_points_used": 145,
+        "bottom_seen": false,
+        "bottom_seen_fraction": 0.3888888888888889,
+        "px_per_mm": 1.8602588851261246,
+        "corridor": {
+          "box_px": [
+            1080.5,
+            657.0,
+            1192.1,
+            843.0
+          ],
+          "width_mm": 60.0,
+          "length_mm": 100.0,
+          "obstacle_fraction": 0.0,
+          "fruit_fraction": 0.0,
+          "wood_fraction": 0.0,
+          "leaf_fraction": 0.0,
+          "sky_fraction": 0.08914734086040137,
+          "hidden_fraction": 0.9097931013335863,
+          "outside_fraction": 0.26659335136564444,
+          "nearest_obstacle_mm": null
+        },
+        "approach": "bottom",
+        "candidate_xy_px": null,
+        "estimated_weight_force_n": 2.340499312404015,
+        "suction_force": {
+          "required_force_n": 51.400000000000006,
+          "required_vacuum_kpa": 72.71612511043041,
+          "limiting_phase": "twist",
+          "transfer_phase_n": 10.601465580195146,
+          "twist_phase_n": 51.400000000000006,
+          "pull_phase_n": 38.93925103139398,
+          "capacity_n": 45.945792558750725,
+          "margin": 0.8938870147616872,
+          "within_supply": false
+        }
+      },
+      "weight_g": 238.66450953220672,
+      "weight_range_g": [
+        137.08159068343411,
+        375.9352449630794
+      ],
+      "weight_note": "",
+      "number": 3
+    },
+    {
+      "id": "2",
+      "score": 0.9029631614685059,
+      "ripeness": "ripe",
+      "ripeness_logit": 0.9879320585142063,
+      "longer_side_px": 148,
+      "fill_ratio": 0.997421354460859,
+      "depth_valid_fraction": 0.98723701847427,
+      "edge": false,
+      "depth_m": 3.0722694396972656,
+      "diameter_mm": 78.48846684305008,
+      "diameter_range_mm": 7.103472896005794,
+      "confidence": "높음",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 78.3237290279631,
+      "diameter_estimate_mm": 81.60194367151003,
+      "diameter_rule_mm": 81.60194367151003,
+      "estimate_note": "",
+      "suction": {
+        "status": "candidate",
+        "reason": null,
+        "xy_px": [
+          616.7,
+          752.2
+        ],
+        "circle_px": [
+          616.7,
+          677.2,
+          74.9
+        ],
+        "mode": "rgbd",
+        "outline_kept_fraction": 0.9931350114416476,
+        "depth_m": 3.100970384405155,
+        "fitted_diameter_mm": 80.06648072567751,
+        "arc_deg": 315.2459900912969,
+        "outline_points_used": 362,
+        "bottom_seen": true,
+        "bottom_seen_fraction": 1.0,
+        "px_per_mm": 1.8721043029611557,
+        "corridor": {
+          "box_px": [
+            560.5,
+            752.2,
+            672.8,
+            939.4
+          ],
+          "width_mm": 60.0,
+          "length_mm": 100.0,
+          "obstacle_fraction": 0.007370897379367292,
+          "fruit_fraction": 0.0,
+          "wood_fraction": 0.0,
+          "leaf_fraction": 0.007370897379367292,
+          "sky_fraction": 0.2390072917980646,
+          "hidden_fraction": 0.4666799089702957,
+          "outside_fraction": -0.01024092856308867,
+          "nearest_obstacle_mm": -0.09806157739060589
+        },
+        "approach": "bottom",
+        "candidate_xy_px": [
+          616.7,
+          752.2
+        ],
+        "estimated_weight_force_n": 2.20299562252419,
+        "suction_force": {
+          "required_force_n": 51.400000000000006,
+          "required_vacuum_kpa": 72.71612511043041,
+          "limiting_phase": "twist",
+          "transfer_phase_n": 9.978632397683551,
+          "twist_phase_n": 51.400000000000006,
+          "pull_phase_n": 39.14550656621372,
+          "capacity_n": 45.945792558750725,
+          "margin": 0.8938870147616872,
+          "within_supply": false
+        }
+      },
+      "weight_g": 224.64303534073207,
+      "weight_range_g": [
+        176.80157502856562,
+        279.56482193205807
+      ],
+      "weight_note": "",
+      "number": 4
+    },
+    {
+      "id": "0",
+      "score": 0.9092326760292053,
+      "ripeness": "ripe",
+      "ripeness_logit": 0.9864839853390525,
+      "longer_side_px": 157,
+      "fill_ratio": 0.9221934192931502,
+      "depth_valid_fraction": 0.9021452977090685,
+      "edge": true,
+      "depth_m": 2.9466192722320557,
+      "diameter_mm": 80.34318520639555,
+      "diameter_range_mm": 15.853015917477165,
+      "confidence": "참고",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 79.68856703318544,
+      "diameter_estimate_mm": 83.02390653519245,
+      "diameter_rule_mm": null,
+      "estimate_note": "화면 경계 보완",
+      "suction": {
+        "status": "blocked",
+        "reason": "fruit_below",
+        "xy_px": [
+          1093.7,
+          860.0
+        ],
+        "circle_px": [
+          1093.7,
+          780.4,
+          79.6
+        ],
+        "mode": "rgbd",
+        "outline_kept_fraction": 0.8744493392070485,
+        "depth_m": 2.975535763341151,
+        "fitted_diameter_mm": 81.57594829492021,
+        "arc_deg": 278.15845141998443,
+        "outline_points_used": 314,
+        "bottom_seen": true,
+        "bottom_seen_fraction": 0.7222222222222222,
+        "px_per_mm": 1.9510234329972684,
+        "corridor": {
+          "box_px": [
+            1035.2,
+            860.0,
+            1152.3,
+            1055.1
+          ],
+          "width_mm": 60.0,
+          "length_mm": 100.0,
+          "obstacle_fraction": 0.09637043537875747,
+          "fruit_fraction": 0.08835780944767495,
+          "wood_fraction": 0.0,
+          "leaf_fraction": 0.008012625931082516,
+          "sky_fraction": 0.0429529291715407,
+          "hidden_fraction": 0.8287137014076786,
+          "outside_fraction": -0.017822417453246864,
+          "nearest_obstacle_mm": 0.5166891606029504
+        },
+        "approach": "bottom",
+        "candidate_xy_px": null,
+        "estimated_weight_force_n": 2.33679266250535,
+        "suction_force": {
+          "required_force_n": 51.400000000000006,
+          "required_vacuum_kpa": 72.71612511043041,
+          "limiting_phase": "twist",
+          "transfer_phase_n": 10.5846760340029,
+          "twist_phase_n": 51.400000000000006,
+          "pull_phase_n": 38.94481100624198,
+          "capacity_n": 45.945792558750725,
+          "margin": 0.8938870147616872,
+          "within_supply": false
+        }
+      },
+      "weight_g": 238.28653643245656,
+      "weight_range_g": [
+        136.81120128213087,
+        375.43790154927154
+      ],
+      "weight_note": "",
+      "number": 5
+    },
+    {
+      "id": "4",
+      "score": 0.8700339198112488,
+      "ripeness": "hold",
+      "ripeness_logit": 0.7520412311064822,
+      "longer_side_px": 186,
+      "fill_ratio": 0.8108823820427171,
+      "depth_valid_fraction": 0.9079108609812554,
+      "edge": false,
+      "depth_m": 2.9235715866088867,
+      "diameter_mm": 89.35476312633523,
+      "diameter_range_mm": 7.103472896005794,
+      "confidence": "높음",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 93.66967569672973,
+      "diameter_estimate_mm": 97.59019003301319,
+      "diameter_rule_mm": 97.59019003301319,
+      "estimate_note": "",
+      "suction": {
+        "status": "hold",
+        "reason": "corridor_hidden",
+        "xy_px": [
+          684.3,
+          1050.7
+        ],
+        "circle_px": [
+          684.3,
+          960.1,
+          90.6
+        ],
+        "mode": "rgbd",
+        "outline_kept_fraction": 0.8372093023255814,
+        "depth_m": 2.9563449012929115,
+        "fitted_diameter_mm": 92.26174797833899,
+        "arc_deg": 349.37986571605256,
+        "outline_points_used": 414,
+        "bottom_seen": true,
+        "bottom_seen_fraction": 0.9444444444444444,
+        "px_per_mm": 1.9636883360466924,
+        "corridor": {
+          "box_px": [
+            625.4,
+            1050.7,
+            743.2,
+            1247.1
+          ],
+          "width_mm": 60.0,
+          "length_mm": 100.0,
+          "obstacle_fraction": 0.0,
+          "fruit_fraction": 0.0,
+          "wood_fraction": 0.0,
+          "leaf_fraction": 0.0,
+          "sky_fraction": 0.008946928652670062,
+          "hidden_fraction": 0.9628724071852968,
+          "outside_fraction": 0.4290822194535322,
+          "nearest_obstacle_mm": null
+        },
+        "approach": "bottom",
+        "candidate_xy_px": null,
+        "estimated_weight_force_n": 3.0561393049730667,
+        "suction_force": {
+          "required_force_n": 51.400000000000006,
+          "required_vacuum_kpa": 72.71612511043041,
+          "limiting_phase": "twist",
+          "transfer_phase_n": 13.843010112519398,
+          "twist_phase_n": 51.400000000000006,
+          "pull_phase_n": 37.8657910425404,
+          "capacity_n": 45.945792558750725,
+          "margin": 0.8938870147616872,
+          "within_supply": false
+        }
+      },
+      "weight_g": 311.63947984001334,
+      "weight_range_g": [
+        252.8328345202392,
+        378.02502172881407
+      ],
+      "weight_note": "",
+      "number": 6
+    },
+    {
+      "id": "1",
+      "score": 0.907338559627533,
+      "ripeness": "hold",
+      "ripeness_logit": 0.599946615775286,
+      "longer_side_px": 169,
+      "fill_ratio": 0.8747420029688513,
+      "depth_valid_fraction": 0.9224340026500867,
+      "edge": true,
+      "depth_m": 2.9265518188476562,
+      "diameter_mm": 84.83900437856411,
+      "diameter_range_mm": 15.853015917477165,
+      "confidence": "참고",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 85.195226702528,
+      "diameter_estimate_mm": 88.76104568488029,
+      "diameter_rule_mm": null,
+      "estimate_note": "화면 경계 보완",
+      "suction": {
+        "status": "hold",
+        "reason": "corridor_hidden",
+        "xy_px": [
+          1105.2,
+          1043.1
+        ],
+        "circle_px": [
+          1105.2,
+          958.0,
+          85.2
+        ],
+        "mode": "rgbd",
+        "outline_kept_fraction": 0.725531914893617,
+        "depth_m": 2.957263659570966,
+        "fitted_diameter_mm": 86.76668973295567,
+        "arc_deg": 243.7415282671858,
+        "outline_points_used": 310,
+        "bottom_seen": true,
+        "bottom_seen_fraction": 0.9444444444444444,
+        "px_per_mm": 1.963078260273292,
+        "corridor": {
+          "box_px": [
+            1046.3,
+            1043.1,
+            1164.1,
+            1239.4
+          ],
+          "width_mm": 60.0,
+          "length_mm": 100.0,
+          "obstacle_fraction": 0.008779495496288375,
+          "fruit_fraction": 0.0009514724183169668,
+          "wood_fraction": 0.0,
+          "leaf_fraction": 0.007828023077971409,
+          "sky_fraction": 0.10146155878961836,
+          "hidden_fraction": 0.889672448221519,
+          "outside_fraction": 0.41311451288358003,
+          "nearest_obstacle_mm": 34.06746887081172
+        },
+        "approach": "bottom",
+        "candidate_xy_px": null,
+        "estimated_weight_force_n": 2.681117859912024,
+        "suction_force": {
+          "required_force_n": 51.400000000000006,
+          "required_vacuum_kpa": 72.71612511043041,
+          "limiting_phase": "twist",
+          "transfer_phase_n": 12.144322605721538,
+          "twist_phase_n": 51.400000000000006,
+          "pull_phase_n": 38.428323210131964,
+          "capacity_n": 45.945792558750725,
+          "margin": 0.8938870147616872,
+          "within_supply": false
+        }
+      },
+      "weight_g": 273.39793506569765,
+      "weight_range_g": [
+        162.18371927071283,
+        421.3248087339866
+      ],
+      "weight_note": "",
+      "number": 7
+    },
+    {
+      "id": "3",
+      "score": 0.8752918243408203,
+      "ripeness": "ripe",
+      "ripeness_logit": 0.9972713029562298,
+      "longer_side_px": 134,
+      "fill_ratio": 0.5328091968779245,
+      "depth_valid_fraction": 0.9965397923875432,
+      "edge": true,
+      "depth_m": 3.120431423187256,
+      "diameter_mm": 81.30064707565585,
+      "diameter_range_mm": 15.853015917477165,
+      "confidence": "참고",
+      "hold_reason": "",
+      "diameter_uncorrected_mm": 72.02641201154321,
+      "diameter_estimate_mm": 75.04105446420384,
+      "diameter_rule_mm": null,
+      "estimate_note": "화면 경계 보완",
+      "suction": {
+        "status": "hold",
+        "reason": "corridor_outside_photo",
+        "xy_px": [
+          409.4,
+          1231.9
+        ],
+        "circle_px": [
+          409.4,
+          1159.7,
+          72.2
+        ],
+        "mode": "rgbd",
+        "outline_kept_fraction": 0.6230529595015576,
+        "depth_m": 3.1483428343051885,
+        "fitted_diameter_mm": 78.28286432483957,
+        "arc_deg": 157.23071231785917,
+        "outline_points_used": 181,
+        "bottom_seen": false,
+        "bottom_seen_fraction": 0.0,
+        "px_per_mm": 1.843935144782664,
+        "corridor": {
+          "box_px": [
+            354.1,
+            1231.9,
+            464.7,
+            1416.3
+          ],
+          "width_mm": 60.0,
+          "length_mm": 100.0,
+          "obstacle_fraction": 0.0,
+          "fruit_fraction": 0.0,
+          "wood_fraction": 0.0,
+          "leaf_fraction": 0.0,
+          "sky_fraction": 0.0,
+          "hidden_fraction": 1.0,
+          "outside_fraction": 1.0,
+          "nearest_obstacle_mm": null
+        },
+        "approach": "bottom",
+        "candidate_xy_px": null,
+        "estimated_weight_force_n": 2.4077347653547294,
+        "suction_force": {
+          "required_force_n": 51.400000000000006,
+          "required_vacuum_kpa": 72.71612511043041,
+          "limiting_phase": "twist",
+          "transfer_phase_n": 10.906013561238426,
+          "twist_phase_n": 51.400000000000006,
+          "pull_phase_n": 38.83839785196791,
+          "capacity_n": 45.945792558750725,
+          "margin": 0.8938870147616872,
+          "within_supply": false
+        }
+      },
+      "weight_g": 245.52061767828255,
+      "weight_range_g": [
+        141.99711765759017,
+        384.9432030118265
+      ],
+      "weight_note": "",
+      "number": 8
+    }
+  ]
+}

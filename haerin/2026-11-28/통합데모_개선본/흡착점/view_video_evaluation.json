@@ -1,0 +1,42 @@
+{
+  "issued_by_visual_label": {
+    "propose": {
+      "total": 15,
+      "before": 15,
+      "after": 10
+    },
+    "blocked": {
+      "total": 14,
+      "before": 13,
+      "after": 3
+    },
+    "reobserve": {
+      "total": 26,
+      "before": 24,
+      "after": 0
+    }
+  },
+  "issued_errors": [
+    {
+      "split": "test",
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 50,
+      "label": "foreground_fruit"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 2,
+      "label": "foreground_fruit"
+    },
+    {
+      "split": "test",
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 3,
+      "label": "foreground_fruit"
+    }
+  ]
+}

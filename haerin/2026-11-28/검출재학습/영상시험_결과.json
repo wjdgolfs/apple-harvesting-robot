@@ -374,6 +374,97 @@
         "mean_gaps_per_apple_second": 0.19211557673096133,
         "ripeness_agreement_with_gt_outline": 1.0
       }
+    },
+    "v4x": {
+      "segments": {
+        "91515_t1": {
+          "frames": 72,
+          "gt_detections": 72,
+          "tp": 72,
+          "fp": 72,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "mean_iou": 0.9857784879078895,
+          "fp_per_frame": 1.0,
+          "idf1": 0.6666666666666666,
+          "id_switches": 0,
+          "gaps_per_apple_second": 0.0,
+          "gt_apples": 1,
+          "ripeness_agreement_with_gt_outline": 1.0,
+          "ripeness_changes_per_apple_second": 0.0
+        },
+        "126036_t1": {
+          "frames": 30,
+          "gt_detections": 1115,
+          "tp": 767,
+          "fp": 103,
+          "fn": 348,
+          "precision": 0.8816091954022989,
+          "recall": 0.6878923766816144,
+          "f1": 0.7727959697732998,
+          "mean_iou": 0.8251388198290397,
+          "fp_per_frame": 3.433333333333333,
+          "idf1": 0.7224181360201511,
+          "id_switches": 10,
+          "gaps_per_apple_second": 1.3063859217705371,
+          "gt_apples": 39,
+          "ripeness_agreement_with_gt_outline": 1.0,
+          "ripeness_changes_per_apple_second": 0.0
+        },
+        "47166_t1": {
+          "frames": 90,
+          "gt_detections": 90,
+          "tp": 90,
+          "fp": 90,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "mean_iou": 0.9779658411678216,
+          "fp_per_frame": 1.0,
+          "idf1": 0.6666666666666666,
+          "id_switches": 0,
+          "gaps_per_apple_second": 0.0,
+          "gt_apples": 1,
+          "ripeness_agreement_with_gt_outline": 1.0,
+          "ripeness_changes_per_apple_second": 0.0
+        },
+        "90990_t1": {
+          "frames": 72,
+          "gt_detections": 288,
+          "tp": 288,
+          "fp": 223,
+          "fn": 0,
+          "precision": 0.5636007827788649,
+          "recall": 1.0,
+          "f1": 0.72090112640801,
+          "mean_iou": 0.9487346356543773,
+          "fp_per_frame": 3.0972222222222223,
+          "idf1": 0.72090112640801,
+          "id_switches": 0,
+          "gaps_per_apple_second": 0.0,
+          "gt_apples": 4,
+          "ripeness_agreement_with_gt_outline": 1.0,
+          "ripeness_changes_per_apple_second": 0.0
+        }
+      },
+      "all": {
+        "tp": 1217,
+        "fp": 488,
+        "fn": 348,
+        "frames": 264,
+        "gt_detections": 1565,
+        "precision": 0.713782991202346,
+        "recall": 0.7776357827476038,
+        "f1": 0.7443425076452599,
+        "fp_per_frame": 1.8484848484848484,
+        "mean_idf1": 0.6941631489403736,
+        "id_switches": 10,
+        "mean_gaps_per_apple_second": 0.3265964804426343,
+        "ripeness_agreement_with_gt_outline": 1.0
+      }
     }
   }
 }

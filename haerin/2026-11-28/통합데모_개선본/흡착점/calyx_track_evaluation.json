@@ -1,0 +1,691 @@
+{
+  "reviewed": 39,
+  "counts": {
+    "located": 7,
+    "withheld": 22,
+    "ambiguous_issued": 3,
+    "ambiguous_withheld": 6,
+    "false_point": 1
+  },
+  "unmatched_points_not_scored": 3,
+  "rows": [
+    {
+      "id": "91515_t1/18/1",
+      "visible": "yes",
+      "track": 1,
+      "box": [
+        554,
+        193,
+        802,
+        457
+      ],
+      "xy_px": [
+        650,
+        360
+      ],
+      "reference_px": [
+        651.4821428571429,
+        357.4107142857143
+      ],
+      "error_px": 2.9834791702279087,
+      "status": "located",
+      "gate": "visible"
+    },
+    {
+      "id": "47166_t1/18/1",
+      "visible": "no",
+      "track": 1,
+      "box": [
+        626,
+        229,
+        1149,
+        708
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "90990_t1/18/2",
+      "visible": "no",
+      "track": 1,
+      "box": [
+        388,
+        276,
+        566,
+        448
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "90990_t1/18/4",
+      "visible": "yes",
+      "track": 3,
+      "box": [
+        497,
+        174,
+        661,
+        340
+      ],
+      "xy_px": [
+        546,
+        241
+      ],
+      "reference_px": [
+        556.7678571428571,
+        240.32589285714286
+      ],
+      "error_px": 10.788937291922217,
+      "status": "located",
+      "gate": "visible"
+    },
+    {
+      "id": "90990_t1/18/1",
+      "visible": "no",
+      "track": 2,
+      "box": [
+        497,
+        91,
+        643,
+        195
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "90990_t1/18/3",
+      "visible": "uncertain",
+      "track": 4,
+      "box": [
+        569,
+        288,
+        744,
+        468
+      ],
+      "xy_px": [
+        707,
+        429
+      ],
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_issued",
+      "gate": "visible"
+    },
+    {
+      "id": "126036_t1/18/1",
+      "visible": "no",
+      "track": 2,
+      "box": [
+        975,
+        14,
+        1114,
+        141
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/7",
+      "visible": "uncertain",
+      "track": 3,
+      "box": [
+        446,
+        61,
+        502,
+        126
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/3",
+      "visible": "uncertain",
+      "track": 7,
+      "box": [
+        581,
+        142,
+        635,
+        204
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/9",
+      "visible": "no",
+      "track": 10,
+      "box": [
+        329,
+        187,
+        384,
+        232
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/2",
+      "visible": "yes",
+      "track": 1,
+      "box": [
+        1104,
+        55,
+        1251,
+        195
+      ],
+      "xy_px": [
+        1201,
+        154
+      ],
+      "reference_px": [
+        1200.46875,
+        149.609375
+      ],
+      "error_px": 4.42264790065013,
+      "status": "located",
+      "gate": "visible"
+    },
+    {
+      "id": "126036_t1/18/5",
+      "visible": "no",
+      "track": 8,
+      "box": [
+        209,
+        606,
+        264,
+        658
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/4",
+      "visible": "uncertain",
+      "track": 6,
+      "box": [
+        480,
+        99,
+        550,
+        180
+      ],
+      "xy_px": [
+        529,
+        152
+      ],
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_issued",
+      "gate": "visible"
+    },
+    {
+      "id": "126036_t1/18/35",
+      "visible": "no",
+      "track": 14,
+      "box": [
+        594,
+        535,
+        650,
+        595
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/12",
+      "visible": "no",
+      "track": 4,
+      "box": [
+        178,
+        569,
+        228,
+        627
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/6",
+      "visible": "no",
+      "track": null,
+      "box": [
+        241,
+        313,
+        293,
+        367
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "no_matching_detection"
+    },
+    {
+      "id": "126036_t1/18/20",
+      "visible": "uncertain",
+      "track": 15,
+      "box": [
+        239,
+        104,
+        288,
+        156
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/8",
+      "visible": "no",
+      "track": 9,
+      "box": [
+        210,
+        117,
+        253,
+        165
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/29",
+      "visible": "no",
+      "track": 13,
+      "box": [
+        480,
+        171,
+        517,
+        206
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/18",
+      "visible": "uncertain",
+      "track": 26,
+      "box": [
+        104,
+        385,
+        154,
+        432
+      ],
+      "xy_px": [
+        114,
+        412
+      ],
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_issued",
+      "gate": "visible"
+    },
+    {
+      "id": "126036_t1/18/10",
+      "visible": "no",
+      "track": 19,
+      "box": [
+        481,
+        314,
+        532,
+        364
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/15",
+      "visible": "no",
+      "track": 22,
+      "box": [
+        218,
+        281,
+        247,
+        317
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/21",
+      "visible": "no",
+      "track": 33,
+      "box": [
+        187,
+        528,
+        223,
+        565
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/28",
+      "visible": "no",
+      "track": 21,
+      "box": [
+        620,
+        201,
+        665,
+        240
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "126036_t1/18/25",
+      "visible": "uncertain",
+      "track": null,
+      "box": [
+        114,
+        269,
+        150,
+        309
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_withheld",
+      "gate": "no_matching_detection"
+    },
+    {
+      "id": "126036_t1/18/22",
+      "visible": "uncertain",
+      "track": 42,
+      "box": [
+        54,
+        240,
+        109,
+        280
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "friend_t1/235/1",
+      "visible": "yes",
+      "track": 6,
+      "box": [
+        753,
+        256,
+        861,
+        363
+      ],
+      "xy_px": [
+        801,
+        319
+      ],
+      "reference_px": [
+        807.0,
+        315.0
+      ],
+      "error_px": 7.211102550927978,
+      "status": "located",
+      "gate": "visible"
+    },
+    {
+      "id": "friend_t1/235/2",
+      "visible": "no",
+      "track": 8,
+      "box": [
+        1171,
+        589,
+        1280,
+        702
+      ],
+      "xy_px": [
+        1220,
+        681
+      ],
+      "reference_px": null,
+      "error_px": null,
+      "status": "false_point",
+      "gate": "visible"
+    },
+    {
+      "id": "friend_t1/235/33",
+      "visible": "yes",
+      "track": 30,
+      "box": [
+        496,
+        186,
+        596,
+        290
+      ],
+      "xy_px": [
+        548,
+        208
+      ],
+      "reference_px": [
+        548.3214285714286,
+        208.98214285714286
+      ],
+      "error_px": 1.0334025925878763,
+      "status": "located",
+      "gate": "visible"
+    },
+    {
+      "id": "friend_t1/235/6",
+      "visible": "no",
+      "track": 1,
+      "box": [
+        588,
+        398,
+        713,
+        515
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "friend_t1/235/44",
+      "visible": "yes",
+      "track": 43,
+      "box": [
+        694,
+        96,
+        790,
+        194
+      ],
+      "xy_px": [
+        733,
+        157
+      ],
+      "reference_px": [
+        737.625,
+        158.125
+      ],
+      "error_px": 4.759858191164943,
+      "status": "located",
+      "gate": "visible"
+    },
+    {
+      "id": "friend_t1/235/3",
+      "visible": "no",
+      "track": 3,
+      "box": [
+        351,
+        555,
+        456,
+        675
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "friend_t1/235/5",
+      "visible": "yes",
+      "track": 5,
+      "box": [
+        415,
+        584,
+        538,
+        710
+      ],
+      "xy_px": [
+        502,
+        651
+      ],
+      "reference_px": [
+        504.625,
+        651.21875
+      ],
+      "error_px": 2.6340988141108146,
+      "status": "located",
+      "gate": "visible"
+    },
+    {
+      "id": "friend_t1/235/71",
+      "visible": "no",
+      "track": 64,
+      "box": [
+        838,
+        488,
+        902,
+        548
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "friend_t1/235/60",
+      "visible": "no",
+      "track": 70,
+      "box": [
+        360,
+        141,
+        416,
+        186
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "friend_t1/235/28",
+      "visible": "no",
+      "track": 21,
+      "box": [
+        1119,
+        280,
+        1165,
+        319
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "friend_t1/235/63",
+      "visible": "no",
+      "track": 9,
+      "box": [
+        434,
+        279,
+        475,
+        324
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "friend_t1/235/42",
+      "visible": "no",
+      "track": 66,
+      "box": [
+        1176,
+        427,
+        1209,
+        471
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "withheld",
+      "gate": "low_score"
+    },
+    {
+      "id": "friend_t1/235/70",
+      "visible": "uncertain",
+      "track": 65,
+      "box": [
+        1125,
+        453,
+        1176,
+        508
+      ],
+      "xy_px": null,
+      "reference_px": null,
+      "error_px": null,
+      "status": "ambiguous_withheld",
+      "gate": "low_score"
+    }
+  ]
+}

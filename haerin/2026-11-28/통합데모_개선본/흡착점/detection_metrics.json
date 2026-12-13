@@ -1,0 +1,331 @@
+{
+  "counts": {
+    "images": 5,
+    "annotated": 36,
+    "detections": 31,
+    "matched": 29,
+    "missed": 7,
+    "issued": 16,
+    "issued_matched": 16,
+    "center_inside": 15,
+    "cup_inside": 9,
+    "frontal_and_inside": 9,
+    "held": 15
+  },
+  "cases": [
+    {
+      "image": "_MG_2669_18.png",
+      "detection_id": "6",
+      "apple_id": "0201",
+      "xy_px": [
+        468,
+        211
+      ],
+      "radius_px": 24.53568642175927,
+      "annotated_clearance_px": 19.79898987322333,
+      "radial_fraction": 0.567451554254888,
+      "fits": false,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2669_18.png",
+      "detection_id": "4",
+      "apple_id": "0204",
+      "xy_px": [
+        973,
+        487
+      ],
+      "radius_px": 28.88411938690513,
+      "annotated_clearance_px": 28.160255680657446,
+      "radial_fraction": 0.18671126623806478,
+      "fits": false,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2669_18.png",
+      "detection_id": "7",
+      "apple_id": "0207",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2669_18.png",
+      "detection_id": "0",
+      "apple_id": "0205",
+      "xy_px": [
+        614,
+        678
+      ],
+      "radius_px": 28.413728734490483,
+      "annotated_clearance_px": 68.0,
+      "radial_fraction": 0.034088342981948724,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2669_18.png",
+      "detection_id": "5",
+      "apple_id": "0208",
+      "xy_px": [
+        1086,
+        778
+      ],
+      "radius_px": 29.60044643348818,
+      "annotated_clearance_px": 55.65968020030299,
+      "radial_fraction": 0.16199684721412097,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2669_18.png",
+      "detection_id": "3",
+      "apple_id": "0206",
+      "xy_px": [
+        665,
+        975
+      ],
+      "radius_px": 29.8593871466945,
+      "annotated_clearance_px": 31.144823004794873,
+      "radial_fraction": 0.26986909144067506,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2669_18.png",
+      "detection_id": "2",
+      "apple_id": "0209",
+      "xy_px": [
+        1089,
+        956
+      ],
+      "radius_px": 29.85857184646577,
+      "annotated_clearance_px": 63.953107821277925,
+      "radial_fraction": 0.1961662348362314,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2669_18.png",
+      "detection_id": "1",
+      "apple_id": "0200",
+      "xy_px": [
+        418,
+        1129
+      ],
+      "radius_px": 27.986263402852707,
+      "annotated_clearance_px": 28.0,
+      "radial_fraction": 0.4815676824447946,
+      "fits": false,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2724_16.png",
+      "detection_id": "1",
+      "apple_id": "0202",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2724_16.png",
+      "detection_id": "5",
+      "apple_id": "0207",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2724_16.png",
+      "detection_id": "2",
+      "apple_id": "0205",
+      "xy_px": [
+        284,
+        487
+      ],
+      "radius_px": 28.52765413737217,
+      "annotated_clearance_px": 30.14962686336267,
+      "radial_fraction": 0.19635127737830607,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2724_16.png",
+      "detection_id": "4",
+      "apple_id": "0208",
+      "xy_px": [
+        681,
+        582
+      ],
+      "radius_px": 29.676611246694964,
+      "annotated_clearance_px": 26.92582403567252,
+      "radial_fraction": 0.1843537712024226,
+      "fits": false,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2724_16.png",
+      "detection_id": "0",
+      "apple_id": "0209",
+      "xy_px": [
+        692,
+        766
+      ],
+      "radius_px": 29.923809380076275,
+      "annotated_clearance_px": 35.6931365951495,
+      "radial_fraction": 0.06440277542978166,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2724_16.png",
+      "detection_id": "3",
+      "apple_id": "0206",
+      "xy_px": [
+        263,
+        802
+      ],
+      "radius_px": 29.94916353750029,
+      "annotated_clearance_px": 21.2602916254693,
+      "radial_fraction": 0.3110536386216129,
+      "fits": false,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2756_08.png",
+      "detection_id": "0",
+      "apple_id": "0202",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2756_08.png",
+      "detection_id": "3",
+      "apple_id": "0204",
+      "xy_px": [
+        860,
+        585
+      ],
+      "radius_px": 29.838245240493176,
+      "annotated_clearance_px": 0.0,
+      "radial_fraction": 0.3430932311082656,
+      "fits": false,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2756_08.png",
+      "detection_id": "4",
+      "apple_id": "0207",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2756_08.png",
+      "detection_id": "5",
+      "apple_id": "0205",
+      "xy_px": [
+        495,
+        801
+      ],
+      "radius_px": 29.089635124794825,
+      "annotated_clearance_px": 25.317977802344327,
+      "radial_fraction": 0.46681237758445,
+      "fits": false,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2756_08.png",
+      "detection_id": "2",
+      "apple_id": "0208",
+      "xy_px": [
+        851,
+        920
+      ],
+      "radius_px": 30.181808064642084,
+      "annotated_clearance_px": 32.0,
+      "radial_fraction": 0.43349163734923035,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2756_08.png",
+      "detection_id": "1",
+      "apple_id": "0209",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2756_08.png",
+      "detection_id": "6",
+      "apple_id": "0206",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2765_14.png",
+      "detection_id": "2",
+      "apple_id": "0211",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2765_14.png",
+      "detection_id": "3",
+      "apple_id": null,
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2765_14.png",
+      "detection_id": "1",
+      "apple_id": "0265",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2765_14.png",
+      "detection_id": "0",
+      "apple_id": "0214",
+      "xy_px": [
+        594,
+        1064
+      ],
+      "radius_px": 33.05349075296064,
+      "annotated_clearance_px": 75.0,
+      "radial_fraction": 0.039572038303760916,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2800_19.png",
+      "detection_id": "2",
+      "apple_id": "0299",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2800_19.png",
+      "detection_id": "3",
+      "apple_id": "0300",
+      "xy_px": [
+        534,
+        618
+      ],
+      "radius_px": 37.18742012516886,
+      "annotated_clearance_px": 48.83646178829912,
+      "radial_fraction": 0.07759076208737385,
+      "fits": true,
+      "frontal": true
+    },
+    {
+      "image": "_MG_2800_19.png",
+      "detection_id": "4",
+      "apple_id": "0298",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2800_19.png",
+      "detection_id": "5",
+      "apple_id": "0301",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2800_19.png",
+      "detection_id": "0",
+      "apple_id": "0211",
+      "xy_px": null
+    },
+    {
+      "image": "_MG_2800_19.png",
+      "detection_id": "1",
+      "apple_id": null,
+      "xy_px": null
+    }
+  ]
+}

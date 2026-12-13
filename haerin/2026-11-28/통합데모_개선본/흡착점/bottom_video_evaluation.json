@@ -1,0 +1,501 @@
+{
+  "training": 108,
+  "training_sources": 19,
+  "training_labels": {
+    "blocked": 27,
+    "hold": 66,
+    "candidate": 15
+  },
+  "threshold": 0.5,
+  "test_sources": [
+    "126036_t1",
+    "47166_t1",
+    "90990_t1",
+    "91515_t1",
+    "friend_t1"
+  ],
+  "test": {
+    "wood_in_lane": {
+      "total": 19,
+      "geometry_candidate": 17,
+      "screened_candidate": 0
+    },
+    "blocked": {
+      "total": 30,
+      "geometry_candidate": 20,
+      "screened_candidate": 0
+    },
+    "candidate": {
+      "total": 13,
+      "geometry_candidate": 12,
+      "screened_candidate": 0
+    },
+    "leaves_only": {
+      "total": 11,
+      "geometry_candidate": 10,
+      "screened_candidate": 0
+    },
+    "fruit_in_lane": {
+      "total": 11,
+      "geometry_candidate": 3,
+      "screened_candidate": 0
+    },
+    "uncertain": {
+      "total": 12,
+      "geometry_candidate": 8,
+      "screened_candidate": 0
+    },
+    "hold": {
+      "total": 12,
+      "geometry_candidate": 8,
+      "screened_candidate": 0
+    },
+    "open": {
+      "total": 2,
+      "geometry_candidate": 2,
+      "screened_candidate": 0
+    }
+  },
+  "observations": [
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 1,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 2,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 3,
+      "label": "fruit_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 4,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 5,
+      "label": "uncertain",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 6,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 7,
+      "label": "fruit_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 8,
+      "label": "uncertain",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 9,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 10,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 12,
+      "label": "uncertain",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 15,
+      "label": "uncertain",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 17,
+      "label": "fruit_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 18,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 20,
+      "label": "leaves_only",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 21,
+      "label": "fruit_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 25,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 28,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 19,
+      "track": 35,
+      "label": "open",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 22,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 24,
+      "label": "fruit_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 29,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 75,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 87,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 88,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 89,
+      "label": "wood_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 103,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "126036_t1",
+      "frame": 63,
+      "track": 119,
+      "label": "open",
+      "geometry": "candidate",
+      "screened": "blocked"
+    },
+    {
+      "clip": "47166_t1",
+      "frame": 19,
+      "track": 1,
+      "label": "uncertain",
+      "geometry": "hold",
+      "screened": "hold"
+    },
+    {
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 1,
+      "label": "fruit_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 2,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "blocked"
+    },
+    {
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 3,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "90990_t1",
+      "frame": 15,
+      "track": 4,
+      "label": "fruit_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "91515_t1",
+      "frame": 15,
+      "track": 1,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 1,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 2,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 3,
+      "label": "fruit_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 4,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 5,
+      "label": "fruit_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 6,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "blocked"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 7,
+      "label": "uncertain",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 9,
+      "label": "uncertain",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 10,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 11,
+      "label": "uncertain",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 12,
+      "label": "fruit_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 17,
+      "label": "uncertain",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 20,
+      "label": "uncertain",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 71,
+      "track": 33,
+      "label": "fruit_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 28,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 42,
+      "label": "uncertain",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 44,
+      "label": "wood_in_lane",
+      "geometry": "blocked",
+      "screened": "blocked"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 60,
+      "label": "wood_in_lane",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 63,
+      "label": "uncertain",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 70,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    },
+    {
+      "clip": "friend_t1",
+      "frame": 235,
+      "track": 71,
+      "label": "leaves_only",
+      "geometry": "candidate",
+      "screened": "hold"
+    }
+  ]
+}

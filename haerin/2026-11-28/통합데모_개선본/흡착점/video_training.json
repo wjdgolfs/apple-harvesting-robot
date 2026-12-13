@@ -1,0 +1,24 @@
+{
+  "source_clips": [
+    "pixabay_128720",
+    "pixabay_176489",
+    "pixabay_28122",
+    "pixabay_292292",
+    "pixabay_364776"
+  ],
+  "validation": "leave_one_source_video_out",
+  "views": 610,
+  "views_by_source": {
+    "pixabay_128720": 8,
+    "pixabay_176489": 77,
+    "pixabay_28122": 60,
+    "pixabay_292292": 264,
+    "pixabay_364776": 201
+  },
+  "points": 84742,
+  "accept_threshold": 0.11999999999999998,
+  "reference_margin_fraction": 0.12,
+  "validation_hit": 578,
+  "validation_issued": 610,
+  "validation_f1": 0.9475409836065574
+}
