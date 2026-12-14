@@ -1,0 +1,326 @@
+{
+  "approach": "both",
+  "experimental_bottom_screen": false,
+  "style": "side",
+  "order": "ripe",
+  "calyx_threshold": 0.18244309723377228,
+  "numbered_apples": {
+    "292292_d1": 8,
+    "40773896_e1": 3,
+    "31182856_e2": 1,
+    "14071435_e1": 5,
+    "35123994_e1": 2,
+    "40773896_e2": 1,
+    "5485677_e1": 1,
+    "39536036_e1": 1,
+    "47166_e1": 1,
+    "28122_e1": 1,
+    "91515_e1": 1,
+    "31182856_e3": 1
+  },
+  "bottom_settings": {
+    "corridor_mm": 60.0,
+    "corridor_length_mm": 100.0,
+    "edge_px": 6,
+    "occluder_mm": 10.0,
+    "depth_tol_mm": 10.0,
+    "trim": 0.08,
+    "trim_rgb": 0.04,
+    "rounds": 4,
+    "min_points": 12,
+    "min_arc_deg": 90.0,
+    "use_diameter": false,
+    "blocked_fraction": 0.02,
+    "wood_fraction": 0.04,
+    "leaf_exg": 0.03,
+    "bright": 0.85,
+    "red": 0.06,
+    "sky_light": 0.75,
+    "sky_saturation": 0.25,
+    "min_blob_mm2": 30.0,
+    "hidden_fraction": 0.5,
+    "outside_fraction": 0.5,
+    "fruit_size_ratio": [
+      0.67,
+      1.5
+    ],
+    "default_diameter_mm": 75.0
+  },
+  "assumptions": {
+    "cup_mm": 40.0,
+    "supply_kpa": 65.0,
+    "friction": 0.5,
+    "safety": 1.5,
+    "accel_ms2": 5.0,
+    "detach_n": 28.3,
+    "twist_nm": 0.257,
+    "detach": "support_twist_pull",
+    "area_mm2": 1256.6370614359173,
+    "capacity_n": 81.68140899333461,
+    "torque_capacity_nm": 0.8168140899333461,
+    "weight_range_within_supply_g": [
+      1,
+      1838
+    ],
+    "smallest_cup_mm_for_200g": 31.5
+  },
+  "assumptions_side_cup": {
+    "cup_mm": 40.0,
+    "supply_kpa": 65.0,
+    "friction": 0.5,
+    "safety": 1.5,
+    "accel_ms2": 5.0,
+    "detach_n": 28.3,
+    "twist_nm": 0.257,
+    "detach": "side_twist_pull",
+    "area_mm2": 1256.6370614359173,
+    "capacity_n": 81.68140899333461,
+    "torque_capacity_nm": 0.8168140899333461,
+    "weight_range_within_supply_g": [
+      1,
+      1333
+    ],
+    "smallest_cup_mm_for_200g": 31.5
+  },
+  "corridor_checked": false,
+  "videos": [
+    "사과옆_익음도_지름_무게_흡착_영상_시연2분_순서_악와옆면.mp4"
+  ],
+  "observations": {
+    "292292_d1": {
+      "total": 663,
+      "옆면 후보": 622,
+      "보류(가림)": 41
+    },
+    "40773896_e1": {
+      "total": 780,
+      "옆면 후보": 472,
+      "악와부 후보": 271,
+      "보류(가림)": 3,
+      "보류(마스크 작음)": 34
+    },
+    "31182856_e2": {
+      "total": 739,
+      "옆면 후보": 218,
+      "보류(가림)": 307,
+      "악와부 후보": 214
+    },
+    "14071435_e1": {
+      "total": 2999,
+      "옆면 후보": 1562,
+      "보류(가림)": 682,
+      "보류(마스크 작음)": 175,
+      "악와부 후보": 580
+    },
+    "35123994_e1": {
+      "total": 797,
+      "옆면 후보": 71,
+      "보류(가림)": 212,
+      "악와부 후보": 428,
+      "보류(마스크 작음)": 86
+    },
+    "40773896_e2": {
+      "total": 668,
+      "옆면 후보": 469,
+      "보류(가림)": 199
+    },
+    "5485677_e1": {
+      "total": 150,
+      "옆면 후보": 2,
+      "악와부 후보": 148
+    },
+    "39536036_e1": {
+      "total": 1356,
+      "옆면 후보": 641,
+      "악와부 후보": 497,
+      "보류(가림)": 218
+    },
+    "47166_e1": {
+      "total": 285,
+      "옆면 후보": 285
+    },
+    "28122_e1": {
+      "total": 300,
+      "옆면 후보": 300
+    },
+    "91515_e1": {
+      "total": 240,
+      "옆면 후보": 2,
+      "악와부 후보": 238
+    },
+    "31182856_e3": {
+      "total": 216,
+      "옆면 후보": 216
+    }
+  },
+  "apples": {
+    "292292_d1": {
+      "count": 8,
+      "within_supply": 8,
+      "ever_candidate": 8,
+      "ever_calyx_cup": 0,
+      "required_force_n": [
+        49.1,
+        49.6
+      ],
+      "hold_force_n": [
+        10.1,
+        10.8
+      ]
+    },
+    "40773896_e1": {
+      "count": 5,
+      "within_supply": 5,
+      "ever_candidate": 4,
+      "ever_calyx_cup": 2,
+      "required_force_n": [
+        48.2,
+        49.7
+      ],
+      "hold_force_n": [
+        8.6,
+        11.0
+      ]
+    },
+    "31182856_e2": {
+      "count": 6,
+      "within_supply": 6,
+      "ever_candidate": 2,
+      "ever_calyx_cup": 1,
+      "required_force_n": [
+        48.6,
+        49.4
+      ],
+      "hold_force_n": [
+        9.2,
+        10.5
+      ]
+    },
+    "14071435_e1": {
+      "count": 11,
+      "within_supply": 11,
+      "ever_candidate": 9,
+      "ever_calyx_cup": 3,
+      "required_force_n": [
+        49.1,
+        50.3
+      ],
+      "hold_force_n": [
+        10.1,
+        11.8
+      ]
+    },
+    "35123994_e1": {
+      "count": 4,
+      "within_supply": 4,
+      "ever_candidate": 3,
+      "ever_calyx_cup": 2,
+      "required_force_n": [
+        47.2,
+        49.4
+      ],
+      "hold_force_n": [
+        7.2,
+        10.5
+      ]
+    },
+    "40773896_e2": {
+      "count": 4,
+      "within_supply": 4,
+      "ever_candidate": 4,
+      "ever_calyx_cup": 0,
+      "required_force_n": [
+        47.5,
+        49.7
+      ],
+      "hold_force_n": [
+        7.6,
+        10.9
+      ]
+    },
+    "5485677_e1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "ever_calyx_cup": 1,
+      "required_force_n": [
+        49.2,
+        49.2
+      ],
+      "hold_force_n": [
+        10.2,
+        10.2
+      ]
+    },
+    "39536036_e1": {
+      "count": 6,
+      "within_supply": 6,
+      "ever_candidate": 6,
+      "ever_calyx_cup": 3,
+      "required_force_n": [
+        49.1,
+        50.4
+      ],
+      "hold_force_n": [
+        10.0,
+        12.0
+      ]
+    },
+    "47166_e1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "ever_calyx_cup": 0,
+      "required_force_n": [
+        49.1,
+        49.1
+      ],
+      "hold_force_n": [
+        10.0,
+        10.0
+      ]
+    },
+    "28122_e1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "ever_calyx_cup": 0,
+      "required_force_n": [
+        49.5,
+        49.5
+      ],
+      "hold_force_n": [
+        10.7,
+        10.7
+      ]
+    },
+    "91515_e1": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "ever_calyx_cup": 1,
+      "required_force_n": [
+        49.6,
+        49.6
+      ],
+      "hold_force_n": [
+        10.8,
+        10.8
+      ]
+    },
+    "31182856_e3": {
+      "count": 1,
+      "within_supply": 1,
+      "ever_candidate": 1,
+      "ever_calyx_cup": 0,
+      "required_force_n": [
+        49.5,
+        49.5
+      ],
+      "hold_force_n": [
+        10.7,
+        10.7
+      ]
+    }
+  }
+}
